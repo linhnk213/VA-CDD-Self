@@ -263,6 +263,8 @@ details.ans .bd{border-left:4px solid var(--pri);margin:0 14px 12px;padding:6px 
 .sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid var(--mute)}
 .tbl td:has(.sw){white-space:nowrap}
 .fig svg.big text{font-size:15.5px;font-weight:600}
+.fig svg.m text{font-size:13.5px}
+.fig svg{max-width:600px}
 .tbl.nums td:first-child{width:52%}
 ol.flow{counter-reset:none;padding-left:22px}ol.flow li{margin:4px 0;padding:6px 10px;background:var(--pribg);border-radius:8px}
 .ccard p{margin:6px 0}
@@ -779,6 +781,178 @@ qs:[
 {k:"tf",src:"Tự soạn",s:"Người nhà đi kèm người bệnh nghi ngờ được xem là có phơi nhiễm.",a:true,e:"Đúng theo bài giảng."}
 ]}
 );
+window.FIG={};
+(function(){
+let N=0;
+const esc=s=>s;
+const T=(x,y,s,o={})=>{const ls=String(s).split('|');const n=ls.length;const y0=o.mid?y-(n-1)*8+5:y;
+ return `<text x="${x}" y="${y0}" text-anchor="${o.a||'middle'}"${o.c?` class="${o.c}"`:''}${o.w?' font-weight="700"':''}${o.s?` style="${o.s}"`:''}>${ls.map((l,i)=>`<tspan x="${x}" dy="${i?16:0}">${esc(l)}</tspan>`).join('')}</text>`};
+const R=(x,y,w,h,c,rx=8,st='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" class="${c}"${st?` style="${st}"`:''}/>`;
+const B=(x,y,w,h,c,s,o={})=>R(x,y,w,h,c,o.rx??8,o.st||'')+T(x+w/2,y+h/2,s,{mid:1,w:o.w,s:o.ts});
+let cur='';
+const A=(x1,y1,x2,y2,c='fs')=>`<path d="M${x1},${y1} L${x2},${y2}" class="${c}" marker-end="url(#${cur})"/>`;
+const S=(w,h,label,body,cap)=>{const id='ah'+(++N);cur=id;const b=body();
+ return `<figure class="fig"><svg class="m" viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}"><defs><marker id="${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="fah"/></marker></defs>${b}</svg>${cap?`<figcaption>${cap}</figcaption>`:''}<div class="zhint">Chạm vào hình để phóng to</div></figure>`};
+const CL=['c3f','c1f','c2f','c5f','c4f'];
+function vflow(label,steps,cap){
+ let y=4;const parts=[];
+ const h=steps.map(s=>s.split('|').length*16+14);
+ const tot=h.reduce((a,b)=>a+b,0)+(steps.length-1)*18+8;
+ return S(360,tot,label,()=>{steps.forEach((s,i)=>{parts.push(B(10,y,340,h[i],CL[i%CL.length],s));if(i<steps.length-1)parts.push(A(180,y+h[i]+1,180,y+h[i]+16));y+=h[i]+18});return parts.join('')},cap);
+}
+const F=window.FIG;
+
+/* Bài 1 – 3 cấp dự phòng trên diễn tiến bệnh */
+F['1-3']=S(360,176,'Ba cấp dự phòng trên 4 giai đoạn của bệnh',()=>
+ T(4,14,'Diễn tiến tự nhiên của bệnh',{a:'start',c:'fmute'})+A(4,24,354,24)+
+ B(4,34,84,46,'c3f','Cảm nhiễm')+B(92,34,84,46,'c3f','Tiền|lâm sàng')+B(180,34,84,46,'c2f','Lâm sàng')+B(268,34,88,46,'c4f','Hậu|lâm sàng')+
+ B(4,104,84,64,'c1f','Cấp 1|vaccine,|nâng cao SK',{w:0})+B(92,104,128,64,'c2f','Cấp 2|phát hiện sớm,|điều trị kịp')+B(224,104,132,64,'c4f','Cấp 3|hạn chế tàn tật,|phục hồi chức năng')+
+ `<path d="M46,82 V100 M156,82 V100 M290,82 V100" class="flead"/>`,
+ 'Mỗi cấp dự phòng nhắm vào một chặng của bệnh: cấp 1 khi còn khỏe, cấp 2 khi bệnh mới bắt đầu, cấp 3 khi đã mắc.');
+
+/* Bài 2 – đường lây */
+F['2-2']=S(360,222,'Bốn đường lây tác nhân gây NKBV',()=>
+ B(4,6,176,48,'c4f','NB nhiễm / mang VK|★ quan trọng nhất',{w:1})+B(196,6,160,48,'c2f','Bề mặt môi trường|bị nhiễm')+
+ B(120,88,120,46,'fbox2','Người bệnh|khác',{w:1})+
+ B(4,170,150,46,'c3f','Bàn tay NVYT|(MRSA)')+B(206,170,150,46,'c5f','Không khí|(hiếm)')+
+ A(92,56,150,86)+A(272,56,214,86)+A(84,168,150,136)+`<path d="M280,168 L214,136" class="fs" stroke-dasharray="5 4" marker-end="url(#${cur})"/>`,
+ 'Nét đứt: đường không khí ít gặp. Bàn tay NVYT là con đường đặc biệt quan trọng của vi khuẩn đa kháng.');
+
+/* Bài 2 – giọt bắn vs không khí */
+{const person=(y)=>`<circle cx="28" cy="${y}" r="10" class="fbox2"/>`+R(18,y+12,20,38,'fbox2',6);
+ const marks=(gy)=>`<path d="M10,${gy} H352" class="fs"/>`+[[40,'0'],[140,'1 m'],[240,'2 m'],[340,'3 m']].map(([x,t])=>`<path d="M${x},${gy} v5" class="fs"/>`+T(x,gy+18,t,{c:'fmute'})).join('');
+ let dots='';const pts=[[60,150],[85,138],[110,160],[135,146],[160,170],[190,150],[215,140],[240,165],[268,148],[295,158],[320,142],[340,166],[175,132],[255,130],[95,176],[300,180]];
+ pts.forEach(([x,y])=>dots+=`<circle cx="${x}" cy="${y+12}" r="2.2" class="c3t"/>`);
+ F['2-3']=S(360,240,'So sánh lây qua giọt bắn và qua không khí',()=>
+  T(60,16,'Giọt bắn > 5 µm: ho gà, cúm, quai bị',{a:'start',w:1})+person(40)+
+  [[52,48],[68,58],[84,72],[98,88]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" class="c2d"/>`).join('')+T(150,70,'→ rơi xuống trong < 1 m',{a:'start'})+marks(100)+
+  T(60,142,'Không khí < 5 µm: lao, sởi, thủy đậu',{a:'start',w:1})+person(160)+dots+marks(216),
+  'Giọt bắn nặng nên rơi gần (đeo khẩu trang y tế khi lại gần). Hạt nhỏ lơ lửng, bay xa nên cần phòng áp lực âm và khẩu trang N95.');}
+
+/* Bài 3 – 5 thời điểm vệ sinh tay */
+{const pt=(x,y,n,t,c)=>`<circle cx="${x}" cy="${y}" r="13" class="${c}"/>`+T(x,y+5,n,{w:1})+T(x,y+30,t);
+ F['3-3']=S(360,236,'5 thời điểm vệ sinh tay',()=>
+  R(110,64,140,96,'fcap',14)+T(180,82,'Vùng người bệnh',{c:'fmute'})+R(126,96,108,44,'c3f',6)+R(130,102,24,32,'fbox',4)+T(194,124,'Người bệnh')+
+  pt(52,18,'1','Trước khi|tiếp xúc NB','c3f')+pt(308,18,'2','Trước thủ thuật|vô khuẩn','c3f')+pt(308,150,'3','Sau khi tiếp xúc|máu, dịch','c2f')+pt(52,150,'4','Sau khi tiếp xúc|người bệnh','c2f')+pt(180,184,'5','Sau khi chạm vật|xung quanh NB','c2f'),
+  'Xanh: trước (bảo vệ người bệnh). Cam: sau (bảo vệ nhân viên y tế và môi trường). Đánh số theo WHO.');}
+
+/* Bài 3 – vùng bàn tay 6 bước */
+{const n=(x,y,k)=>`<circle cx="${x}" cy="${y}" r="10" class="c4f"/>`+T(x,y+5,k,{w:1});
+ F['3-4']=S(360,236,'Vùng bàn tay được chà ở 6 bước rửa tay',()=>
+  '<g transform="translate(14,0)">'+R(50,100,100,92,'c2b',22)+R(52,48,22,62,'c2b',11)+R(76,36,22,74,'c2b',11)+R(100,40,22,70,'c2b',11)+R(124,54,22,56,'c2b',11)+
+  `<rect x="18" y="112" width="24" height="60" rx="12" class="c2b" transform="rotate(-32 30 172)"/>`+
+  n(100,150,'1')+n(140,178,'2')+n(86,104,'3')+n(111,70,'4')+n(18,124,'5')+n(63,44,'6')+'</g>'+
+  ['1  Lòng ↔ lòng','2  Lòng lên mu, kẽ ngón','3  Hai lòng, miết kẽ','4  Mặt ngoài ngón','5  Xoay ngón cái','6  Đầu ngón vào lòng'].map((t,i)=>T(184,40+24*i,t,{a:'start'})).join('')+
+  T(180,224,'Mỗi bước 5 lần · nước 40–60 giây · cồn ≥ 30 giây',{c:'fmute'}),
+  'Số trên bàn tay chỉ vùng được làm sạch ở từng bước (bước 2 làm sạch mu tay, phía sau lòng bàn tay).');}
+
+/* Bài 3 – kích thước hạt và khẩu trang + thứ tự mặc/tháo */
+F['3-7']=S(360,148,'Khẩu trang nào chặn được hạt nào',()=>
+ B(20,20,180,22,'c3f','Không khí < 5 µm',{rx:4})+B(200,20,140,22,'c2f','Giọt bắn > 5 µm',{rx:4})+
+ `<path d="M20,52 H340" class="fs"/>`+[[40,'0,3'],[110,'1'],[200,'5'],[320,'30 µm']].map(([x,t])=>`<path d="M${x},48 v8" class="fs"/>`+T(x,70,t,{c:'fmute'})).join('')+
+ R(200,80,140,24,'c2b',6)+T(206,97,'KT y tế: chặn ≥ 5 µm',{a:'start'})+
+ R(40,112,300,24,'c1b',6)+T(46,129,'N95 / N99 / N100: chặn ≥ 0,3 µm (95–99,7%)',{a:'start'}),
+ 'Trục kích thước không theo tỉ lệ. Khẩu trang y tế không đủ cho bệnh lây qua không khí.')+
+ S(360,148,'Thứ tự mặc và tháo phương tiện phòng hộ',()=>{
+  const row=(y,lab,arr,c)=>T(4,y+22,lab,{a:'start',w:1})+arr.map((t,i)=>B(46+44*i,y,40,34,c,t,{rx:6,ts:'font-size:11.5px'})+T(66+44*i,y-4,String(i+1),{c:'fmute'})).join('');
+  return row(22,'Mặc',['Rửa|tay','Ủng','Áo','Khẩu|trang','Kính','Mũ','Găng'],'c1f')+row(96,'Tháo',['Găng','Áo','Kính','Mũ','Khẩu|trang','Rửa|tay'],'c4f');},
+ 'Theo bài giảng. Găng mặc sau cùng, tháo đầu tiên; khẩu trang tháo gần cuối. Vệ sinh tay sau mỗi bước tháo.');
+
+/* Bài 3 – xử lý dụng cụ (thay danh sách) */
+F['3-9']={r:1,h:S(360,384,'Quy trình xử lý dụng cụ chịu nhiệt',()=>
+ B(50,4,260,34,'fbox2','Nhận dụng cụ từ khoa, phân loại')+
+ A(140,40,90,56)+A(220,40,270,56)+
+ B(10,58,160,46,'c3f','Khử khuẩn bằng tay|Presept 0,28%')+B(190,58,160,46,'c3f','Khử khuẩn bằng máy|acid peracetic')+
+ A(90,106,90,118)+B(10,120,160,32,'c3f','Cọ rửa bằng nước')+
+ A(90,154,150,170)+A(270,106,230,170)+
+ B(60,172,240,32,'c1f','Làm khô: tủ sấy 70°C')+A(180,206,180,218)+
+ B(60,220,240,32,'c1f','Đóng gói')+A(180,254,180,266)+
+ B(60,268,240,32,'c4f','Tiệt khuẩn: hấp ướt 121°C',{w:1})+A(180,302,180,314)+
+ B(60,316,240,32,'c2f','Bảo quản: phòng riêng, trên giá, mát')+A(180,350,180,356)+
+ B(60,358,240,24,'c5f','Phân phát (kiểm tra trước khi phát)',{rx:6}),
+ 'Theo sơ đồ trang 19 giáo trình.')};
+
+/* Bài 3 – vệ sinh môi trường */
+F['3-11']=S(360,206,'Hướng lau trong buồng bệnh',()=>
+ R(10,18,178,168,'fbox',4)+`<path d="M10,186 H130 M170,186 H188" class="fs" style="stroke-width:3"/>`+T(150,200,'Cửa',{c:'fmute'})+T(99,34,'Buồng bệnh (trong)',{c:'fmute'})+
+ `<path d="M28,52 H170 L28,92 H170 L28,132 H170 L38,168 L144,178" class="fs c3s" style="stroke-width:2" marker-end="url(#${cur})"/>`+
+ [['Thu gom rác trước'],['Lau ẩm, không quét khô'],['Trên → dưới'],['Trong → ngoài (ra cửa)'],['Nguy cơ thấp → cao']].map(([t],i)=>B(196,10+38*i,160,32,i<2?'c2f':'c1f',t,{rx:6,ts:'font-size:12.5px'})).join(''),
+ 'Đường lau zích zắc, đường sau sát mép đường trước, kết thúc ở cửa. Nhà vệ sinh (nguy cơ cao) làm sau cùng.');
+
+/* Bài 4 – 3 không */
+F['4-0']=S(360,150,'Ba yêu cầu của mũi tiêm an toàn',()=>
+ [[60,'c3f','Người|được tiêm','Không gây hại'],[180,'c2f','Người|tiêm','Không phơi nhiễm'],[300,'c1f','Cộng đồng','Chất thải|không nguy cơ']].map(([x,c,a,b])=>`<circle cx="${x}" cy="56" r="46" class="${c}"/>`+T(x,56,a,{mid:1,w:1})+T(x,122,b)).join(''),
+ 'Một mũi tiêm chỉ an toàn khi đạt đủ cả ba.');
+
+/* Bài 4 – sốc phản vệ */
+F['4-4']=S(360,190,'Thời gian sốc phản vệ và các bước xử trí',()=>
+ B(20,6,230,22,'c4f','Sốc: vài giây → 20–30 phút',{rx:4,ts:'font-size:12.5px'})+
+ `<path d="M20,40 H340" class="fs" marker-end="url(#${cur})"/>`+[[20,'Tiêm'],[120,'10–15′'],[220,'30′']].map(([x,t])=>`<path d="M${x},36 v8" class="fs"/>`+T(x,58,t,{c:'fmute'})).join('')+
+ B(20,64,100,22,'c1f','Theo dõi tại chỗ',{rx:4,ts:'font-size:12px'})+
+ ['1 Ngừng tiêm','2 Nằm đầu thấp','3 Adrenalin 1 mg|½–1 ống dưới da','4 Báo bác sĩ','5 Nhắc lại|10–15′/lần','6 Ủ ấm, đo HA|10–15′/lần'].map((t,i)=>B(4+118*(i%3),100+46*Math.floor(i/3),112,40,i===2?'c4f':'c2f',t,{rx:6,ts:'font-size:12.5px'})).join(''),
+ 'Trẻ em: Adrenalin không quá 0,3 ml. Nhắc lại Adrenalin đến khi huyết áp trở về bình thường.');
+
+/* Bài 4 – đậy nắp 1 tay, hộp sắc nhọn */
+F['4-6']=S(360,176,'Kỹ thuật múc nắp kim một tay và hộp đựng vật sắc nhọn',()=>
+ `<path d="M8,112 H176" class="fs"/>`+R(124,100,42,11,'c3f',3)+R(20,92,64,16,'fbox2',3)+`<path d="M8,100 H20 M84,100 H120" class="fs"/>`+
+ A(60,74,96,90)+T(92,140,'Nắp đặt trên mặt phẳng,|1 tay đưa kim múc vào ✓')+
+ R(230,24,96,120,'',6,'fill:#f2c200;fill-opacity:.35;stroke:var(--ink);stroke-width:1.5')+R(230,54,96,90,'',0,'fill:#f2c200;fill-opacity:.35')+
+ `<path d="M226,54 H330" class="fs" stroke-dasharray="5 3"/>`+T(334,58,'¾',{a:'start',w:1})+T(278,104,'Chỉ đựng|vật sắc nhọn',{mid:1})+T(278,166,'Đầy ¾ → đậy, niêm phong'),
+ 'Không dùng hai tay đậy nắp kim; tốt nhất bỏ ngay bơm kim vào hộp kháng thủng màu vàng.');
+
+/* Bài 4 – phơi nhiễm */
+F['4-7']=vflow('Các bước xử trí phơi nhiễm nghề nghiệp',['1. Sơ cứu ngay: xối nước, để máu tự chảy,|rửa xà phòng, băng kín (mắt/miệng: rửa, súc)','2. Báo cáo, lập biên bản','3. Đánh giá nguy cơ: cao / thấp / không','4. Xét nghiệm HIV của nguồn và người bị|phơi nhiễm; tư vấn','5. Điều trị dự phòng càng sớm càng tốt|(ARV 4 tuần)'],'Không nặn, không chà xát vết thương.');
+
+/* Bài 5 – mức diệt khuẩn + Spaulding */
+{const cols=['KK|thấp','KK|trung bình','KK|cao','Tiệt|khuẩn'],rows=['VK sinh dưỡng','Virus, nấm','Vi khuẩn lao','Bào tử VK'];
+ const M=[['y','y','y','y'],['p','y','y','y'],['n','y','y','y'],['n','n','p','y']];
+ F['5-1']=S(360,300,'Mức độ tiêu diệt vi sinh vật và phân loại Spaulding',()=>{
+  let o=cols.map((c,j)=>T(148+58*j,16,c,{w:1,s:'font-size:12.5px'})).join('');
+  rows.forEach((r,i)=>{const y=40+30*i;o+=T(4,y+19,r,{a:'start'});
+   M[i].forEach((v,j)=>{const x=120+58*j;o+=R(x,y,54,26,v==='y'?'c1f':v==='p'?'c2f':'fbox',4)+T(x+27,y+18,v==='y'?'✓':v==='p'?'±':'–',{w:1})})});
+  o+=T(4,174,'Phân loại dụng cụ (Spaulding)',{a:'start',w:1});
+  [['Thiết yếu: vào mô vô khuẩn, mạch máu','→ Tiệt khuẩn','c4f'],['Bán thiết yếu: chạm niêm mạc (nội soi)','→ KK mức cao','c2f'],['Không thiết yếu: chạm da lành','→ Làm sạch / KK thấp','c1f']].forEach(([a,b,c],i)=>{const y=184+38*i;o+=R(4,y,352,32,c,6)+T(12,y+21,a,{a:'start',s:'font-size:12.5px'})+T(350,y+21,b,{a:'end',w:1,s:'font-size:12.5px'})});
+  return o;},
+  '✓ diệt được · ± diệt một phần · – không diệt. Bảng ba mức khử khuẩn và Spaulding lấy từ bài giảng; giáo trình chỉ phân biệt khử khuẩn (trừ bào tử) và tiệt khuẩn (diệt cả nha bào).');}
+
+/* Bài 5 – hấp ướt */
+F['5-6']=S(360,150,'Nhiệt độ và thời gian hấp ướt',()=>
+ [[121,15],[126,10],[132,4],[134,3]].map(([t,m],i)=>{const y=8+30*i,w=m*16;return T(4,y+18,t+'°C',{a:'start',w:1})+R(56,y,w,24,'c4f',4)+T(62+w,y+17,m+' phút',{a:'start'})}).join('')+
+ T(4,144,'Nhiệt càng cao → thời gian duy trì càng ngắn',{a:'start',c:'fmute'}),
+ 'Sấy khô (giáo trình): 170°C trong 2 giờ hoặc 180°C trong 1 giờ.');
+
+/* Bài 5 – hạn dùng */
+F['5-7']=S(360,118,'Thời hạn sử dụng dụng cụ đã tiệt khuẩn',()=>
+ [['Gói đã mở, dùng chưa hết',40,'1 ngày','c4f'],['Bọc túi vải (25°C)',110,'72 giờ','c2f'],['Túi tiệt khuẩn tiêu chuẩn',290,'1 tháng','c1f']].map(([a,w,b,c],i)=>{const y=6+36*i;return R(4,y+14,w,16,c,4)+T(4,y+10,a,{a:'start'})+T(10+w,y+27,b,{a:'start',w:1})}).join(''),
+ 'Bao gói rách, ẩm ướt thì tiệt khuẩn lại ngay, dù còn hạn.');
+
+/* Bài 6 – mã màu thùng */
+F['6-3']=S(360,182,'Bốn màu túi, thùng đựng chất thải',()=>
+ [['#f2c200','#1b1b1b','Vàng','Lây nhiễm|(lâm sàng)'],['#1f8a4c','#fff','Xanh','Thông thường|(sinh hoạt)'],['#222','#fff','Đen','Hóa học,|phóng xạ'],['#ffffff','#1b1b1b','Trắng','Tái chế']].map(([f,tc,n,l],i)=>{const x=10+88*i;
+  return R(x-4,28,82,12,'',3,`fill:${f};stroke:var(--ink);stroke-width:1.2`)+R(x,40,74,92,'',4,`fill:${f};stroke:var(--ink);stroke-width:1.2`)+`<path d="M${x},63 H${x+74}" stroke="${tc}" stroke-dasharray="4 3" stroke-width="1.2"/>`+T(x+37,58,'¾',{s:`fill:${tc};font-size:11px`})+T(x+37,96,n,{w:1,s:`fill:${tc}`})+(i===0?T(x+37,118,'☣',{s:`fill:${tc};font-size:18px`}):'')+T(x+37,150,l)}).join(''),
+ 'Vạch ¾: không đựng quá vạch. Túi vàng có biểu tượng nguy hại sinh học. Không thay túi vàng/đen bằng túi xanh.');
+
+/* Bài 6 – chuỗi quản lý chất thải */
+F['6-5']=vflow('Chuỗi quản lý chất thải y tế',['Phát sinh → phân loại NGAY tại chỗ,|đúng màu túi','Thu gom: hộ lý, hằng ngày;|buộc túi, không ghim dập','Vận chuyển: ≥ 1 lần/ngày, xe riêng,|tránh khu chăm sóc','Lưu giữ: riêng nguy hại / thông thường;|cách khu đông người ≥ 100 m','Xử lý – tiêu hủy: thiêu đốt, chôn lấp,|khử khuẩn, tái chế'],'Phân loại sai ở bước đầu thì cả túi phải xử lý như chất thải nguy hại.');
+
+/* Bài 7 – hoạt động ↔ NKBV */
+F['7-1']=S(360,232,'Việc làm của điều dưỡng và loại NKBV ngăn được',()=>
+ [['Vệ sinh răng miệng','Viêm phổi'],['Tắm cho NB trước mổ','NK vết mổ'],['Chăm sóc sonde tiểu','NK tiết niệu'],['Vô khuẩn khi tiêm truyền,|đặt ống thông mạch','NK huyết'],['Rửa tay, cách ly, VSMT','Mọi loại NKBV']].map(([a,b],i)=>{const y=6+45*i;return B(4,y,176,38,'c3f',a,{rx:6,ts:'font-size:12.5px'})+A(182,y+19,214,y+19)+B(216,y,140,38,'c4f',b,{rx:6,w:1})}).join(''),
+ 'Ví dụ Geneva: giám sát thực hành vô khuẩn giảm NK huyết do ống thông từ 12% xuống 2%.');
+
+/* Bài 8 – KK-TK tập trung một chiều */
+F['8-3']=S(360,150,'Bộ phận khử khuẩn tiệt khuẩn tập trung thiết kế một chiều',()=>
+ B(4,24,112,84,'c4f','Khu nhiễm|nhận, rửa,|khử khuẩn')+B(122,24,108,84,'c2f','Khu sạch|kiểm tra,|đóng gói')+R(234,34,12,64,'c3f',3)+T(240,18,'Máy TK',{c:'fmute',s:'font-size:11.5px'})+B(250,24,106,84,'c1f','Khu vô khuẩn|lưu trữ,|cấp phát')+
+ A(10,126,350,126)+T(180,144,'Một chiều: bẩn → sạch → vô khuẩn, không đi ngược',{c:'fmute'}),
+ 'Máy tiệt khuẩn hai cửa nằm giữa khu sạch và khu vô khuẩn. Nhà giặt cũng thiết kế một chiều.');
+
+/* Bài 9 – sơ đồ khu cách ly */
+F['9-3']=S(360,214,'Sơ đồ buồng cách ly áp lực âm',()=>
+ B(4,6,190,78,'c4f','Buồng cách ly (đỏ)|≥ 12 ACH, áp lực âm',{w:0})+B(198,6,78,78,'c4f','Nhà vệ|sinh (đỏ)')+B(282,6,74,78,'c3f','Quạt hút|HEPA+UVC|ra ngoài',{ts:'font-size:12px'})+
+ B(20,90,130,26,'c2f','Buồng đệm (vàng)',{rx:4,ts:'font-size:12px'})+R(4,122,352,32,'c2f',4)+T(250,143,'Hành lang (vàng)')+B(4,160,352,46,'c1f','Vùng xanh: hành chính, nơi làm việc NVYT',{rx:4})+
+ A(28,150,28,70)+T(34,143,'gió vào',{a:'start',c:'fmute',s:'font-size:11.5px'})+`<path d="M150,18 C220,0 250,0 282,14" class="fs" stroke-dasharray="4 3" marker-end="url(#${cur})"/>`,
+ 'Không khí đi từ vùng sạch vào buồng bệnh rồi được hút, lọc ra ngoài, nên mầm bệnh không thoát ra hành lang.');
+})();
 
 </script>
 <script>
@@ -903,7 +1077,7 @@ function nav(B,sec){const p=byId(B.id-1),n=byId(B.id+1);
 function nenHTML(B){
  const read=store.get('ks-read',[]);
  return head(B,SECT.nen)+`<div class="intro">${B.intro}</div>`+
- B.cards.map((c,i)=>`<section class="ccard"><h3>${i+1}. ${c.t}</h3>${c.h}</section>`).join('')+
+ B.cards.map((c,i)=>{const f=(window.FIG||{})[B.id+'-'+i];const h=f?(f.r?f.h:c.h+f):c.h;return `<section class="ccard"><h3>${i+1}. ${c.t}</h3>${h}</section>`}).join('')+
  `<div class="navrow"><button class="btn ${read.includes(B.id)?'known':''}" data-read="${B.id}">${read.includes(B.id)?'Đã học xong ✓':'Đánh dấu đã học xong'}</button><button class="btn pri" data-go="b${B.id}-so">Số liệu cần nhớ ›</button></div>`+nav(B,'nen');
 }
 function numTable(B){return `<div class="tblw"><table class="tbl nums"><tr><th>Nội dung</th><th>Cần nhớ</th></tr>${B.nums.map(r=>`<tr><td>${r[0]}</td><td><b>${r[1]}</b></td></tr>`).join('')}</table></div>`}
