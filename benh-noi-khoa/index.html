@@ -48,6 +48,7 @@ select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
 .tbl th,.tbl td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
 .tbl th{background:var(--pribg)}
 .tblw{overflow-x:auto}
+.tlkey{background:var(--pribg);border-left:4px solid var(--pri);border-radius:10px;padding:10px 14px;margin:12px 0 14px}.tlkey ol{margin:6px 0 2px;padding-left:22px}.tlkey li{margin:3px 0}
 .tip{background:var(--warnbg);border-radius:10px;padding:10px 12px}
 .flag{background:var(--warnbg);border:1px solid rgba(160,110,0,.35);border-radius:10px;padding:10px 12px;margin:6px 0}
 .flag .h{display:block;font-weight:700;color:var(--warn)}
@@ -85,7 +86,8 @@ details.nen>summary small{display:block;font-weight:500;color:var(--mute);font-s
 <script>
 const DC=[
 {n:1,q:"Anh (chị) hãy trình bày tiến triển, biến chứng và điều trị người bệnh tăng huyết áp?",
-a:`<h4>1. Tiến triển</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Tiến triển: bệnh mạn tính, nặng dần; 3 giai đoạn theo WHO (I chưa tổn thương, II có biến đổi cơ quan, III tổn thương cơ quan đích); THA ác tính.</li><li>Biến chứng: tim mạch (suy tim, suy vành – hai biến chứng chính), não, thận, mạch máu, mắt.</li><li>Điều trị – nguyên tắc: nghỉ ngơi, thuốc hạ áp, ăn hạn chế muối, giải quyết nguyên nhân, kiểm tra huyết áp thường xuyên.</li><li>Điều trị theo cá nhân: không dùng thuốc (thay đổi lối sống) và dùng thuốc (lợi tiểu, chẹn giao cảm, ức chế calci, ức chế men chuyển…).</li></ol></div>
+<h4>1. Tiến triển</h4>
 <ul><li>Tăng huyết áp (THA) là bệnh <b>mạn tính, tiến triển kéo dài và ngày càng nặng dần</b> nếu không được điều trị và chăm sóc tốt; để lại di chứng rất nặng, có thể tử vong do biến chứng của bệnh hoặc do tai biến điều trị.</li>
 <li>Theo WHO, bệnh đi qua 3 giai đoạn:
  <ul><li><b>Giai đoạn I:</b> THA thật sự nhưng chưa có tổn thương thực thể ở các cơ quan.</li>
@@ -125,7 +127,8 @@ nen:[
 ]},
 
 {n:2,q:"Anh (chị) hãy trình bày nguyên nhân, triệu chứng, biến chứng, điều trị, phòng bệnh chăm sóc người bệnh hẹp van 2 lá?",
-a:`<p><b>Định nghĩa:</b> bình thường diện tích lỗ van 2 lá 4–6 cm²; &lt; 4 cm² là hẹp van 2 lá, &lt; 2,5 cm² là hẹp khít.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (5 ý):</b><ol><li>Nguyên nhân: phần lớn do thấp tim.</li><li>Triệu chứng: hẹp ít (rung tâm trương, T1 đanh) – hẹp nhiều (khó thở, ho ra máu, phù phổi cấp); cận lâm sàng (X-quang, điện tim, siêu âm tim chẩn đoán xác định).</li><li>Biến chứng: suy tim (phải trước), rối loạn nhịp, tắc mạch, biến chứng phổi, viêm nội tâm mạc nhiễm khuẩn.</li><li>Điều trị: chưa biến chứng thì tránh gắng sức; có biến chứng điều trị theo biến chứng, phẫu thuật tách hoặc thay van.</li><li>Phòng bệnh và chăm sóc: điều trị và tiêm phòng thấp; tránh thai nghén; giáo dục sức khỏe (thay đổi lối sống, ngăn biến chứng).</li></ol></div>
+<p><b>Định nghĩa:</b> bình thường diện tích lỗ van 2 lá 4–6 cm²; &lt; 4 cm² là hẹp van 2 lá, &lt; 2,5 cm² là hẹp khít.</p>
 <h4>1. Nguyên nhân</h4>
 <ul><li>Phần lớn hẹp van 2 lá do <b>thấp tim</b>.</li></ul>
 <h4>2. Triệu chứng</h4>
@@ -168,7 +171,8 @@ nen:[
 ]},
 
 {n:3,q:"Anh (chị) hãy trình bày nhận định, chẩn đoán chăm sóc người bệnh viêm phế quản?",
-a:`<h4>1. Nhận định</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (3 ý):</b><ol><li>Nhận định – hỏi bệnh: tiền sử tai mũi họng, nghề nghiệp, hút thuốc, hoàn cảnh khởi phát, triệu chứng cơ năng.</li><li>Nhận định – thăm khám: toàn trạng, dấu hiệu sinh tồn, hô hấp (kiểu thở, đờm, nghe phổi), xét nghiệm đã có.</li><li>Chẩn đoán chăm sóc: đau rát ngực, ho; lo lắng; giảm năng lượng; mất nước; thiếu kiến thức tự chăm sóc.</li></ol></div>
+<h4>1. Nhận định</h4>
 <p><b>a) Hỏi bệnh</b></p>
 <ul><li>Tiền sử viêm nhiễm ở tai – mũi – họng.</li>
 <li>Nghề nghiệp, môi trường làm việc (khói bụi, hóa chất).</li>
@@ -197,7 +201,8 @@ nen:[
 ]},
 
 {n:4,q:"Anh (chị) hãy trình bày nguyên nhân, điều kiện thuận lợi và triệu chứng lâm sàng của viêm phế quản cấp?",
-a:`<p><b>Định nghĩa:</b> viêm phế quản cấp là tình trạng viêm nhiễm cấp tính niêm mạc các phế quản lớn và trung bình.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa viêm phế quản cấp.</li><li>Nguyên nhân: nhiễm khuẩn hô hấp trên (vi khuẩn, virus), hít hơi độc, dị ứng.</li><li>Điều kiện thuận lợi: thời tiết, nhiễm lạnh; cơ thể suy yếu; ứ đọng ở phổi do suy tim; môi trường ẩm thấp, khói bụi.</li><li>Triệu chứng: khởi phát như viêm hô hấp trên → giai đoạn viêm khô (3–4 ngày) → giai đoạn viêm ướt (4–5 ngày).</li></ol></div>
+<p><b>Định nghĩa:</b> viêm phế quản cấp là tình trạng viêm nhiễm cấp tính niêm mạc các phế quản lớn và trung bình.</p>
 <h4>1. Nguyên nhân</h4>
 <ul><li><b>Nhiễm khuẩn đường hô hấp trên:</b>
  <ul><li>Vi khuẩn: thường gặp phế cầu, liên cầu…</li>
@@ -230,7 +235,8 @@ nen:[
 ]},
 
 {n:5,q:"Anh (chị) hãy trình bày triệu chứng lâm sàng, biến chứng và điều trị của bệnh viêm phổi?",
-a:`<p>Triệu chứng dưới đây là của <b>viêm phổi thùy</b> (thể điển hình trong giáo trình).</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (3 ý):</b><ol><li>Lâm sàng (viêm phổi thùy): hội chứng nhiễm khuẩn (rét run, sốt cao); cơ năng (đau ngực, ho, đờm gỉ sắt, khó thở); thực thể (hội chứng đông đặc, ran nổ).</li><li>Biến chứng: suy hô hấp cấp, suy tuần hoàn cấp, áp xe phổi.</li><li>Điều trị: nguyên nhân (kháng sinh liều cao, phổ rộng); triệu chứng (oxy, hạ sốt, giảm ho long đờm); phục hồi chức năng.</li></ol></div>
+<p>Triệu chứng dưới đây là của <b>viêm phổi thùy</b> (thể điển hình trong giáo trình).</p>
 <h4>1. Triệu chứng lâm sàng</h4>
 <p><b>a) Toàn thân – hội chứng nhiễm khuẩn</b></p>
 <ul><li>Bệnh xảy ra đột ngột bằng cơn rét run.</li>
@@ -261,7 +267,8 @@ nen:[
 {t:"Không dùng an thần khi người bệnh vật vã",src:"GT tr. 38",h:`<p>Vật vã, kích thích, rối loạn ý thức có thể là dấu hiệu thiếu oxy não – phải giải quyết thông khí, không dùng thuốc an thần gây ngủ.</p>`}
 ]},
 {n:6,q:"Anh (chị) hãy trình bày nhận định, chẩn đoán chăm sóc người bệnh xơ gan?",
-a:`<h4>1. Nhận định</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Nhận định – hỏi bệnh: triệu chứng cơ năng, tiền sử (viêm gan virus, rượu…).</li><li>Nhận định – thăm khám: xác định giai đoạn còn bù hay mất bù (vàng da, xuất huyết, phù, cổ trướng, tuần hoàn bàng hệ…); dấu hiệu sinh tồn, cân nặng, vòng bụng.</li><li>Thu thập xét nghiệm, siêu âm, nội soi, hồ sơ bệnh án.</li><li>Chẩn đoán chăm sóc: ăn kém; cổ trướng – phù; nguy cơ chảy máu tiêu hóa; nguy cơ hôn mê gan; thiếu kiến thức.</li></ol></div>
+<h4>1. Nhận định</h4>
 <p><b>a) Hỏi bệnh</b></p>
 <ul><li>Phát hiện triệu chứng cơ năng: mệt mỏi, chán ăn, ăn khó tiêu, rối loạn tiêu hóa, đau hạ sườn phải, chảy máu cam, chảy máu chân răng; sức khỏe toàn thân và khả năng lao động giảm sút.</li>
 <li>Tiền sử bệnh tật: viêm gan virus, nghiện rượu, sốt rét…</li></ul>
@@ -286,7 +293,8 @@ nen:[
 ]},
 
 {n:7,q:"Anh (chị) hãy trình bày nguyên nhân và triệu chứng lâm sàng của xuất huyết tiêu hóa?",
-a:`<p><b>Định nghĩa:</b> xuất huyết tiêu hóa là máu thoát ra khỏi thành mạch đường tiêu hóa, chảy vào lòng ống tiêu hóa – là một cấp cứu nội và ngoại khoa.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa: cấp cứu nội – ngoại khoa.</li><li>Nguyên nhân: bệnh dạ dày – tá tràng, giãn vỡ tĩnh mạch thực quản, XHTH phần dưới, nguyên nhân khác.</li><li>XHTH phần cao: nôn ra máu, đi ngoài phân đen, dấu hiệu mất máu; đánh giá mức độ (&lt; 200 / 200–500 / &gt; 500 ml).</li><li>XHTH phần thấp: ỉa ra máu tươi, máu cục; toàn thân ít biểu hiện.</li></ol></div>
+<p><b>Định nghĩa:</b> xuất huyết tiêu hóa là máu thoát ra khỏi thành mạch đường tiêu hóa, chảy vào lòng ống tiêu hóa – là một cấp cứu nội và ngoại khoa.</p>
 <h4>1. Nguyên nhân</h4>
 <ul><li><b>Bệnh lý tại dạ dày – tá tràng:</b> loét dạ dày, loét hành tá tràng, ung thư dạ dày, viêm dạ dày cấp do thuốc, do rượu mạnh…</li>
 <li><b>Giãn vỡ tĩnh mạch thực quản:</b> xơ gan; tăng áp lực tĩnh mạch cửa do viêm tắc tĩnh mạch.</li>
@@ -314,7 +322,8 @@ nen:[
 ]},
 
 {n:8,q:"Anh (chị) hãy trình bày việc lập và thực hiện kế hoạch chăm sóc người bệnh bị suy tim trái?",
-a:`<p class="tip">Suy tim trái do ứ trệ tuần hoàn ở phổi: ho, khó thở từng cơn sau gắng sức (hen tim), nặng thì phù phổi cấp, khạc đờm hồng, mạch nhanh. Vì vậy kế hoạch ưu tiên <b>cải thiện trao đổi khí</b> và <b>tưới máu tổ chức</b>.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Lập kế hoạch: cải thiện tưới máu tổ chức, cải thiện trao đổi khí, giảm ứ trệ tuần hoàn, người bệnh hiểu biết về bệnh.</li><li>Thực hiện: nghỉ ngơi, tư thế nửa nằm nửa ngồi; thuốc trợ tim, giãn mạch theo y lệnh; thở oxy; lợi tiểu, ăn nhạt, theo dõi dịch vào ra và cân nặng.</li><li>Tư vấn, giáo dục sức khỏe.</li><li>Đánh giá kết quả chăm sóc.</li></ol></div>
+<p class="tip">Suy tim trái do ứ trệ tuần hoàn ở phổi: ho, khó thở từng cơn sau gắng sức (hen tim), nặng thì phù phổi cấp, khạc đờm hồng, mạch nhanh. Vì vậy kế hoạch ưu tiên <b>cải thiện trao đổi khí</b> và <b>tưới máu tổ chức</b>.</p>
 <h4>1. Lập kế hoạch chăm sóc</h4>
 <p>Từ các chẩn đoán chăm sóc (giảm tưới máu tổ chức; giảm trao đổi khí do ứ huyết phổi; tăng tích dịch; thiếu kiến thức), mục tiêu cần đạt:</p>
 <ul><li>Người bệnh cải thiện được <b>tưới máu tổ chức</b>.</li>
@@ -356,7 +365,8 @@ nen:[
 ]},
 
 {n:9,q:"Anh (chị) hãy trình bày việc lập và thực hiện kế hoạch chăm sóc người bệnh đau thắt ngực?",
-a:`<p class="tip">Cơ sở: đau thắt ngực là cơn đau do thiếu máu cơ tim tạm thời (thường do vữa xơ động mạch vành). Cơn đau điển hình sau xương ức, lan lên vai trái, mặt trong cánh tay trái, xuất hiện khi gắng sức, xúc động, lạnh, ăn no; kéo dài vài phút (thường dưới 15–20 phút), đỡ khi nghỉ hoặc ngậm nitroglycerin.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Lập kế hoạch: giảm đau, giảm lo lắng, theo dõi biến chứng, thực hiện y lệnh, nghỉ ngơi – ăn uống, giáo dục sức khỏe.</li><li>Thực hiện khi đang có cơn đau: ngừng hoạt động, nghỉ ngơi, ngậm nitroglycerin theo y lệnh, thở oxy.</li><li>Thực hiện tiếp: giảm lo lắng, y lệnh, nghỉ ngơi – dinh dưỡng, theo dõi (dấu hiệu sinh tồn, cơn đau, nhồi máu cơ tim).</li><li>Đánh giá kết quả chăm sóc.</li></ol></div>
+<p class="tip">Cơ sở: đau thắt ngực là cơn đau do thiếu máu cơ tim tạm thời (thường do vữa xơ động mạch vành). Cơn đau điển hình sau xương ức, lan lên vai trái, mặt trong cánh tay trái, xuất hiện khi gắng sức, xúc động, lạnh, ăn no; kéo dài vài phút (thường dưới 15–20 phút), đỡ khi nghỉ hoặc ngậm nitroglycerin.</p>
 <h4>1. Lập kế hoạch chăm sóc</h4>
 <p>Từ các chẩn đoán chăm sóc thường gặp: (1) đau ngực do thiếu máu cơ tim; (2) lo lắng, sợ hãi do cơn đau; (3) nguy cơ nhồi máu cơ tim, rối loạn nhịp; (4) giảm khả năng hoạt động; (5) thiếu kiến thức về bệnh và cách phòng cơn đau – kế hoạch gồm:</p>
 <ul><li><b>Giảm đau, cắt cơn đau</b> nhanh.</li>
@@ -403,7 +413,8 @@ nen:[
 {t:"Giáo dục bệnh nhân van tim: đi khám khi có cơn đau thắt ngực",src:"GT tr. 25",h:`<p>Cơn đau thắt ngực nằm trong các dấu hiệu bắt buộc người bệnh tim mạch phải đến khám ngay.</p>`}
 ]},
 {n:10,q:"Anh (chị) hãy trình bày triệu chứng lâm sàng, nhận định, chẩn đoán chăm sóc người bệnh viêm phổi?",
-a:`<h4>1. Triệu chứng lâm sàng (viêm phổi thùy)</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (3 ý):</b><ol><li>Triệu chứng lâm sàng viêm phổi thùy: hội chứng nhiễm khuẩn, cơ năng, thực thể (hội chứng đông đặc).</li><li>Nhận định: hỏi bệnh; quan sát và thăm khám; thu thập giấy tờ, xét nghiệm.</li><li>Chẩn đoán chăm sóc: giảm lưu thông đường thở; mất năng lượng; mất nước; thiếu kiến thức.</li></ol></div>
+<h4>1. Triệu chứng lâm sàng (viêm phổi thùy)</h4>
 <ul><li><b>Toàn thân – hội chứng nhiễm khuẩn:</b> khởi phát đột ngột bằng cơn rét run; sốt 39–40 °C; môi khô, lưỡi bẩn; mạch nhanh, mặt đỏ.</li>
 <li><b>Cơ năng:</b> đau ngực bên phổi tổn thương; ho khan rồi ho có đờm; khạc đờm quánh dính màu gạch non hay gỉ sắt; khó thở, thở nhanh nông 25–40 lần/phút; có thể tím môi nhẹ, mụn herpes ở mép môi.</li>
 <li><b>Thực thể:</b> khám phổi có hội chứng đông đặc, ran nổ.</li></ul>
@@ -435,7 +446,8 @@ nen:[
 ]},
 
 {n:11,q:"Anh (chị) hãy trình bày việc lập và thực hiện kế hoạch chăm sóc người bệnh viêm loét dạ dày – tá tràng?",
-a:`<h4>1. Lập kế hoạch chăm sóc</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Lập kế hoạch: giảm đau thượng vị, giảm lo lắng, chế độ ăn phù hợp, theo dõi biến chứng, hướng dẫn phòng bệnh.</li><li>Thực hiện: chườm ấm, thuốc theo y lệnh; trấn an; ăn mềm, nhai kỹ, kiêng chất kích thích.</li><li>Theo dõi biến chứng: chảy máu tiêu hóa, thủng ổ loét, hẹp môn vị, ung thư hóa.</li><li>Hướng dẫn phòng bệnh; đánh giá kết quả chăm sóc.</li></ol></div>
+<h4>1. Lập kế hoạch chăm sóc</h4>
 <p>Từ các chẩn đoán chăm sóc (đau thượng vị do tăng bài tiết dịch vị; lo lắng do đau kéo dài; không thực hiện được chế độ ăn phù hợp do thiếu kiến thức; nguy cơ biến chứng; không biết cách phòng bệnh), kế hoạch gồm:</p>
 <ul><li>Giảm đau vùng thượng vị.</li>
 <li>Giảm lo lắng cho người bệnh.</li>
@@ -479,7 +491,8 @@ nen:[
 ]},
 
 {n:12,q:"Anh (chị) hãy trình bày nhận định, chẩn đoán chăm sóc và lập kế hoạch chăm sóc người bệnh đái tháo đường?",
-a:`<h4>1. Nhận định</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (3 ý):</b><ol><li>Nhận định: hỏi bệnh (triệu chứng, biến chứng), quan sát, thăm khám, thu thập dữ liệu; xác định týp 1 hay týp 2.</li><li>Chẩn đoán chăm sóc: ăn nhiều; uống nhiều, tiểu nhiều; tê tay chân; nguy cơ hạ đường máu do insulin.</li><li>Lập kế hoạch: chăm sóc cơ bản; thực hiện y lệnh (insulin, thuốc uống, xét nghiệm); theo dõi; giáo dục sức khỏe.</li></ol></div>
+<h4>1. Nhận định</h4>
 <p>Khi vào viện cần xác định người bệnh thuộc <b>typ 1 hay typ 2</b> để có kế hoạch thích hợp.</p>
 <p><b>a) Hỏi bệnh</b> (ân cần, tế nhị)</p>
 <ul><li>Phát hiện bệnh từ bao giờ? Triệu chứng đầu tiên là gì?</li>
@@ -536,7 +549,8 @@ nen:[
 ]},
 
 {n:13,q:"Anh (chị) hãy trình bày việc lập và thực hiện kế hoạch chăm sóc người bệnh viêm cầu thận cấp?",
-a:`<p class="tip">Cơ sở: viêm cầu thận cấp thường xảy ra 1–3 tuần sau nhiễm liên cầu ở họng hoặc da; biểu hiện phù (mặt, mi mắt rồi toàn thân), tiểu ít, nước tiểu đỏ (đái máu), tăng huyết áp, protein niệu. Biến chứng nguy hiểm: suy tim cấp – phù phổi cấp, tăng huyết áp gây co giật/phù não, suy thận cấp.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Lập kế hoạch: nghỉ ngơi; giảm phù, kiểm soát huyết áp; y lệnh; theo dõi; vệ sinh phòng nhiễm khuẩn; giáo dục sức khỏe.</li><li>Thực hiện: nghỉ tuyệt đối giai đoạn cấp; ăn nhạt tuyệt đối, hạn chế nước, hạn chế đạm.</li><li>Thực hiện y lệnh; theo dõi nước tiểu 24 giờ, cân nặng, huyết áp, biến chứng; vệ sinh phòng nhiễm khuẩn.</li><li>Đánh giá kết quả chăm sóc.</li></ol></div>
+<p class="tip">Cơ sở: viêm cầu thận cấp thường xảy ra 1–3 tuần sau nhiễm liên cầu ở họng hoặc da; biểu hiện phù (mặt, mi mắt rồi toàn thân), tiểu ít, nước tiểu đỏ (đái máu), tăng huyết áp, protein niệu. Biến chứng nguy hiểm: suy tim cấp – phù phổi cấp, tăng huyết áp gây co giật/phù não, suy thận cấp.</p>
 <h4>1. Lập kế hoạch chăm sóc</h4>
 <p>Từ các chẩn đoán chăm sóc thường gặp: (1) phù do giữ muối, nước; (2) tăng huyết áp do giữ nước – muối; (3) tiểu ít, nước tiểu đỏ do tổn thương cầu thận; (4) nguy cơ biến chứng (suy tim cấp, phù phổi, co giật, suy thận cấp); (5) thiếu kiến thức về bệnh và cách phòng tái phát – kế hoạch gồm:</p>
 <ul><li>Cho người bệnh nghỉ ngơi hợp lý.</li>

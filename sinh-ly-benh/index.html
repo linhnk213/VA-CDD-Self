@@ -48,6 +48,7 @@ select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
 .tbl th,.tbl td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
 .tbl th{background:var(--pribg)}
 .tblw{overflow-x:auto}
+.tlkey{background:var(--pribg);border-left:4px solid var(--pri);border-radius:10px;padding:10px 14px;margin:12px 0 14px}.tlkey ol{margin:6px 0 2px;padding-left:22px}.tlkey li{margin:3px 0}
 .tip{background:var(--warnbg);border-radius:10px;padding:10px 12px}
 .flag{background:var(--warnbg);border:1px solid rgba(160,110,0,.35);border-radius:10px;padding:10px 12px;margin:6px 0}
 .flag .h{display:block;font-weight:700;color:var(--warn)}
@@ -85,7 +86,8 @@ details.nen>summary small{display:block;font-weight:500;color:var(--mute);font-s
 <script>
 const DC=[
 {n:1,q:"Trình bày các nguyên nhân và triệu chứng của bệnh tăng huyết áp?",
-a:`<p><b>Định nghĩa:</b> tăng huyết áp (THA) khi huyết áp tâm thu ≥ 140 mmHg và/hoặc huyết áp tâm trương ≥ 90 mmHg (WHO/ISH, Hội Tim mạch Việt Nam). <i>Giáo trình Sinh lý bệnh dùng mốc cũ: tối đa ≥ 160 và/hoặc tối thiểu ≥ 90 mmHg.</i></p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa THA: HA tâm thu ≥ 140 và/hoặc tâm trương ≥ 90 mmHg.</li><li>Nguyên nhân: THA nguyên phát (90–95%, yếu tố nguy cơ) và THA thứ phát (thận, nội tiết, tim mạch, thai nghén, thần kinh, thuốc).</li><li>Triệu chứng cơ năng: nhiều khi không có; nhức đầu, chóng mặt, ù tai, hồi hộp…</li><li>Triệu chứng thực thể và cận lâm sàng: đo HA tăng; xét nghiệm đánh giá tổn thương cơ quan đích, tìm nguyên nhân.</li></ol></div>
+<p><b>Định nghĩa:</b> tăng huyết áp (THA) khi huyết áp tâm thu ≥ 140 mmHg và/hoặc huyết áp tâm trương ≥ 90 mmHg (WHO/ISH, Hội Tim mạch Việt Nam). <i>Giáo trình Sinh lý bệnh dùng mốc cũ: tối đa ≥ 160 và/hoặc tối thiểu ≥ 90 mmHg.</i></p>
 <h4>1. Nguyên nhân</h4>
 <p><b>a) THA nguyên phát (vô căn, "bệnh tăng huyết áp")</b> – chiếm khoảng 90–95%, không tìm thấy nguyên nhân. Các yếu tố nguy cơ thuận lợi:</p>
 <ul><li>Di truyền, tiền sử gia đình có người THA.</li>
@@ -139,7 +141,8 @@ nen:[
 ]},
 
 {n:2,q:"Trình bày triệu chứng lâm sàng cơn hen điển hình?",
-a:`<p>Cơn hen phế quản điển hình thường xuất hiện <b>về đêm hoặc gần sáng</b>, sau khi tiếp xúc với dị nguyên, thay đổi thời tiết, gắng sức hoặc nhiễm lạnh. Diễn biến qua 3 giai đoạn:</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Hoàn cảnh xuất hiện: về đêm, gần sáng; sau dị nguyên, thời tiết, gắng sức.</li><li>Giai đoạn tiền triệu: hắt hơi, sổ mũi, ngứa mũi mắt, ho khan, nặng ngực.</li><li>Giai đoạn khó thở: khó thở chậm, thì thở ra, có tiếng rít; ngồi tì tay; co kéo; phổi nhiều ran rít, ran ngáy.</li><li>Kết thúc cơn: khạc đờm trắng dính ("hạt trai") rồi hết khó thở; ngoài cơn gần như bình thường.</li></ol></div>
+<p>Cơn hen phế quản điển hình thường xuất hiện <b>về đêm hoặc gần sáng</b>, sau khi tiếp xúc với dị nguyên, thay đổi thời tiết, gắng sức hoặc nhiễm lạnh. Diễn biến qua 3 giai đoạn:</p>
 <h4>1. Giai đoạn tiền triệu (báo trước)</h4>
 <ul><li>Hắt hơi, sổ mũi, ngứa mũi, ngứa mắt, chảy nước mắt.</li>
 <li>Ho khan từng tràng, cảm giác nặng ngực, khó chịu, bồn chồn.</li></ul>
@@ -167,7 +170,8 @@ nen:[
 ]},
 
 {n:3,q:"Trình bày các triệu chứng lâm sàng và cận lâm sàng của bệnh loét dạ dày tá tràng?",
-a:`<h4>1. Triệu chứng lâm sàng</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (3 ý):</b><ol><li>Cơ năng: đau thượng vị (vị trí, tính chất, tính chu kỳ, nhịp điệu với bữa ăn) + ợ hơi, ợ chua, buồn nôn.</li><li>Toàn thân và thực thể: ít thay đổi, ấn thượng vị đau.</li><li>Cận lâm sàng: nội soi (quan trọng nhất), X-quang baryt, tìm HP, dịch vị, xét nghiệm máu.</li></ol></div>
+<h4>1. Triệu chứng lâm sàng</h4>
 <p><b>a) Cơ năng – đau thượng vị là triệu chứng chính:</b></p>
 <ul><li><b>Vị trí:</b> vùng thượng vị; loét dạ dày đau lệch trái, loét tá tràng đau lệch phải; có thể lan ra sau lưng.</li>
 <li><b>Tính chất:</b> đau âm ỉ, nóng rát, cồn cào hoặc quặn thắt.</li>
@@ -205,7 +209,8 @@ nen:[
 ]},
 
 {n:4,q:"Trình bày nguyên nhân, triệu chứng, thuốc điều trị bệnh tiêu chảy do lỵ trực trùng?",
-a:`<h4>1. Nguyên nhân</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Nguyên nhân: trực khuẩn Shigella, lây đường phân – miệng; cơ chế xâm nhập niêm mạc đại tràng.</li><li>Hội chứng nhiễm trùng – nhiễm độc: sốt cao, mệt mỏi.</li><li>Hội chứng lỵ: đau quặn bụng, mót rặn, đi ngoài nhiều lần phân nhầy máu; mất nước điện giải; cấy phân.</li><li>Thuốc: bù nước điện giải (ORS, dịch truyền); kháng sinh (ciprofloxacin…); không dùng thuốc cầm ỉa chảy; dinh dưỡng.</li></ol></div>
+<h4>1. Nguyên nhân</h4>
 <ul><li><b>Tác nhân:</b> trực khuẩn lỵ <b>Shigella</b> – Gram âm, không di động. Gồm 4 nhóm: <i>S. dysenteriae</i> (tiết độc tố Shiga, gây bệnh nặng nhất), <i>S. flexneri</i> (hay gặp ở Việt Nam), <i>S. boydii</i>, <i>S. sonnei</i>.</li>
 <li><b>Đường lây:</b> đường tiêu hóa (phân – miệng): qua nước, thức ăn, tay bẩn, ruồi nhặng, đồ dùng nhiễm khuẩn. Chỉ cần <b>10–100 vi khuẩn</b> đã gây bệnh nên lây rất dễ.</li>
 <li><b>Cơ chế:</b> vi khuẩn xâm nhập niêm mạc đại tràng, nhân lên, gây viêm, loét, xuất huyết; độc tố gây tổn thương niêm mạc và nhiễm độc toàn thân.</li>
@@ -241,7 +246,8 @@ nen:[
 ]},
 
 {n:5,q:"Trình bày nguyên nhân, triệu chứng, thuốc điều trị bệnh tiêu chảy do lỵ amibe?",
-a:`<h4>1. Nguyên nhân</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Nguyên nhân: Entamoeba histolytica (thể hoạt động, bào nang), lây đường phân – miệng.</li><li>Triệu chứng: toàn thân ít sốt; hội chứng lỵ (đau quặn, mót rặn, phân nhầy máu); diễn biến dễ mạn tính.</li><li>Biến chứng và cận lâm sàng: áp xe gan…; soi phân tìm amip thể hoạt động ăn hồng cầu.</li><li>Thuốc: diệt amip ở tổ chức (metronidazol, tinidazol, emetin) + diệt amip trong lòng ruột; điều trị hỗ trợ.</li></ol></div>
+<h4>1. Nguyên nhân</h4>
 <ul><li><b>Tác nhân:</b> đơn bào <b>Entamoeba histolytica</b>, tồn tại 2 dạng:
 <ul><li><b>Thể hoạt động</b> (thể ăn hồng cầu – gây bệnh, và thể minuta sống hội sinh trong lòng ruột).</li>
 <li><b>Bào nang (kén)</b> – thể lây truyền, sức đề kháng cao, sống lâu ngoài môi trường.</li></ul></li>
@@ -273,7 +279,8 @@ nen:[
 ]},
 
 {n:6,q:"Trình bày nguyên nhân, triệu chứng, thuốc điều trị bệnh tiêu chảy phẩy khuẩn tả?",
-a:`<h4>1. Nguyên nhân</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Nguyên nhân: phẩy khuẩn tả Vibrio cholerae, lây đường phân – miệng; độc tố ruột gây tiết nước.</li><li>Triệu chứng: đi ngoài nhiều phân toàn nước (như nước vo gạo), nôn, không sốt, không đau bụng.</li><li>Mất nước – điện giải nhanh, nặng → trụy mạch, sốc giảm thể tích.</li><li>Thuốc: bù nước điện giải là quan trọng nhất; kháng sinh doxycyclin, tetracyclin, azithromycin, ciprofloxacin.</li></ol></div>
+<h4>1. Nguyên nhân</h4>
 <ul><li><b>Tác nhân:</b> phẩy khuẩn tả <b>Vibrio cholerae</b> nhóm huyết thanh <b>O1</b> (týp sinh học cổ điển và El Tor) và <b>O139</b>; Gram âm, hình dấu phẩy, di động rất mạnh.</li>
 <li><b>Đường lây:</b> đường tiêu hóa – uống nước, ăn thức ăn nhiễm khuẩn (hải sản sống, mắm tôm sống, rau sống), tay bẩn, ruồi. Dễ thành <b>dịch</b> ở nơi thiếu nước sạch, vệ sinh kém; là bệnh truyền nhiễm nhóm A.</li>
 <li><b>Cơ chế:</b> vi khuẩn bám vào niêm mạc ruột non, <b>không xâm nhập</b>, tiết <b>độc tố tả</b> → hoạt hóa adenylcyclase → tăng AMP vòng trong tế bào niêm mạc → <b>tăng tiết Cl⁻, nước</b> và ức chế hấp thu Na⁺ → tiêu chảy xuất tiết ồ ạt, mất nước – điện giải rất nhanh.</li></ul>
@@ -306,7 +313,8 @@ nen:[
 {t:"Thiểu niệu – vô niệu trước thận; sốc",src:"GT tr. 51–52, 62",h:`<p>Mất nước nặng là nguyên nhân <b>trước thận</b> gây thiểu niệu (&lt; 400 ml/ngày) và vô niệu (&lt; 100 ml/ngày) (tr. 62). Giảm khối lượng máu lưu thông là hiện tượng đầu tiên của sốc, gây thiếu oxy tổ chức (tr. 51–52).</p>`}
 ]},
 {n:7,q:"Trình bày các nhóm thuốc điều trị loét dạ dày tá tràng, kể tên một số phác đồ điều trị khi có HP (–) hoặc HP (+)?",
-a:`<h4>1. Các nhóm thuốc điều trị loét dạ dày tá tràng</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (3 ý):</b><ol><li>Các nhóm thuốc: trung hòa acid; giảm tiết acid (PPI, kháng H₂); bảo vệ niêm mạc (sucralfat, bismuth, misoprostol); kháng sinh diệt HP; thuốc hỗ trợ.</li><li>Phác đồ HP (–): PPI liều chuẩn (hoặc kháng H₂) đủ thời gian.</li><li>Phác đồ HP (+): 3 thuốc (PPI + 2 kháng sinh), 4 thuốc có bismuth, phác đồ nối tiếp/levofloxacin.</li></ol></div>
+<h4>1. Các nhóm thuốc điều trị loét dạ dày tá tràng</h4>
 <p><b>a) Nhóm trung hòa acid (antacid)</b> – trung hòa HCl đã tiết ra, giảm đau nhanh nhưng ngắn:</p>
 <ul><li>Nhôm hydroxyd Al(OH)₃, magnesi hydroxyd Mg(OH)₂, magnesi trisilicat; biệt dược phối hợp: Maalox, Gastropulgite, Phosphalugel.</li>
 <li>Uống sau ăn 1–2 giờ và trước khi ngủ; uống cách xa các thuốc khác ~2 giờ (cản trở hấp thu).</li></ul>
@@ -345,7 +353,8 @@ nen:[
 ]},
 
 {n:8,q:"Trình bày triệu chứng suy tim trái và suy tim phải?",
-a:`<h4>1. Suy tim trái</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Suy tim trái – cơ năng: khó thở (gắng sức → kịch phát về đêm, hen tim, phù phổi cấp), ho.</li><li>Suy tim trái – thực thể, cận lâm sàng: tim to sang trái, nhịp nhanh, ran ẩm hai đáy phổi; X-quang, ECG, siêu âm.</li><li>Suy tim phải – cơ năng: đau tức hạ sườn phải.</li><li>Suy tim phải – ứ máu ngoại vi: gan to, tĩnh mạch cổ nổi, phản hồi gan – tĩnh mạch cổ, phù, tím; cận lâm sàng.</li></ol></div>
+<h4>1. Suy tim trái</h4>
 <p>Thất trái không bơm hết máu → <b>ứ máu ở phổi</b> (tiểu tuần hoàn) và giảm cung lượng tim.</p>
 <p><b>a) Cơ năng</b></p>
 <ul><li><b>Khó thở</b> – triệu chứng chính, tăng dần: lúc đầu khó thở khi gắng sức → khó thở khi làm việc nhẹ → khó thở cả khi nghỉ; khó thở khi nằm phải kê cao gối hoặc ngồi dậy (khó thở phải ngồi).</li>
@@ -392,7 +401,8 @@ nen:[
 ]},
 
 {n:9,q:"Trình bày nguyên nhân, phân loại, điều trị hen phế quản?",
-a:`<p><b>Định nghĩa:</b> hen phế quản là tình trạng viêm mạn tính đường thở, làm tăng tính phản ứng của phế quản với nhiều tác nhân, gây co thắt phế quản, phù nề niêm mạc, tăng tiết nhầy → tắc nghẽn đường thở <b>có hồi phục</b> (tự nhiên hoặc do điều trị).</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Nguyên nhân, yếu tố khởi phát: dị nguyên, nhiễm khuẩn hô hấp, yếu tố lý hóa, gắng sức, cơ địa – di truyền.</li><li>Phân loại: theo nguyên nhân (ngoại sinh, nội sinh, hỗn hợp); theo bậc nặng; theo mức độ cơn cấp.</li><li>Điều trị cắt cơn: cường β₂ tác dụng ngắn, kháng cholinergic, xanthin, corticoid toàn thân, thở oxy.</li><li>Điều trị dự phòng: corticoid hít, cường β₂ kéo dài, kháng leukotrien; điều trị theo bậc; tránh yếu tố khởi phát.</li></ol></div>
+<p><b>Định nghĩa:</b> hen phế quản là tình trạng viêm mạn tính đường thở, làm tăng tính phản ứng của phế quản với nhiều tác nhân, gây co thắt phế quản, phù nề niêm mạc, tăng tiết nhầy → tắc nghẽn đường thở <b>có hồi phục</b> (tự nhiên hoặc do điều trị).</p>
 <h4>1. Nguyên nhân và yếu tố khởi phát</h4>
 <ul><li><b>Dị nguyên:</b>
 <ul><li>Trong nhà: bụi nhà, <b>mạt bụi nhà</b>, lông súc vật (chó, mèo), gián, nấm mốc.</li>
@@ -439,7 +449,8 @@ nen:[
 ]},
 
 {n:10,q:"So sánh tiểu đường týp 1 và týp 2?",
-a:`<p><b>Định nghĩa chung:</b> đái tháo đường (tiểu đường) là rối loạn chuyển hóa mạn tính, đặc trưng bởi <b>tăng glucose máu</b> do thiếu insulin, kháng insulin hoặc cả hai. Tiêu chuẩn chẩn đoán (một trong các tiêu chuẩn): glucose máu lúc đói ≥ 7,0 mmol/l (126 mg/dl); glucose 2 giờ sau nghiệm pháp dung nạp ≥ 11,1 mmol/l; HbA1c ≥ 6,5%; glucose bất kỳ ≥ 11,1 mmol/l kèm triệu chứng.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (3 ý):</b><ol><li>Định nghĩa đái tháo đường và tiêu chuẩn chẩn đoán.</li><li>Giống nhau: tăng glucose máu mạn, "4 nhiều", cùng loại biến chứng, cùng cần chế độ ăn – vận động – theo dõi.</li><li>Khác nhau (lập bảng): tỷ lệ, tuổi, cơ chế, yếu tố liên quan, thể trạng, khởi phát, biến chứng cấp đặc trưng, điều trị.</li></ol></div>
+<p><b>Định nghĩa chung:</b> đái tháo đường (tiểu đường) là rối loạn chuyển hóa mạn tính, đặc trưng bởi <b>tăng glucose máu</b> do thiếu insulin, kháng insulin hoặc cả hai. Tiêu chuẩn chẩn đoán (một trong các tiêu chuẩn): glucose máu lúc đói ≥ 7,0 mmol/l (126 mg/dl); glucose 2 giờ sau nghiệm pháp dung nạp ≥ 11,1 mmol/l; HbA1c ≥ 6,5%; glucose bất kỳ ≥ 11,1 mmol/l kèm triệu chứng.</p>
 <h4>1. Giống nhau</h4>
 <ul><li>Đều tăng glucose máu mạn tính, có thể có glucose niệu.</li>
 <li>Đều có thể có triệu chứng "4 nhiều": ăn nhiều, uống nhiều, đái nhiều, gầy nhiều.</li>
@@ -476,7 +487,8 @@ nen:[
 ]},
 
 {n:11,q:"Trình bày nguyên nhân và triệu chứng bệnh viêm cầu thận?",
-a:`<p>Viêm cầu thận là tình trạng viêm, tổn thương cầu thận (thường cả hai thận), phần lớn do cơ chế miễn dịch. Gồm 2 thể chính: <b>viêm cầu thận cấp</b> và <b>viêm cầu thận mạn</b>.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa, 2 thể: viêm cầu thận cấp và mạn.</li><li>Nguyên nhân VCT cấp: sau nhiễm liên cầu β tan huyết nhóm A (họng, da) 1–3 tuần; cơ chế phức hợp miễn dịch.</li><li>Nguyên nhân VCT mạn: từ VCT cấp không khỏi, bệnh hệ thống, không rõ nguyên nhân.</li><li>Triệu chứng: phù (mặt, mi mắt buổi sáng), đái ít, đái máu, tăng huyết áp; VCT mạn có thiếu máu, suy thận.</li></ol></div>
+<p>Viêm cầu thận là tình trạng viêm, tổn thương cầu thận (thường cả hai thận), phần lớn do cơ chế miễn dịch. Gồm 2 thể chính: <b>viêm cầu thận cấp</b> và <b>viêm cầu thận mạn</b>.</p>
 <h4>1. Nguyên nhân</h4>
 <p><b>a) Viêm cầu thận cấp</b></p>
 <ul><li>Hay gặp nhất: sau nhiễm <b>liên cầu khuẩn tan huyết β nhóm A</b> (viêm họng, viêm amidan, nhiễm trùng da – chốc lở) khoảng 1–3 tuần.</li>
@@ -517,7 +529,8 @@ nen:[
 ]},
 
 {n:12,q:"Trình bày các triệu chứng lâm sàng bệnh hệ hô hấp?",
-a:`<h4>1. Triệu chứng cơ năng</h4>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Cơ năng: ho, khạc đờm, ho ra máu, khó thở, đau ngực.</li><li>Toàn thân: sốt, tím tái…</li><li>Thực thể: nhìn – sờ – gõ – nghe (ran nổ, ran ẩm, ran rít ngáy, cọ màng phổi).</li><li>Các hội chứng thường gặp: đông đặc, tràn dịch, tràn khí màng phổi, phế quản…</li></ol></div>
+<h4>1. Triệu chứng cơ năng</h4>
 <ul><li><b>Ho:</b> phản xạ bảo vệ để tống dị vật, đờm ra ngoài.
 <ul><li>Ho khan (viêm họng, viêm phế quản giai đoạn đầu, tràn dịch màng phổi, u phổi) hoặc ho có đờm.</li>
 <li>Ho từng cơn, ho kéo dài; thời điểm: ho về sáng (giãn phế quản, COPD), về đêm (hen, suy tim trái), khi thay đổi tư thế.</li></ul></li>
@@ -556,7 +569,8 @@ nen:[
 {t:"Thích nghi của cơ thể trong suy hô hấp",src:"GT tr. 46",h:`<p>Phổi tăng thông khí; tuần hoàn tăng hoạt động; máu tăng hồng cầu (thận tăng erythropoietin), huy động máu dự trữ ở gan, lách; tế bào tận dụng tối đa oxy, H⁺ và CO₂ giúp phân ly nhanh HbO₂.</p>`}
 ]},
 {n:13,q:"Trình bày nguyên nhân và triệu chứng bệnh viêm phổi?",
-a:`<p><b>Định nghĩa:</b> viêm phổi là tình trạng viêm nhu mô phổi (phế nang, tổ chức kẽ, tiểu phế quản tận), thường do nhiễm khuẩn, gây đông đặc phổi.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa viêm phổi.</li><li>Nguyên nhân: nhiễm khuẩn (vi khuẩn – phế cầu hay gặp nhất, virus, nấm); không nhiễm khuẩn (hít, hóa chất, xạ trị); yếu tố thuận lợi.</li><li>Triệu chứng toàn thân và cơ năng: khởi phát đột ngột, rét run, sốt cao 39–40°C, đau ngực, ho, khạc đờm gỉ sắt, khó thở.</li><li>Thực thể và cận lâm sàng: hội chứng đông đặc; X-quang đám mờ hình tam giác; bạch cầu tăng.</li></ol></div>
+<p><b>Định nghĩa:</b> viêm phổi là tình trạng viêm nhu mô phổi (phế nang, tổ chức kẽ, tiểu phế quản tận), thường do nhiễm khuẩn, gây đông đặc phổi.</p>
 <h4>1. Nguyên nhân</h4>
 <p><b>a) Do nhiễm khuẩn (hay gặp nhất)</b></p>
 <ul><li><b>Vi khuẩn:</b> <b>phế cầu (Streptococcus pneumoniae)</b> – hay gặp nhất, gây viêm phổi thùy; Haemophilus influenzae, tụ cầu vàng, liên cầu, Klebsiella pneumoniae, trực khuẩn mủ xanh, E. coli (hay gặp trong viêm phổi bệnh viện); vi khuẩn không điển hình: Mycoplasma pneumoniae, Chlamydia, Legionella.</li>
@@ -596,7 +610,8 @@ nen:[
 ]},
 
 {n:14,q:"Trình bày nguyên nhân và triệu chứng bệnh viêm đường tiết niệu dưới?",
-a:`<p><b>Định nghĩa:</b> viêm đường tiết niệu dưới là tình trạng nhiễm khuẩn ở <b>bàng quang</b> (viêm bàng quang) và <b>niệu đạo</b> (viêm niệu đạo). Bệnh hay gặp ở <b>nữ giới</b>.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa: nhiễm khuẩn bàng quang, niệu đạo.</li><li>Nguyên nhân: vi khuẩn (E. coli hay gặp nhất); đường ngược dòng; yếu tố thuận lợi (nữ, tắc nghẽn, thủ thuật…).</li><li>Lâm sàng – hội chứng bàng quang: đái buốt, đái rắt, đau hạ vị, nước tiểu đục; thường không sốt.</li><li>Cận lâm sàng: tổng phân tích nước tiểu (bạch cầu, nitrit), cấy nước tiểu.</li></ol></div>
+<p><b>Định nghĩa:</b> viêm đường tiết niệu dưới là tình trạng nhiễm khuẩn ở <b>bàng quang</b> (viêm bàng quang) và <b>niệu đạo</b> (viêm niệu đạo). Bệnh hay gặp ở <b>nữ giới</b>.</p>
 <h4>1. Nguyên nhân</h4>
 <p><b>a) Vi khuẩn gây bệnh</b></p>
 <ul><li>Chủ yếu là vi khuẩn Gram âm đường ruột: <b>E. coli</b> (chiếm khoảng 80%), Proteus, Klebsiella, Enterobacter, trực khuẩn mủ xanh (Pseudomonas).</li>
@@ -631,7 +646,8 @@ nen:[
 ]},
 
 {n:15,q:"Trình bày các nguyên nhân, triệu chứng lâm sàng, cận lâm sàng, điều trị người bệnh viêm nội tâm mạc?",
-a:`<p><b>Định nghĩa:</b> viêm nội tâm mạc nhiễm khuẩn là tình trạng viêm, nhiễm khuẩn lớp nội tâm mạc (chủ yếu ở <b>van tim</b>), tạo thành các <b>sùi</b> chứa vi khuẩn, fibrin, tiểu cầu; vi khuẩn từ ổ sùi vào máu gây nhiễm khuẩn huyết kéo dài.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Nguyên nhân: liên cầu, tụ cầu vàng…; điều kiện thuận lợi (bệnh tim sẵn có); đường vào của vi khuẩn.</li><li>Lâm sàng: sốt kéo dài, toàn thân suy sụp, tiếng thổi tim thay đổi, dấu hiệu ngoài tim (ngón dùi trống, Osler, Janeway, Roth, tắc mạch, thận).</li><li>Cận lâm sàng: cấy máu (quan trọng nhất), siêu âm tim thấy sùi, xét nghiệm máu, nước tiểu.</li><li>Điều trị: kháng sinh sớm, diệt khuẩn, liều cao, tĩnh mạch, kéo dài; điều trị triệu chứng; ngoại khoa; phòng bệnh.</li></ol></div>
+<p><b>Định nghĩa:</b> viêm nội tâm mạc nhiễm khuẩn là tình trạng viêm, nhiễm khuẩn lớp nội tâm mạc (chủ yếu ở <b>van tim</b>), tạo thành các <b>sùi</b> chứa vi khuẩn, fibrin, tiểu cầu; vi khuẩn từ ổ sùi vào máu gây nhiễm khuẩn huyết kéo dài.</p>
 <h4>1. Nguyên nhân</h4>
 <p><b>a) Vi khuẩn gây bệnh</b></p>
 <ul><li><b>Liên cầu</b>, nhất là <b>liên cầu nhóm viridans</b> (từ răng miệng) – hay gặp nhất ở thể bán cấp, trên van đã tổn thương.</li>
@@ -685,7 +701,8 @@ nen:[
 ]},
 
 {n:16,q:"Trình bày nguyên nhân, triệu chứng, điều trị xơ gan?",
-a:`<p><b>Định nghĩa:</b> xơ gan là tình trạng tổn thương mạn tính, lan tỏa của gan: tế bào gan bị hoại tử, tổ chức xơ phát triển và các <b>nốt tân tạo</b> làm đảo lộn cấu trúc tiểu thùy gan; không hồi phục.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa xơ gan.</li><li>Nguyên nhân: rượu, viêm gan virus B/C, gan nhiễm mỡ, ứ mật, ứ máu, thuốc – hóa chất, ký sinh trùng, chuyển hóa.</li><li>Triệu chứng: còn bù nghèo nàn; mất bù có hội chứng suy tế bào gan và hội chứng tăng áp lực tĩnh mạch cửa; cận lâm sàng.</li><li>Điều trị: nguyên nhân; ăn uống – sinh hoạt; bảo vệ tế bào gan; cổ trướng; tăng áp lực tĩnh mạch cửa; biến chứng.</li></ol></div>
+<p><b>Định nghĩa:</b> xơ gan là tình trạng tổn thương mạn tính, lan tỏa của gan: tế bào gan bị hoại tử, tổ chức xơ phát triển và các <b>nốt tân tạo</b> làm đảo lộn cấu trúc tiểu thùy gan; không hồi phục.</p>
 <h4>1. Nguyên nhân</h4>
 <ul><li><b>Rượu</b> – nghiện rượu lâu năm (hay gặp ở nam giới).</li>
 <li><b>Viêm gan virus mạn tính:</b> virus viêm gan B (hay gặp nhất ở Việt Nam), C, D.</li>
@@ -743,7 +760,8 @@ nen:[
 ]},
 
 {n:17,q:"Trình bày nguyên nhân, triệu chứng, điều trị xuất huyết tiêu hóa?",
-a:`<p><b>Định nghĩa:</b> xuất huyết tiêu hóa (XHTH) là tình trạng máu chảy ra khỏi lòng mạch vào ống tiêu hóa, biểu hiện bằng nôn ra máu và/hoặc đi ngoài ra máu. Chia ra <b>XHTH trên</b> (tổn thương từ thực quản đến góc Treitz – thường gặp) và <b>XHTH dưới</b> (dưới góc Treitz). Đây là một cấp cứu nội – ngoại khoa.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa XHTH; phân biệt XHTH trên và dưới.</li><li>Nguyên nhân: tại ống tiêu hóa (loét DD–TT, vỡ giãn tĩnh mạch thực quản, thuốc…; XHTH dưới) và toàn thân.</li><li>Triệu chứng: dấu hiệu báo trước; nôn ra máu, phân đen, máu đỏ tươi; dấu hiệu mất máu; đánh giá mức độ.</li><li>Điều trị: hồi sức, truyền máu – dịch; điều trị theo nguyên nhân (loét, vỡ giãn tĩnh mạch); nội soi cầm máu, ngoại khoa.</li></ol></div>
+<p><b>Định nghĩa:</b> xuất huyết tiêu hóa (XHTH) là tình trạng máu chảy ra khỏi lòng mạch vào ống tiêu hóa, biểu hiện bằng nôn ra máu và/hoặc đi ngoài ra máu. Chia ra <b>XHTH trên</b> (tổn thương từ thực quản đến góc Treitz – thường gặp) và <b>XHTH dưới</b> (dưới góc Treitz). Đây là một cấp cứu nội – ngoại khoa.</p>
 <h4>1. Nguyên nhân</h4>
 <p><b>a) Nguyên nhân tại ống tiêu hóa – XHTH trên</b></p>
 <ul><li><b>Loét dạ dày – tá tràng</b>: nguyên nhân hay gặp nhất.</li>
@@ -798,7 +816,8 @@ nen:[
 ]},
 
 {n:18,q:"Trình bày triệu chứng và biến chứng bệnh Basedow?",
-a:`<p><b>Định nghĩa:</b> Basedow (bệnh Graves) là bệnh <b>cường giáp tự miễn</b>: cơ thể sinh ra kháng thể kích thích thụ thể TSH (TRAb) làm tuyến giáp to và tăng tiết hormon giáp (T3, T4). Hay gặp ở <b>nữ</b> (gấp 5–10 lần nam), tuổi 20–50.</p>
+a:`<div class="tlkey"><b>Khung trả lời nhanh (4 ý):</b><ol><li>Định nghĩa: cường giáp tự miễn (TRAb).</li><li>Lâm sàng: bướu giáp; hội chứng cường giáp (tim mạch, chuyển hóa, thần kinh, tiêu hóa, cơ, sinh dục); lồi mắt.</li><li>Cận lâm sàng: FT3, FT4 tăng, TSH giảm, TRAb dương tính…</li><li>Biến chứng: tim mạch, cơn cường giáp cấp (cơn bão giáp), mắt, suy kiệt, do điều trị.</li></ol></div>
+<p><b>Định nghĩa:</b> Basedow (bệnh Graves) là bệnh <b>cường giáp tự miễn</b>: cơ thể sinh ra kháng thể kích thích thụ thể TSH (TRAb) làm tuyến giáp to và tăng tiết hormon giáp (T3, T4). Hay gặp ở <b>nữ</b> (gấp 5–10 lần nam), tuổi 20–50.</p>
 <h4>1. Triệu chứng lâm sàng</h4>
 <p><b>a) Hội chứng cường giáp (nhiễm độc giáp)</b></p>
 <ul><li><b>Tim mạch:</b> hồi hộp, đánh trống ngực; <b>nhịp tim nhanh thường xuyên &gt; 100 lần/phút</b>, cả khi nghỉ ngơi và khi ngủ; có thể loạn nhịp (rung nhĩ); huyết áp tâm thu tăng, hiệu số huyết áp rộng; có thể nghe tiếng thổi tâm thu.</li>
