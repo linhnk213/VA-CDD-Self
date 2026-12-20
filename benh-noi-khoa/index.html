@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VA-CDD-Self – Bệnh nội khoa</title>
+<meta name="claude:search" content="Đề cương ôn tập tự luận môn Chăm sóc sức khỏe người lớn bệnh nội khoa (Cao đẳng Dược Hà Nội): 13 câu, đáp án chi tiết, kiến thức nền có trích trang giáo trình.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6f8f6;--card:#fff;--ink:#16211b;--mute:#5d6b63;--line:#dde5df;--pri:#0b6e8a;--pri2:#0a5670;--pribg:#e3f2f7;--ok:#167a4a;--okbg:#e3f4ea;--warn:#8a5a00;--warnbg:#fff4d6}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101512;--card:#18201b;--ink:#e9f0eb;--mute:#9fb0a6;--line:#2b3830;--pri:#4cc3e0;--pri2:#1d7f9c;--pribg:#12313b;--ok:#5fd39a;--okbg:#173326;--warn:#ffcf66;--warnbg:#3a2f12}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17.5px/1.6 "Be Vietnam Pro",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+button,select{font-family:inherit}
+header.hero{background:var(--pri2);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) max(4vw,14px) 20px}
+.hrow{max-width:860px;margin:0 auto}
+a.hback{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 16px 0 12px;margin:0 0 12px;border-radius:999px;background:#fff;color:#0a5670;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.hero b{display:block;font-size:clamp(24px,5.5vw,33px);line-height:1.2}
+.hero span{opacity:.92;font-size:15.5px}
+main{max-width:860px;margin:0 auto;padding:18px max(4vw,14px) 110px}
+.intro{background:var(--pribg);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:16px;font-size:16.5px}
+.intro p{margin:4px 0}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink);font:500 17px/1.45 "Be Vietnam Pro",sans-serif;cursor:pointer}
+.item:hover{border-color:var(--pri)}
+.qn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:64px;height:30px;padding:0 10px;border-radius:8px;background:var(--pri);color:#fff;font-weight:700;font-size:15.5px}
+.item .go{flex:none;margin-left:auto;color:var(--pri);font-weight:700}
+select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
+/* viewer */
+.viewer{position:fixed;top:0;right:0;bottom:0;left:0;z-index:20;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.viewer[hidden]{display:none}
+.vbar{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:10px;background:var(--pri2);color:#fff;padding:calc(8px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px));box-shadow:0 6px 12px -10px rgba(0,0,0,.45)}
+.lsel{flex:1 1 200px;min-height:42px;border-radius:10px;background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.55);font-weight:700;font-size:16.5px;padding:0 8px;text-overflow:ellipsis}
+.lsel option{color:#16211b;background:#fff}
+.vclose{flex:none;background:#fff;color:var(--pri2);border:0;border-radius:8px;min-height:40px;padding:0 14px;font:700 16px "Be Vietnam Pro",sans-serif;cursor:pointer}
+#app{max-width:860px;margin:0 auto;padding:18px max(4vw,14px) 120px}
+.stem{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--pri);border-radius:14px;padding:14px 16px;margin:10px 0 16px}
+.stem h1{font-size:clamp(20px,4.6vw,25px);line-height:1.35;margin:6px 0 0}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 16px 14px;margin-bottom:14px}
+.sec>h2{font-size:19px;color:var(--ok);margin:10px 0 4px}
+.sec h4{font-size:18px;color:var(--pri);margin:18px 0 6px}
+.sec ul,.sec ol{padding-left:22px;margin:6px 0}
+.sec li{margin:4px 0}
+.sec p{margin:8px 0}
+.tbl{width:100%;border-collapse:collapse;font-size:16px;margin:8px 0}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+.tbl th{background:var(--pribg)}
+.tblw{overflow-x:auto}
+.tip{background:var(--warnbg);border-radius:10px;padding:10px 12px}
+.flag{background:var(--warnbg);border:1px solid rgba(160,110,0,.35);border-radius:10px;padding:10px 12px;margin:6px 0}
+.flag .h{display:block;font-weight:700;color:var(--warn)}
+details.nen{border:1.5px solid var(--pri);border-radius:14px;background:var(--card);margin-bottom:14px}
+details.nen>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--pri);list-style:none;font-size:17.5px}
+details.nen>summary::-webkit-details-marker{display:none}
+details.nen>summary::before{content:"▸ "}
+details.nen[open]>summary::before{content:"▾ "}
+details.nen>summary small{display:block;font-weight:500;color:var(--mute);font-size:14.5px}
+.nbody{padding:0 16px 12px}
+.nitem{border-top:1px solid var(--line);padding:10px 0}
+.nitem h3{font-size:17px;margin:0 0 2px}
+.src{display:inline-block;font-size:14px;font-weight:700;color:var(--pri);background:var(--pribg);border-radius:999px;padding:1px 10px;margin-bottom:4px}
+.nitem ul{padding-left:22px;margin:4px 0}
+.nitem p{margin:6px 0}
+.navrow{display:flex;gap:8px;justify-content:space-between;margin-top:20px;flex-wrap:wrap}
+.btn{font:600 16.5px "Be Vietnam Pro",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+.totop{position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;width:46px;height:46px;border-radius:50%;border:0;background:var(--pri);color:#fff;font-size:22px;box-shadow:0 4px 12px rgba(0,0,0,.3);cursor:pointer;display:none}
+.totop.on{display:block}
+@media (min-width:1024px){.hrow,main,#app{max-width:980px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hrow"><a class="hback" href="../">‹ Các môn VA-CDD-Self</a><b>Bệnh nội khoa</b><span>CSSK người lớn bệnh nội khoa · Đề cương ôn tập tự luận · 13 câu · đáp án và kiến thức nền theo giáo trình CSSK người bệnh nội khoa – Trường CĐ Dược Hà Nội</span></div></header>
+<main>
+ <div class="intro"><p><b>Đề cương:</b> Phần I gồm câu 1–7, mỗi câu 3 điểm; Phần II gồm câu 8–13, mỗi câu 4 điểm.</p><p>Mỗi câu có <b>đáp án</b>, bên dưới là mục <b>Kiến thức nền</b> (bấm để mở) ghi rõ trang giáo trình. Câu nào giáo trình không có bài riêng (đau thắt ngực, viêm cầu thận cấp) thì có ghi chú vàng ngay đầu mục đó.</p></div>
+ <div class="list" id="list"></div>
+</main>
+<div class="viewer" id="viewer" hidden>
+ <div class="vbar"><select class="lsel" id="sel" aria-label="Chọn câu"></select><button class="vclose" id="vclose" type="button">Đóng ✕</button></div>
+ <div id="app"></div>
+</div>
+<button class="totop" id="totop" type="button" aria-label="Về đầu trang">↑</button>
+<script>
+const DC=[
+{n:1,q:"Anh (chị) hãy trình bày tiến triển, biến chứng và điều trị người bệnh tăng huyết áp?",
+a:`<h4>1. Tiến triển</h4>
+<ul><li>Tăng huyết áp (THA) là bệnh <b>mạn tính, tiến triển kéo dài và ngày càng nặng dần</b> nếu không được điều trị và chăm sóc tốt; để lại di chứng rất nặng, có thể tử vong do biến chứng của bệnh hoặc do tai biến điều trị.</li>
+<li>Theo WHO, bệnh đi qua 3 giai đoạn:
+ <ul><li><b>Giai đoạn I:</b> THA thật sự nhưng chưa có tổn thương thực thể ở các cơ quan.</li>
+ <li><b>Giai đoạn II:</b> có ít nhất một biến đổi ở cơ quan: dày thất trái; hẹp động mạch võng mạc; albumin/protein niệu, ure – creatinin máu tăng nhẹ; mảng vữa xơ động mạch.</li>
+ <li><b>Giai đoạn III:</b> có dấu hiệu chức năng và thực thể do tổn thương cơ quan đích: tim (suy tim trái, cơn đau thắt ngực, nhồi máu cơ tim), não (tai biến mạch não, bệnh não THA), đáy mắt (xuất huyết, xuất tiết, phù gai thị), thận (suy thận), mạch máu (phồng tách, tắc động mạch).</li></ul></li>
+<li><b>THA ác tính</b> (tiến triển nhanh): huyết áp tối thiểu rất cao (&gt; 130 mmHg), đáy mắt giai đoạn III–IV, có biến chứng ở thận, tim, não, thường ở người trẻ &lt; 40 tuổi, tử vong trong vòng 2–3 năm.</li></ul>
+<h4>2. Biến chứng</h4>
+<ul><li><b>Tim mạch</b> – suy tim và bệnh mạch vành là hai biến chứng chính, gây tử vong cao nhất:
+ <ul><li>Dày thất trái (biến chứng sớm) → suy tim trái (khó thở khi gắng sức, hen tim, phù phổi cấp) → suy tim toàn bộ (phù, gan to, tĩnh mạch cổ nổi).</li>
+ <li>Suy mạch vành: cơn đau thắt ngực, rối loạn nhịp; biến chứng nhồi máu cơ tim.</li></ul></li>
+<li><b>Não:</b> nhũn não, xuất huyết não; tai biến mạch não thoáng qua (triệu chứng thần kinh khu trú không quá 24 giờ); bệnh não do THA (lú lẫn, hôn mê, co giật, nôn, nhức đầu dữ dội).</li>
+<li><b>Thận:</b> vữa xơ động mạch thận sớm và nhanh; xơ thận gây suy thận dần dần; hoại tử dạng tơ huyết tiểu động mạch thận gây THA ác tính.</li>
+<li><b>Mạch máu:</b> THA tạo điều kiện hình thành vữa xơ động mạch; phồng động mạch chủ bóc tách.</li>
+<li><b>Mắt</b> (tổn thương đáy mắt theo Keith – Wagener – Barker): GĐ1 tiểu động mạch cứng, bóng; GĐ2 tiểu động mạch hẹp, dấu bắt chéo (Gunn); GĐ3 xuất huyết, xuất tiết võng mạc; GĐ4 phù gai thị.</li></ul>
+<h4>3. Điều trị</h4>
+<p><b>a) Nguyên tắc</b></p>
+<ul><li>Cho người bệnh nghỉ ngơi, tránh xúc động.</li>
+<li>Dùng thuốc hạ huyết áp, thuốc lợi tiểu và an thần.</li>
+<li>Chế độ ăn: chất dễ tiêu, hạn chế muối, tránh chất kích thích.</li>
+<li>Giải quyết nguyên nhân nếu là THA thứ phát.</li>
+<li>Kiểm tra huyết áp thường xuyên để xử trí kịp thời.</li></ul>
+<p><b>b) Điều trị theo từng cá nhân</b></p>
+<ul><li><b>Không dùng thuốc</b> (thay đổi lối sống): giảm cân nặng; tăng hoạt động thể lực; điều chỉnh các yếu tố nguy cơ (giảm muối, bỏ thuốc lá, hạn chế rượu bia).</li>
+<li><b>Dùng thuốc</b> – một trong các nhóm:
+ <ul><li>Lợi tiểu (hydroclorothiazid…).</li>
+ <li>Chẹn giao cảm alpha hoặc beta.</li>
+ <li>Ức chế calci.</li>
+ <li>Ức chế men chuyển, ức chế thụ thể angiotensin II.</li></ul></li></ul>
+<p class="tip">Ghi nhớ: điều trị THA là điều trị <b>lâu dài, liên tục</b>, kết hợp thay đổi lối sống với thuốc, và theo dõi huyết áp đều đặn.</p>`,
+nen:[
+{t:"Định nghĩa và phân độ tăng huyết áp",src:"GT tr. 9, 12",h:`<p>Theo JNC VII: THA khi huyết áp tối đa ≥ 140 mmHg và/hoặc tối thiểu ≥ 90 mmHg (tr. 9). Bảng xếp loại (tr. 12):</p><div class="tblw"><table class="tbl"><tr><th>Loại</th><th>Tâm thu</th><th>Tâm trương</th></tr><tr><td>Bình thường</td><td>&lt; 130</td><td>&lt; 85</td></tr><tr><td>Bình thường cao</td><td>130–139</td><td>85–89</td></tr><tr><td>THA độ I</td><td>140–159</td><td>90–99</td></tr><tr><td>THA độ II</td><td>160–179</td><td>100–109</td></tr><tr><td>THA độ III</td><td>≥ 180</td><td>≥ 110</td></tr></table></div>`},
+{t:"Nguyên nhân và yếu tố thuận lợi",src:"GT tr. 9–10",h:`<ul><li><b>THA nguyên phát</b> chiếm tới khoảng 90%.</li><li><b>THA thứ phát:</b> bệnh thận (viêm cầu thận cấp, mạn, thận đa nang, hẹp động mạch thận…), nội tiết (Cushing, Conn, u tủy thượng thận), tim mạch (hẹp eo động mạch chủ…), thuốc (thuốc ngừa thai, corticoid, cam thảo), nhiễm độc thai nghén…</li><li><b>Yếu tố thuận lợi:</b> gia đình, tâm lý – xã hội, ăn nhiều muối, uống nhiều rượu.</li></ul>`},
+{t:"Cơ chế dẫn tới dày thất trái và suy tim",src:"GT tr. 10",h:`<p>Sức cản ngoại biên tăng dần → tim tăng hoạt động bù trừ → dày thất trái; lâu dần lưu lượng tim giảm, cuối cùng đưa đến suy tim. Động mạch lớn cứng dần cũng làm tăng công tim.</p>`},
+{t:"Triệu chứng lâm sàng",src:"GT tr. 11",h:`<ul><li>Nhức đầu, mất ngủ, hoa mắt, tim đập mạnh tùy giai đoạn.</li><li>Đo thấy huyết áp tăng; có thể phát hiện dày thất trái, dấu hiệu suy tim; khám thần kinh, khám mắt để tìm biến chứng.</li></ul>`},
+{t:"Phòng bệnh – thay đổi lối sống",src:"GT tr. 16–17",h:`<ul><li>Tránh béo phì; tăng hoạt động thể lực 30–40 phút mỗi ngày.</li><li>Muối &lt; 6 g/ngày (natri &lt; 2,4 g).</li><li>Hạn chế rượu: không quá 30 ml ethanol/ngày ở nam (nữ một nửa).</li><li>Bỏ thuốc lá; giảm mỡ bão hòa; đủ kali, calci, magnesi; theo dõi huyết áp.</li></ul>`},
+{t:"Chăm sóc: theo dõi khi dùng thuốc",src:"GT tr. 16",h:`<p>Theo dõi dấu hiệu sinh tồn, tổn thương mắt – thận – tim; đặc biệt chú ý thuốc có thể gây <b>hạ huyết áp tư thế đứng</b> hoặc thuốc hạ áp mạnh.</p>`}
+]},
+
+{n:2,q:"Anh (chị) hãy trình bày nguyên nhân, triệu chứng, biến chứng, điều trị, phòng bệnh chăm sóc người bệnh hẹp van 2 lá?",
+a:`<p><b>Định nghĩa:</b> bình thường diện tích lỗ van 2 lá 4–6 cm²; &lt; 4 cm² là hẹp van 2 lá, &lt; 2,5 cm² là hẹp khít.</p>
+<h4>1. Nguyên nhân</h4>
+<ul><li>Phần lớn hẹp van 2 lá do <b>thấp tim</b>.</li></ul>
+<h4>2. Triệu chứng</h4>
+<p><b>a) Lâm sàng</b></p>
+<ul><li><b>Hẹp ít:</b> không có triệu chứng cơ năng, thường phát hiện tình cờ. Khám tim điển hình: <b>rung miu, rung tâm trương ở mỏm tim, T1 đanh</b> (T2 đanh ở đáy).</li>
+<li><b>Hẹp nhiều:</b> hồi hộp, nuốt nghẹn, <b>ho khạc ra máu</b>, khó thở khi gắng sức (cơn hen tim), nặng hơn dễ bị phù phổi cấp.</li></ul>
+<p><b>b) Cận lâm sàng</b></p>
+<ul><li>X quang tim phổi: cung giữa trái (nhĩ trái) to ra; rốn phổi đậm. Chụp thực quản nghiêng có uống baryt: thực quản bị chèn ép.</li>
+<li>Điện tâm đồ: trục phải, dày nhĩ trái, dày thất phải.</li>
+<li>Siêu âm tim: chẩn đoán xác định – van 2 lá di động song song cùng chiều (TM), diện tích mở van thì tâm trương &lt; 2,5 cm² (2D).</li></ul>
+<h4>3. Biến chứng</h4>
+<ul><li><b>Suy tim:</b> thường gây suy tim phải trước.</li>
+<li><b>Rối loạn nhịp tim:</b> nhịp nhanh xoang, ngoại tâm thu, rung nhĩ…</li>
+<li><b>Tắc mạch:</b> máu ứ ở nhĩ trái dễ hình thành cục máu đông.</li>
+<li><b>Biến chứng phổi:</b> phù phổi cấp, phù phổi mạn, viêm phổi.</li>
+<li><b>Viêm nội tâm mạc nhiễm khuẩn.</b></li></ul>
+<h4>4. Điều trị</h4>
+<ul><li><b>Chưa có biến chứng:</b> không cần điều trị thuốc; người bệnh tránh gắng sức thể lực, tránh sang chấn tinh thần, tránh viêm nhiễm ở phổi và đường hô hấp.</li>
+<li><b>Có biến chứng:</b> điều trị tùy theo biến chứng; điều trị triệt để bằng <b>phẫu thuật</b> (tách van, thay van tim).</li></ul>
+<h4>5. Phòng bệnh</h4>
+<ul><li>Người mới bị thấp tim phải tích cực điều trị thấp tim: penicillin, corticoid, aspirin; tiêm phòng thấp đều đặn theo lịch của thầy thuốc.</li>
+<li>Tránh thai nghén; nếu có thai thì khi chuyển dạ cần giúp đẻ sớm bằng thủ thuật (forceps, giác hút, mổ đẻ…).</li></ul>
+<h4>6. Chăm sóc (giáo dục sức khỏe là trọng tâm)</h4>
+<p><b>a) Thay đổi lối sống phù hợp</b></p>
+<ul><li>Hạn chế lao động thể lực, chuyển đổi công việc nếu cần; tránh mọi hoạt động gắng sức, sang chấn.</li>
+<li>Phụ nữ hạn chế sinh đẻ: chỉ nên có một con, có con sớm và được quản lý thai sản chặt chẽ.</li>
+<li>Hạn chế muối, không ăn quá no, không hút thuốc, không uống rượu, hạn chế đồ uống có cafein.</li>
+<li>Theo dõi thường xuyên tại chuyên khoa tim mạch để dùng thuốc theo chỉ định hoặc nhập viện tách van, thay van kịp thời.</li></ul>
+<p><b>b) Hạn chế tiến triển, ngăn ngừa biến chứng</b></p>
+<ul><li>Tiêm phòng thấp thường xuyên – giúp tổn thương van không nặng thêm và không lan sang van khác.</li>
+<li>Dùng kháng sinh tích cực khi có nhiễm khuẩn dù nhỏ, để phòng viêm nội tâm mạc nhiễm khuẩn.</li>
+<li>Điều trị ngoại khoa khi có chỉ định.</li>
+<li>Đến khám ngay khi có: khó thở khi gắng sức, ho kéo dài, ho máu, sốt kéo dài, cơn đau thắt ngực, phù chi dưới.</li></ul>`,
+nen:[
+{t:"Sinh lý bệnh hẹp van 2 lá",src:"GT tr. 22",h:`<ul><li>Van hẹp cản trở máu từ nhĩ trái xuống thất trái → giảm lưu lượng tim.</li><li>Tăng áp lực nhĩ trái và tiểu tuần hoàn → suy tim phải.</li><li>Máu ứ ở phổi khi gắng sức → dễ phù phổi cấp.</li></ul>`},
+{t:"Vì sao hẹp 2 lá hay ho ra máu",src:"GT tr. 4",h:`<p>Hẹp van 2 lá là nguyên nhân ho ra máu thường gặp nhất trong bệnh tim: máu ứ ở phổi làm tăng áp lực mao mạch phổi, vỡ mao mạch gây ho ra máu.</p>`},
+{t:"Rung miu và tiếng tim",src:"GT tr. 6–7",h:`<p>Rung miu: đặt tay lên vùng ngực có cảm giác rung như đặt lên lưng mèo, do tiếng thổi/rung quá lớn. T1 trầm và dài do đóng van nhĩ thất; T2 cao và ngắn do đóng van động mạch.</p>`},
+{t:"Thấp tim cũng gây hở và hẹp hở van 2 lá",src:"GT tr. 23–24",h:`<p>Hở van 2 lá thực tổn và hẹp hở van 2 lá chủ yếu cũng do thấp tim; phòng bệnh giống hẹp van 2 lá.</p>`},
+{t:"Bệnh nhân van tim ở nước ta thường vào viện muộn",src:"GT tr. 25",h:`<p>Thường vào viện khi đã suy tim hoặc có biến chứng, nên phát hiện sớm và giáo dục sức khỏe là hai nội dung chủ yếu.</p>`}
+]},
+
+{n:3,q:"Anh (chị) hãy trình bày nhận định, chẩn đoán chăm sóc người bệnh viêm phế quản?",
+a:`<h4>1. Nhận định</h4>
+<p><b>a) Hỏi bệnh</b></p>
+<ul><li>Tiền sử viêm nhiễm ở tai – mũi – họng.</li>
+<li>Nghề nghiệp, môi trường làm việc (khói bụi, hóa chất).</li>
+<li>Có hút thuốc lá, thuốc lào không?</li>
+<li>Hoàn cảnh xuất hiện bệnh: có nhiễm lạnh đột ngột hoặc tiếp xúc hóa chất không?</li>
+<li>Triệu chứng cơ năng: đau rát sau xương ức, ho, khạc đờm…</li>
+<li>Các biểu hiện khác: ăn, ngủ, đại tiểu tiện…</li></ul>
+<p><b>b) Thăm khám và thu thập thông tin từ hồ sơ bệnh án</b></p>
+<ul><li><b>Toàn trạng:</b> thể trạng chung; dấu hiệu nhiễm khuẩn hô hấp trên: đau họng, ho khan, đau rát bỏng ở ngực…</li>
+<li><b>Dấu hiệu sinh tồn:</b> mạch, nhiệt độ, huyết áp, nhịp thở.</li>
+<li><b>Hô hấp:</b> quan sát kiểu thở, tính chất thở; quan sát đờm (số lượng, tính chất, màu sắc); nghe phổi có ran ẩm, ran rít, ran ngáy không.</li>
+<li>Nhận xét các xét nghiệm đã có (công thức máu, X quang, xét nghiệm đờm).</li></ul>
+<h4>2. Chẩn đoán chăm sóc</h4>
+<p>Dựa vào thông tin nhận định, các chẩn đoán có thể là:</p>
+<ol><li>Đau rát vùng ngực, ho khan do nhiễm khuẩn.</li>
+<li>Lo lắng về tình trạng bệnh.</li>
+<li>Giảm (mất) năng lượng do ho nhiều và nhiễm khuẩn.</li>
+<li>Mất nước do sốt và khạc nhiều đờm.</li>
+<li>Thiếu kiến thức tự chăm sóc và phòng bệnh.</li></ol>`,
+nen:[
+{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình chỉ có bài viêm phế quản cấp</span>Câu hỏi ghi "viêm phế quản"; đáp án theo bài Chăm sóc người bệnh viêm phế quản cấp (Bài 6).</p>`},
+{t:"Nhận định – hỏi bệnh và thăm khám",src:"GT tr. 32–33",h:`<p>Toàn bộ mục 6.1 của Bài 6: hỏi tiền sử TMH, nghề nghiệp, thuốc lá, hoàn cảnh khởi bệnh, triệu chứng; khám toàn trạng, dấu hiệu sinh tồn, hô hấp và nhận xét xét nghiệm.</p>`},
+{t:"Chẩn đoán chăm sóc",src:"GT tr. 33",h:`<p>5 chẩn đoán: đau rát ngực – ho khan; lo lắng; giảm năng lượng; mất nước; thiếu kiến thức.</p>`},
+{t:"Triệu chứng để đối chiếu khi nhận định",src:"GT tr. 31–32",h:`<ul><li>Giai đoạn viêm khô (3–4 ngày): rát bỏng sau xương ức, ho khan, sốt, ran rít, ran ngáy.</li><li>Giai đoạn viêm ướt (4–5 ngày): khó thở nhẹ, khạc đờm nhày rồi vàng/xanh, ran ẩm.</li><li>Cận lâm sàng: bạch cầu tăng, máu lắng tăng vừa, X quang hai rốn phổi đậm.</li></ul>`},
+{t:"Kế hoạch chăm sóc tiếp theo",src:"GT tr. 33",h:`<p>Giải quyết bất thường hô hấp; chăm sóc tâm lý; đảm bảo dinh dưỡng; thực hiện y lệnh; giáo dục sức khỏe.</p>`}
+]},
+
+{n:4,q:"Anh (chị) hãy trình bày nguyên nhân, điều kiện thuận lợi và triệu chứng lâm sàng của viêm phế quản cấp?",
+a:`<p><b>Định nghĩa:</b> viêm phế quản cấp là tình trạng viêm nhiễm cấp tính niêm mạc các phế quản lớn và trung bình.</p>
+<h4>1. Nguyên nhân</h4>
+<ul><li><b>Nhiễm khuẩn đường hô hấp trên:</b>
+ <ul><li>Vi khuẩn: thường gặp phế cầu, liên cầu…</li>
+ <li>Virus: thường gặp adenovirus; các bệnh truyền nhiễm như cúm, sởi, ho gà…</li></ul></li>
+<li><b>Hít phải hơi độc:</b> khí clo, amoniac, acid, dung môi công nghiệp, chất độc hóa học, khói thuốc lá, thuốc lào…</li>
+<li><b>Dị ứng:</b> gặp ở người bị hen, mề đay, phù Quincke.</li></ul>
+<h4>2. Điều kiện thuận lợi</h4>
+<ul><li>Thay đổi thời tiết: độ ẩm không khí cao, nhiễm lạnh đột ngột.</li>
+<li>Cơ thể suy mòn, còi xương, suy dinh dưỡng, suy giảm miễn dịch.</li>
+<li>Ứ đọng ở phổi do suy tim.</li>
+<li>Môi trường ẩm thấp, nhiều khói bụi.</li></ul>
+<h4>3. Triệu chứng lâm sàng</h4>
+<p>Khởi phát bằng: sổ mũi, hắt hơi, rát bỏng ở họng, ho khan; sau đó viêm lan xuống đường hô hấp dưới, diễn biến qua hai giai đoạn:</p>
+<p><b>a) Giai đoạn viêm khô</b> (kéo dài 3–4 ngày)</p>
+<ul><li>Cảm giác rát bỏng sau xương ức, tăng lên khi ho.</li>
+<li>Ho: đầu tiên ho khan, ho ông ổng, ho từng cơn, sau có đờm.</li>
+<li>Sốt vừa hoặc sốt cao 39–40 °C.</li>
+<li>Nghe phổi: ran rít, ran ngáy rải rác.</li>
+<li>Mệt mỏi, khó chịu, đau mình mẩy, chán ăn.</li></ul>
+<p><b>b) Giai đoạn viêm ướt</b> (kéo dài 4–5 ngày)</p>
+<ul><li>Khó thở nhẹ; nếu nặng: khó thở rõ, co kéo lồng ngực, tím, thở nhanh.</li>
+<li>Ho khan hoặc ho có đờm nhày mủ (có thể kéo dài vài ba tuần).</li>
+<li>Khạc đờm: đầu tiên nhày trong, sau màu vàng, xanh.</li>
+<li>Khám phổi: ran ẩm, ran ngáy, ran rít.</li></ul>`,
+nen:[
+{t:"Định nghĩa, đối tượng dễ mắc",src:"GT tr. 31",h:`<p>Bệnh gặp ở mọi lứa tuổi, trẻ nhỏ và người già dễ mắc; khỏi hẳn nếu điều trị sớm và triệt để.</p>`},
+{t:"Cận lâm sàng",src:"GT tr. 32",h:`<ul><li>Bạch cầu tăng, đa nhân trung tính tăng; tốc độ máu lắng tăng vừa.</li><li>X quang: hai rốn phổi đậm.</li><li>Cấy đờm: nhiều loại vi khuẩn.</li></ul>`},
+{t:"Tiến triển – biến chứng",src:"GT tr. 32",h:`<p>Điều trị sớm, triệt để thì khỏi hoàn toàn, có thể tái phát. Biến chứng: phế quản phế viêm (trẻ em); khởi phát cơn hen phế quản, nhất là hen nhiễm khuẩn.</p>`},
+{t:"Điều trị và phục hồi",src:"GT tr. 32",h:`<p>Kháng sinh nếu do nhiễm khuẩn; giảm ho, long đờm; hạ sốt; giãn phế quản, kháng histamin nếu co thắt. Phục hồi: ăn uống, nghỉ ngơi hợp lý, bỏ thuốc lá, tránh lạnh, tránh khói bụi, điều trị ổ nhiễm khuẩn TMH, tập thở.</p>`}
+]},
+
+{n:5,q:"Anh (chị) hãy trình bày triệu chứng lâm sàng, biến chứng và điều trị của bệnh viêm phổi?",
+a:`<p>Triệu chứng dưới đây là của <b>viêm phổi thùy</b> (thể điển hình trong giáo trình).</p>
+<h4>1. Triệu chứng lâm sàng</h4>
+<p><b>a) Toàn thân – hội chứng nhiễm khuẩn</b></p>
+<ul><li>Bệnh xảy ra đột ngột bằng cơn rét run.</li>
+<li>Sốt cao 39–40 °C.</li>
+<li>Môi khô, lưỡi bẩn; mạch nhanh, mặt đỏ.</li></ul>
+<p><b>b) Cơ năng</b></p>
+<ul><li>Đau ngực bên phổi bị tổn thương.</li>
+<li>Ho: lúc đầu ho khan, sau ho có đờm.</li>
+<li>Khạc đờm quánh dính màu <b>gạch non hay màu gỉ sắt</b>.</li>
+<li>Khó thở: thở nhanh nông 25–40 lần/phút; có thể tím môi nhẹ, mụn herpes ở mép môi.</li></ul>
+<p><b>c) Thực thể</b></p>
+<ul><li>Khám phổi: <b>hội chứng đông đặc</b> (rung thanh tăng, gõ đục, rì rào phế nang giảm), ngoài ra có <b>ran nổ</b>.</li></ul>
+<h4>2. Biến chứng</h4>
+<ul><li><b>Suy hô hấp cấp:</b> khó thở dữ dội, môi và đầu chi tím, thở rất nhanh 60–70 lần/phút, mạch rất nhanh.</li>
+<li><b>Suy tuần hoàn cấp:</b> khó thở dữ dội, thở rất nhanh, môi – đầu chi tím tái, mạch nhanh nhỏ, huyết áp hạ.</li>
+<li><b>Áp xe phổi:</b> nhiễm trùng nặng, ho và khạc ra mủ.</li></ul>
+<h4>3. Điều trị</h4>
+<ul><li><b>Điều trị nguyên nhân:</b> kháng sinh liều cao, phổ rộng.</li>
+<li><b>Điều trị triệu chứng:</b>
+ <ul><li>Giảm khó thở: tư thế đầu cao, thông thoáng đường thở, thở oxy.</li>
+ <li>Hạ sốt: thuốc hạ nhiệt, chườm mát.</li>
+ <li>Giảm ho, long đờm.</li></ul></li>
+<li><b>Phục hồi chức năng:</b> vỗ rung lồng ngực, tập thở.</li></ul>`,
+nen:[
+{t:"Định nghĩa và phân loại",src:"GT tr. 35",h:`<p>Viêm phổi là viêm nhiễm kết dính ở nhu mô phổi (phế nang, túi phế nang, ống phế nang, tổ chức liên kết, tiểu phế quản tận cùng). Hai loại: viêm phổi thùy (người trẻ) và phế quản phế viêm (người già, trẻ nhỏ).</p>`},
+{t:"Nguyên nhân và điều kiện thuận lợi",src:"GT tr. 35",h:`<ul><li>Phế cầu chiếm 70–80%; ngoài ra liên cầu, tụ cầu, trực khuẩn Gram âm.</li><li>Thuận lợi: nhiễm lạnh, thuốc lá, giảm phản xạ ho, cơ thể suy yếu, suy giảm miễn dịch, sặc thức ăn, dị vật.</li></ul>`},
+{t:"Cận lâm sàng",src:"GT tr. 36",h:`<ul><li>Bạch cầu tăng, chủ yếu đa nhân trung tính; máu lắng tăng cao.</li><li>Cấy đờm tìm vi khuẩn.</li><li>X quang: đám mờ đồng đều hình tam giác, đỉnh quay vào trong, đáy quay ra ngoài.</li></ul>`},
+{t:"Không dùng an thần khi người bệnh vật vã",src:"GT tr. 38",h:`<p>Vật vã, kích thích, rối loạn ý thức có thể là dấu hiệu thiếu oxy não – phải giải quyết thông khí, không dùng thuốc an thần gây ngủ.</p>`}
+]},
+{n:6,q:"Anh (chị) hãy trình bày nhận định, chẩn đoán chăm sóc người bệnh xơ gan?",
+a:`<h4>1. Nhận định</h4>
+<p><b>a) Hỏi bệnh</b></p>
+<ul><li>Phát hiện triệu chứng cơ năng: mệt mỏi, chán ăn, ăn khó tiêu, rối loạn tiêu hóa, đau hạ sườn phải, chảy máu cam, chảy máu chân răng; sức khỏe toàn thân và khả năng lao động giảm sút.</li>
+<li>Tiền sử bệnh tật: viêm gan virus, nghiện rượu, sốt rét…</li></ul>
+<p><b>b) Thăm khám</b> – khám lâm sàng và cận lâm sàng để xác định người bệnh ở giai đoạn <b>xơ gan tiềm tàng</b> (còn bù) hay <b>mất bù</b>:</p>
+<ul><li>Quan sát toàn trạng, tình trạng tinh thần, da và niêm mạc (vàng da, xạm da, xuất huyết dưới da).</li>
+<li>Khám phát hiện: xuất huyết, phù, gan to, lách to, cổ trướng, tuần hoàn bàng hệ…</li>
+<li>Đo mạch, huyết áp, nhiệt độ, nhịp thở; số lượng và tính chất nước tiểu, phân; cân nặng (nếu có phù) và đo vòng bụng khi có cổ trướng.</li></ul>
+<p><b>c) Thu thập kết quả xét nghiệm</b> – siêu âm gan, soi ổ bụng, nội soi thực quản – dạ dày; tham khảo hồ sơ bệnh án.</p>
+<h4>2. Chẩn đoán chăm sóc</h4>
+<ol><li>Người bệnh gầy sút, ăn kém do chức năng gan suy giảm.</li>
+<li>Cổ trướng và phù do tăng áp lực tĩnh mạch cửa và giảm áp lực keo.</li>
+<li>Nguy cơ biến chứng chảy máu tiêu hóa do vỡ giãn tĩnh mạch thực quản.</li>
+<li>Nguy cơ biến chứng hôn mê gan do suy tế bào gan.</li>
+<li>Người bệnh không biết cách ngăn ngừa và hạn chế tiến triển của bệnh do thiếu kiến thức về bệnh.</li></ol>`,
+nen:[
+{t:"Nhận định và chẩn đoán chăm sóc",src:"GT tr. 47–48",h:`<p>Mục 6.1 (hỏi bệnh, thăm khám, thu thập xét nghiệm) và mục 6.2 (5 chẩn đoán chăm sóc) của Bài 9.</p>`},
+{t:"Triệu chứng xơ gan tiềm tàng (còn bù)",src:"GT tr. 45",h:`<p>Triệu chứng nghèo nàn: mệt, chán ăn, khó tiêu; phân lúc lỏng lúc táo (lỏng là chủ yếu), trướng hơi; đau nhẹ hạ sườn phải; chảy máu cam, chân răng; có thể gan, lách to.</p>`},
+{t:"Xơ gan mất bù: hai hội chứng",src:"GT tr. 45",h:`<ul><li><b>Suy chức năng gan:</b> toàn trạng giảm sút, rối loạn tiêu hóa, vàng da, xạm da, xuất huyết dưới da, phù hai chi dưới mềm ấn lõm, gan thường teo nhỏ, cổ trướng dịch thấm.</li><li><b>Tăng áp lực tĩnh mạch cửa:</b> lách to, cổ trướng, tuần hoàn bàng hệ cửa – chủ vùng trên rốn và hai bên mạn sườn.</li></ul>`},
+{t:"Cận lâm sàng",src:"GT tr. 45–46",h:`<ul><li>Thiếu máu, tiểu cầu giảm; albumin giảm, gamma globulin tăng, A/G &lt; 1; tỷ lệ prothrombin giảm; NH₃ máu tăng; bilirubin, transaminase tăng.</li><li>Siêu âm: bờ gan không đều, cổ trướng, lách to, tĩnh mạch cửa &gt; 1,2 cm.</li><li>Nội soi: giãn tĩnh mạch thực quản độ 1–4.</li></ul>`},
+{t:"Biến chứng (cơ sở các chẩn đoán \"nguy cơ\")",src:"GT tr. 46",h:`<p>Chảy máu tiêu hóa do vỡ giãn tĩnh mạch thực quản; ung thư hóa; dễ nhiễm khuẩn; hôn mê gan (sau nhiễm khuẩn, nhiễm độc, xuất huyết tiêu hóa); nhiễm khuẩn dịch cổ trướng.</p>`},
+{t:"Nguyên nhân thường gặp ở Việt Nam",src:"GT tr. 44",h:`<p>Viêm gan virus (B, C), rượu, suy dinh dưỡng, ứ máu – ứ mật kéo dài trong gan.</p>`}
+]},
+
+{n:7,q:"Anh (chị) hãy trình bày nguyên nhân và triệu chứng lâm sàng của xuất huyết tiêu hóa?",
+a:`<p><b>Định nghĩa:</b> xuất huyết tiêu hóa là máu thoát ra khỏi thành mạch đường tiêu hóa, chảy vào lòng ống tiêu hóa – là một cấp cứu nội và ngoại khoa.</p>
+<h4>1. Nguyên nhân</h4>
+<ul><li><b>Bệnh lý tại dạ dày – tá tràng:</b> loét dạ dày, loét hành tá tràng, ung thư dạ dày, viêm dạ dày cấp do thuốc, do rượu mạnh…</li>
+<li><b>Giãn vỡ tĩnh mạch thực quản:</b> xơ gan; tăng áp lực tĩnh mạch cửa do viêm tắc tĩnh mạch.</li>
+<li><b>Xuất huyết tiêu hóa phần dưới:</b> trĩ, viêm loét trực tràng – đại tràng, polyp trực tràng, ung thư trực tràng…</li>
+<li><b>Nguyên nhân khác:</b> chảy máu đường mật, bệnh lý tủy xương, bệnh bạch cầu cấp và mạn…</li></ul>
+<h4>2. Triệu chứng lâm sàng</h4>
+<p>Tùy mức độ chảy máu (nhẹ, vừa, nặng) mà biểu hiện khác nhau, đặc biệt là triệu chứng toàn thân.</p>
+<p><b>a) Xuất huyết tiêu hóa phần cao</b></p>
+<ul><li><b>Nôn ra máu:</b> máu đỏ tươi, hoặc máu đen lẫn máu cục, có thể lẫn thức ăn.</li>
+<li><b>Đi ngoài phân đen:</b> phân đen như bã cà phê, mùi khắm; chảy máu nhiều thì phân lỏng, nước màu đỏ lẫn phân đen; có thể phân cục đen nhánh như nhựa đường. Có thể vừa nôn máu vừa phân đen, hoặc chỉ phân đen.</li>
+<li><b>Dấu hiệu mất máu:</b> da xanh tái, vã mồ hôi, niêm mạc môi mắt trắng bệch, chân tay lạnh, mạch nhanh, huyết áp thấp và kẹt, khó thở, đái ít hoặc vô niệu.</li>
+<li><b>Đánh giá mức độ mất máu:</b>
+ <div class="tblw"><table class="tbl"><tr><th>Lượng máu mất</th><th>Mức độ</th></tr><tr><td>&lt; 200 ml</td><td>Nhẹ</td></tr><tr><td>200–500 ml</td><td>Trung bình</td></tr><tr><td>&gt; 500 ml</td><td>Nặng</td></tr></table></div>
+ Lượng máu nôn hoặc đi ngoài ra không phản ánh đúng mức mất máu vì còn lẫn dịch, thức ăn và còn đọng trong ống tiêu hóa.</li></ul>
+<p><b>b) Xuất huyết tiêu hóa phần thấp</b></p>
+<ul><li>Ỉa ra máu tươi, máu cục lẫn phân hoặc ra sau phân; có khi chảy thành tia khi đại tiện (trĩ).</li>
+<li>Toàn thân ít biểu hiện; nếu chảy ồ ạt, kéo dài cũng có triệu chứng thiếu máu.</li></ul>`,
+nen:[
+{t:"Nguyên nhân và triệu chứng",src:"GT tr. 56–57",h:`<p>Mục 1.2 và 1.3.1 của Bài 11.</p>`},
+{t:"Cận lâm sàng",src:"GT tr. 57",h:`<ul><li>Mất máu nặng: hematocrit &lt; 30%, hemoglobin &lt; 100 g/l, hồng cầu &lt; 2,5 triệu/mm³ – nhưng giờ đầu có thể chưa thay đổi, nên vẫn phải theo dõi sát lâm sàng.</li><li>Nội soi dạ dày – tá tràng, trực – đại tràng: tìm nguyên nhân và cầm máu.</li></ul>`},
+{t:"Tiến triển",src:"GT tr. 57",h:`<p>Có thể ngất hoặc sốc sau nôn máu, đi ngoài ra máu do giảm thể tích máu đột ngột; thiếu máu nặng.</p>`},
+{t:"Nhận định người bệnh XHTH",src:"GT tr. 58",h:`<p>Lo lắng, choáng váng, hoa mắt, buồn nôn, khát nước; da xanh, niêm mạc nhợt, vã mồ hôi, chân tay lạnh; huyết áp tối đa &lt; 90 mmHg, mạch nhanh nhỏ khó bắt. Máu nôn màu nâu đen do acid dạ dày làm đổi màu.</p>`},
+{t:"Loét dạ dày – tá tràng: nguyên nhân XHTH hay gặp",src:"GT tr. 52",h:`<p>Chảy máu tiêu hóa là biến chứng hay gặp nhất của loét dạ dày – tá tràng: nôn ra máu rồi ỉa phân đen, mất nhiều máu gây trụy tim mạch.</p>`},
+{t:"Xơ gan: chảy máu do giãn vỡ tĩnh mạch thực quản",src:"GT tr. 46",h:`<p>Là tình trạng nặng; nếu chức năng gan mất bù, người bệnh dễ đi vào hôn mê gan và tử vong.</p>`}
+]},
+
+{n:8,q:"Anh (chị) hãy trình bày việc lập và thực hiện kế hoạch chăm sóc người bệnh bị suy tim trái?",
+a:`<p class="tip">Suy tim trái do ứ trệ tuần hoàn ở phổi: ho, khó thở từng cơn sau gắng sức (hen tim), nặng thì phù phổi cấp, khạc đờm hồng, mạch nhanh. Vì vậy kế hoạch ưu tiên <b>cải thiện trao đổi khí</b> và <b>tưới máu tổ chức</b>.</p>
+<h4>1. Lập kế hoạch chăm sóc</h4>
+<p>Từ các chẩn đoán chăm sóc (giảm tưới máu tổ chức; giảm trao đổi khí do ứ huyết phổi; tăng tích dịch; thiếu kiến thức), mục tiêu cần đạt:</p>
+<ul><li>Người bệnh cải thiện được <b>tưới máu tổ chức</b>.</li>
+<li>Người bệnh cải thiện được <b>trao đổi khí ở phổi</b>.</li>
+<li>Người bệnh <b>giảm ứ trệ tuần hoàn</b>, đạt cân bằng dịch.</li>
+<li>Người bệnh <b>hiểu biết về bệnh</b> và biết cách tự chăm sóc.</li></ul>
+<h4>2. Thực hiện kế hoạch chăm sóc</h4>
+<p><b>a) Cải thiện tưới máu tổ chức</b></p>
+<ul><li>Nghỉ ngơi: suy tim nặng nghỉ tuyệt đối tại giường, tư thế nửa nằm nửa ngồi; khuyến khích xoa bóp, cử động nhẹ các chi (nhất là hai chân) để máu về tim dễ hơn, giảm nguy cơ tắc mạch; vận động nhẹ không gây mệt.</li>
+<li>Thực hiện y lệnh thuốc trợ tim, giãn mạch:
+ <ul><li>Trước khi dùng digoxin (isolanid, cedigalan…) phải <b>đếm mạch; mạch &lt; 60 lần/phút thì ngừng thuốc và báo bác sĩ</b>.</li>
+ <li>Theo dõi tác dụng: nhịp tim trên monitor, nghe tim, đếm mạch, đo huyết áp, đo lượng nước tiểu 24 giờ.</li></ul></li>
+<li>Chế độ ăn đủ dinh dưỡng nhưng không tăng gánh cho tim: giảm muối, nước; 1500–2000 kcal/ngày; bỏ rượu, bia, thuốc lá, cà phê; ăn nhiều hoa quả giàu kali, vitamin (chuối, cam, hồng xiêm…); nhiều rau xanh để tránh táo bón.</li></ul>
+<p><b>b) Cải thiện trao đổi khí ở phổi</b></p>
+<ul><li>Cho nằm tư thế nửa ngồi, không để thõng hai chân; nếu hay có cơn khó thở về đêm, khuyên ngủ ở tư thế nửa ngồi.</li>
+<li>Thực hiện y lệnh thuốc lợi tiểu; kèm kali clorid thì dặn uống sau khi ăn no, khuyến khích ăn rau quả nhiều kali.</li>
+<li>Cho thở oxy theo y lệnh.</li></ul>
+<p><b>c) Giảm ứ trệ tuần hoàn</b></p>
+<ul><li>Giảm muối: suy tim nặng, phù nhiều ăn nhạt hoàn toàn (&lt; 0,5 g muối/ngày); trường hợp khác ăn nhạt tương đối 1–2 g/ngày.</li>
+<li>Hạn chế dịch: tổng lượng nước vào (uống, truyền) = lượng nước tiểu 24 giờ + 300–500 ml; theo dõi nước tiểu hằng ngày.</li>
+<li>Thực hiện y lệnh lợi tiểu, chú ý bù đủ kali.</li></ul>
+<p><b>d) Tư vấn, giáo dục sức khỏe</b></p>
+<ul><li>Giải thích về suy tim: biểu hiện, yếu tố gây hoặc làm nặng thêm, cách điều trị.</li>
+<li>Giảm hoặc bỏ hoạt động gắng sức (leo cao, mang nặng, rặn, táo bón, thể thao nặng).</li>
+<li>Chế độ ăn cho người suy tim; điều trị và khám định kỳ tại chuyên khoa tim mạch.</li>
+<li>Đi khám ngay khi: khó thở nhiều, tăng cân đột ngột, ho kéo dài, đau ngực, tần số tim thay đổi từ 20 lần/phút trở lên.</li></ul>
+<h4>3. Đánh giá</h4>
+<ul><li>Đỡ mệt, huyết áp tâm thu và nhịp tim bình thường, nước tiểu tăng.</li>
+<li>Đỡ hoặc hết khó thở, tím, hết ran ẩm ở phổi.</li>
+<li>Giảm cân, hết phù; tuân thủ điều trị suốt đời.</li></ul>`,
+nen:[
+{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình viết kế hoạch chăm sóc chung cho suy tim</span>Bài 3 không tách riêng suy tim trái. Đáp án dùng kế hoạch chung của giáo trình và nhấn mạnh phần trao đổi khí ở phổi, là vấn đề nổi bật của suy tim trái.</p>`},
+{t:"Nguyên nhân suy tim trái",src:"GT tr. 18",h:`<p>Tăng huyết áp; hẹp/hở van động mạch chủ, hở van hai lá; rối loạn nhịp (nhịp nhanh kịch phát, block nhĩ thất hoàn toàn); tim bẩm sinh (hẹp eo động mạch chủ, còn ống động mạch).</p>`},
+{t:"Triệu chứng suy tim trái",src:"GT tr. 18",h:`<ul><li>Ho, khó thở từng cơn sau gắng sức (cơn hen tim), nặng gây phù phổi cấp; khạc đờm hồng.</li><li>Mạch nhanh, nhịp tim nhanh.</li><li>X quang tim to (cung dưới trái), hai phổi mờ; điện tim trục trái, dày thất trái; siêu âm buồng tim trái giãn.</li></ul>`},
+{t:"Chẩn đoán chăm sóc làm cơ sở lập kế hoạch",src:"GT tr. 20",h:`<ul><li>Giảm tưới máu tổ chức do giảm co bóp tim.</li><li>Giảm trao đổi khí ở phổi do ứ huyết phổi (khó thở, tím, ran ẩm).</li><li>Tăng tích dịch do ứ trệ tuần hoàn.</li><li>Thiếu kiến thức về bệnh.</li></ul>`},
+{t:"Mục tiêu và thực hiện kế hoạch",src:"GT tr. 20–21",h:`<p>Mục 5.3, 5.4 và đánh giá 5.5 của Bài 3.</p>`},
+{t:"Phân độ suy tim NYHA",src:"GT tr. 19",h:`<p>Độ 1 không triệu chứng; độ 2 triệu chứng khi gắng sức; độ 3 khi gắng sức nhẹ; độ 4 cả khi nghỉ ngơi.</p>`},
+{t:"Thuốc điều trị suy tim",src:"GT tr. 19",h:`<p>Trợ tim (digoxin, uabain); giãn mạch (lenitral, nifedipin, coversyl); lợi tiểu (lasix, hypothiazid). Dùng lợi tiểu phải bù kali vì mất kali gây biến chứng nguy hiểm.</p>`}
+]},
+
+{n:9,q:"Anh (chị) hãy trình bày việc lập và thực hiện kế hoạch chăm sóc người bệnh đau thắt ngực?",
+a:`<p class="tip">Cơ sở: đau thắt ngực là cơn đau do thiếu máu cơ tim tạm thời (thường do vữa xơ động mạch vành). Cơn đau điển hình sau xương ức, lan lên vai trái, mặt trong cánh tay trái, xuất hiện khi gắng sức, xúc động, lạnh, ăn no; kéo dài vài phút (thường dưới 15–20 phút), đỡ khi nghỉ hoặc ngậm nitroglycerin.</p>
+<h4>1. Lập kế hoạch chăm sóc</h4>
+<p>Từ các chẩn đoán chăm sóc thường gặp: (1) đau ngực do thiếu máu cơ tim; (2) lo lắng, sợ hãi do cơn đau; (3) nguy cơ nhồi máu cơ tim, rối loạn nhịp; (4) giảm khả năng hoạt động; (5) thiếu kiến thức về bệnh và cách phòng cơn đau – kế hoạch gồm:</p>
+<ul><li><b>Giảm đau, cắt cơn đau</b> nhanh.</li>
+<li><b>Giảm lo lắng</b> cho người bệnh.</li>
+<li><b>Theo dõi, phát hiện sớm biến chứng</b> (nhồi máu cơ tim, rối loạn nhịp, tác dụng phụ của thuốc).</li>
+<li><b>Thực hiện y lệnh</b> thuốc và xét nghiệm.</li>
+<li><b>Chế độ nghỉ ngơi, ăn uống</b> giảm gánh nặng cho tim.</li>
+<li><b>Giáo dục sức khỏe</b>: kiểm soát yếu tố nguy cơ, tự xử trí cơn đau.</li></ul>
+<h4>2. Thực hiện kế hoạch chăm sóc</h4>
+<p><b>a) Khi đang có cơn đau</b></p>
+<ul><li>Cho người bệnh <b>ngừng ngay mọi hoạt động</b>, nằm nghỉ tại giường tư thế Fowler (nửa nằm nửa ngồi), nới rộng quần áo, phòng yên tĩnh, thoáng.</li>
+<li>Thực hiện y lệnh <b>nitroglycerin ngậm dưới lưỡi</b> (hoặc xịt); có thể nhắc lại sau 5 phút theo y lệnh. Đo huyết áp trước và sau dùng vì thuốc có thể gây hạ huyết áp, nhức đầu, đỏ mặt.</li>
+<li>Cho thở oxy theo y lệnh.</li>
+<li>Đo mạch, huyết áp, nhịp thở; ghi điện tâm đồ trong cơn.</li>
+<li>Theo dõi tính chất cơn đau: vị trí, hướng lan, thời gian. <b>Cơn kéo dài trên 15–20 phút, không đỡ khi nghỉ và ngậm nitroglycerin, kèm vã mồ hôi, khó thở, tụt huyết áp → nghi nhồi máu cơ tim, báo bác sĩ ngay</b>.</li></ul>
+<p><b>b) Giảm lo lắng</b></p>
+<ul><li>Ở bên người bệnh trong cơn đau, trấn an, giải thích nhẹ nhàng về bệnh và cách điều trị.</li>
+<li>Hạn chế người thăm, tránh xúc động; cho an thần theo y lệnh nếu lo lắng, mất ngủ.</li></ul>
+<p><b>c) Thực hiện y lệnh</b></p>
+<ul><li>Thuốc: nitrat, chẹn beta, chẹn kênh calci, thuốc chống ngưng tập tiểu cầu (aspirin), thuốc hạ mỡ máu… đúng giờ, đúng liều; theo dõi tác dụng phụ (mạch chậm, hạ huyết áp, xuất huyết tiêu hóa khi dùng aspirin).</li>
+<li>Xét nghiệm: điện tâm đồ, men tim, mỡ máu, đường máu; chuẩn bị người bệnh làm nghiệm pháp gắng sức, siêu âm tim, chụp động mạch vành khi có chỉ định.</li></ul>
+<p><b>d) Nghỉ ngơi – dinh dưỡng</b></p>
+<ul><li>Nghỉ ngơi, vận động tăng dần theo khả năng, không để xuất hiện cơn đau.</li>
+<li>Ăn nhẹ, chia nhiều bữa, không ăn quá no; giảm muối, mỡ động vật, cholesterol; nhiều rau, hoa quả; tránh táo bón, không rặn mạnh.</li>
+<li>Không uống rượu, cà phê, chè đặc; không hút thuốc lá.</li></ul>
+<p><b>e) Theo dõi</b></p>
+<ul><li>Mạch, huyết áp, nhịp thở hằng ngày; số cơn đau, thời gian, hoàn cảnh xuất hiện.</li>
+<li>Phát hiện sớm nhồi máu cơ tim, rối loạn nhịp, suy tim; tác dụng phụ của thuốc.</li></ul>
+<p><b>f) Giáo dục sức khỏe</b></p>
+<ul><li>Tránh các yếu tố gây cơn: gắng sức, xúc động mạnh, lạnh đột ngột, ăn quá no.</li>
+<li>Kiểm soát yếu tố nguy cơ: điều trị tốt tăng huyết áp, đái tháo đường, rối loạn mỡ máu; giảm cân; bỏ thuốc lá; tập luyện đều đặn vừa sức (đi bộ).</li>
+<li>Luôn mang theo nitroglycerin, biết cách ngậm khi có cơn; đến cơ sở y tế ngay nếu đau không đỡ sau 15–20 phút hoặc cơn đau tăng dần về tần suất, cường độ.</li>
+<li>Dùng thuốc đều đặn theo đơn, không tự ý ngừng; khám định kỳ tại chuyên khoa tim mạch.</li></ul>
+<h4>3. Đánh giá</h4>
+<ul><li>Hết hoặc giảm cơn đau; dấu hiệu sinh tồn ổn định.</li>
+<li>Không xảy ra nhồi máu cơ tim, rối loạn nhịp; người bệnh yên tâm điều trị.</li>
+<li>Người bệnh biết tránh yếu tố gây cơn và tự xử trí cơn đau.</li></ul>`,
+nen:[
+{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không có bài đau thắt ngực</span>Giáo trình CSSK người bệnh nội khoa không có bài riêng về đau thắt ngực. Đáp án viết theo kiến thức chuẩn về chăm sóc người bệnh đau thắt ngực (hướng dẫn của Bộ Y tế, giáo trình điều dưỡng nội khoa). Các mục dưới đây là phần giáo trình có nhắc tới.</p>`},
+{t:"Đau vùng trước tim do thiếu máu cơ tim",src:"GT tr. 5",h:`<p>Đau vùng trước tim có thể do thiếu máu cơ tim: chứng đau thắt ngực và nhồi máu cơ tim do xơ vữa động mạch vành; bệnh thiếu máu; hẹp van động mạch chủ. Cần phân biệt với đau ngoài tim: đau thần kinh liên sườn, viêm màng phổi, viêm phổi trái.</p>`},
+{t:"Suy mạch vành – biến chứng của tăng huyết áp",src:"GT tr. 13",h:`<p>Suy mạch vành biểu hiện bằng cơn đau thắt ngực điển hình hoặc chỉ có rối loạn nhịp. Điện tim: ST chênh xuống ở các chuyển đạo trước tim; khi nhồi máu xuất hiện sóng Q hoại tử.</p>`},
+{t:"Men tim trong nhồi máu cơ tim",src:"GT tr. 8",h:`<p>Trong cận lâm sàng hệ tuần hoàn có định lượng men tim để chẩn đoán nhồi máu cơ tim.</p>`},
+{t:"Nguy cơ mạch vành ở người đái tháo đường",src:"GT tr. 68",h:`<p>Đái tháo đường typ 2 thường được phát hiện nhờ biến chứng mạch máu lớn, trong đó có bệnh mạch vành – một yếu tố nguy cơ cần kiểm soát.</p>`},
+{t:"Giáo dục bệnh nhân van tim: đi khám khi có cơn đau thắt ngực",src:"GT tr. 25",h:`<p>Cơn đau thắt ngực nằm trong các dấu hiệu bắt buộc người bệnh tim mạch phải đến khám ngay.</p>`}
+]},
+{n:10,q:"Anh (chị) hãy trình bày triệu chứng lâm sàng, nhận định, chẩn đoán chăm sóc người bệnh viêm phổi?",
+a:`<h4>1. Triệu chứng lâm sàng (viêm phổi thùy)</h4>
+<ul><li><b>Toàn thân – hội chứng nhiễm khuẩn:</b> khởi phát đột ngột bằng cơn rét run; sốt 39–40 °C; môi khô, lưỡi bẩn; mạch nhanh, mặt đỏ.</li>
+<li><b>Cơ năng:</b> đau ngực bên phổi tổn thương; ho khan rồi ho có đờm; khạc đờm quánh dính màu gạch non hay gỉ sắt; khó thở, thở nhanh nông 25–40 lần/phút; có thể tím môi nhẹ, mụn herpes ở mép môi.</li>
+<li><b>Thực thể:</b> khám phổi có hội chứng đông đặc, ran nổ.</li></ul>
+<h4>2. Nhận định</h4>
+<p><b>a) Hỏi bệnh</b></p>
+<ul><li>Triệu chứng cơ năng: rét run, sốt, đau ngực, khó thở.</li>
+<li>Điều kiện khởi phát bệnh (nhiễm lạnh, sau mổ, nằm lâu…).</li>
+<li>Toàn thân: mức độ mệt, đau đầu, ăn uống, đại tiểu tiện, khó chịu khác.</li>
+<li>Đau ngực: tính chất đau, có kèm khó thở không.</li>
+<li>Thể trạng: mệt mỏi, chán ăn, gầy sút?</li>
+<li>Tiền sử: bệnh hô hấp, bệnh khác, thuốc đã dùng, nghiện thuốc lá, rượu.</li></ul>
+<p><b>b) Quan sát và thăm khám</b></p>
+<ul><li>Tìm dấu hiệu nhiễm khuẩn; trạng thái tinh thần; màu da, sắc mặt.</li>
+<li>Hình thể lồng ngực, kiểu thở.</li>
+<li>Số lượng, tính chất đờm.</li>
+<li>Đo mạch, nhiệt độ, nhịp thở, huyết áp.</li></ul>
+<p><b>c) Thu thập giấy tờ liên quan</b> – giấy ra viện, chuyển viện, đơn thuốc cũ; kết quả xét nghiệm máu, X quang tim phổi; hồ sơ bệnh án.</p>
+<h4>3. Chẩn đoán chăm sóc</h4>
+<ol><li>Giảm lưu thông đường thở do nhiều đờm dãi, do nhiễm khuẩn.</li>
+<li>Mất nhiều năng lượng do tăng thở và nhiễm khuẩn.</li>
+<li>Mất nước do sốt và tăng thở.</li>
+<li>Thiếu kiến thức tự chăm sóc và phòng bệnh.</li></ol>`,
+nen:[
+{t:"Triệu chứng lâm sàng viêm phổi thùy",src:"GT tr. 35",h:`<p>Mục 3.1 của Bài 7: hội chứng nhiễm khuẩn, triệu chứng cơ năng và thực thể.</p>`},
+{t:"Nhận định và chẩn đoán chăm sóc",src:"GT tr. 36–37",h:`<p>Mục 6.1 và 6.2 của Bài 7.</p>`},
+{t:"Cận lâm sàng cần xem khi nhận định",src:"GT tr. 36",h:`<ul><li>Bạch cầu tăng (đa nhân trung tính), máu lắng tăng cao.</li><li>X quang: đám mờ hình tam giác đỉnh quay vào trong.</li><li>Cấy đờm tìm vi khuẩn.</li></ul>`},
+{t:"Dấu hiệu biến chứng cần phát hiện khi thăm khám",src:"GT tr. 36",h:`<p>Suy hô hấp cấp (thở 60–70 lần/phút, tím), suy tuần hoàn cấp (mạch nhanh nhỏ, huyết áp hạ), áp xe phổi (khạc mủ).</p>`},
+{t:"Kế hoạch chăm sóc tiếp theo",src:"GT tr. 37",h:`<p>Tăng cường lưu thông đường thở; giảm mất năng lượng; chống mất nước; giáo dục sức khỏe.</p>`}
+]},
+
+{n:11,q:"Anh (chị) hãy trình bày việc lập và thực hiện kế hoạch chăm sóc người bệnh viêm loét dạ dày – tá tràng?",
+a:`<h4>1. Lập kế hoạch chăm sóc</h4>
+<p>Từ các chẩn đoán chăm sóc (đau thượng vị do tăng bài tiết dịch vị; lo lắng do đau kéo dài; không thực hiện được chế độ ăn phù hợp do thiếu kiến thức; nguy cơ biến chứng; không biết cách phòng bệnh), kế hoạch gồm:</p>
+<ul><li>Giảm đau vùng thượng vị.</li>
+<li>Giảm lo lắng cho người bệnh.</li>
+<li>Xây dựng chế độ ăn uống phù hợp.</li>
+<li>Theo dõi, phát hiện các biến chứng.</li>
+<li>Hướng dẫn người bệnh cách phòng bệnh và chăm sóc sức khỏe.</li></ul>
+<h4>2. Thực hiện kế hoạch chăm sóc</h4>
+<p><b>a) Giảm đau vùng thượng vị</b></p>
+<ul><li>Chườm ấm vùng thượng vị (nếu không có xuất huyết).</li>
+<li>Thực hiện thuốc theo y lệnh; hướng dẫn người bệnh dùng thuốc hợp lý (thuốc kháng acid uống nhiều lần trong ngày…).</li></ul>
+<p><b>b) Giảm lo lắng</b></p>
+<ul><li>Cho người bệnh nghỉ ngơi, tránh suy nghĩ căng thẳng.</li>
+<li>Quan tâm chăm sóc, trấn an, giải thích những thắc mắc trong phạm vi cho phép.</li>
+<li>Hướng dẫn phương pháp thư giãn; mất ngủ cho thuốc an thần theo y lệnh (seduxen, rotunda…).</li></ul>
+<p><b>c) Xây dựng chế độ ăn phù hợp</b></p>
+<ul><li>Trong đợt đau: thức ăn mềm, lỏng (cháo, sữa, súp…); ngoài đợt đau ăn uống bình thường.</li>
+<li>Ăn nhẹ, từng ít một, nhai kỹ; không ăn quá nhiều, quá nhanh.</li>
+<li>Kiêng rượu, cà phê, chè đặc, thuốc lá, gia vị và chất kích thích.</li>
+<li>Thực hiện chế độ ăn theo yêu cầu bác sĩ để trung hòa acid; uống nhiều nước; không ăn quá nóng hoặc quá lạnh.</li></ul>
+<p><b>d) Theo dõi, phát hiện biến chứng</b></p>
+<ul><li><b>Chảy máu tiêu hóa:</b> nôn ra máu, ỉa phân đen; mạch nhanh nhỏ, huyết áp hạ, thở nhanh.</li>
+<li><b>Thủng ổ loét:</b> đau thượng vị dữ dội như dao đâm, bụng cứng như gỗ, có dấu hiệu sốc – cấp cứu ngoại khoa, báo thầy thuốc và chuyển ngay sang khoa ngoại.</li>
+<li><b>Hẹp môn vị:</b> chán ăn, ăn không tiêu, buồn nôn, nôn ra thức ăn bữa trước hoặc ngày hôm trước, mùi chua do lên men.</li>
+<li><b>Ung thư hóa:</b> chỉ gặp trong loét dạ dày.</li>
+<li>Theo dõi, chăm sóc theo y lệnh của thầy thuốc.</li></ul>
+<p><b>e) Hướng dẫn phòng bệnh và chăm sóc sức khỏe</b></p>
+<ul><li>Cung cấp kiến thức về bệnh, giúp tránh các yếu tố làm bệnh nặng thêm.</li>
+<li>Kiêng rượu, cà phê, trà đặc, ớt, hạt tiêu; ăn thức ăn mềm, dễ tiêu, ăn chậm, nhai kỹ.</li>
+<li>Dùng thuốc theo chỉ định của bác sĩ, nhất là thuốc giảm đau (thuốc kháng viêm dễ gây loét).</li>
+<li>Đề phòng các biến chứng; chế độ nghỉ ngơi, làm việc phù hợp, tránh căng thẳng.</li></ul>
+<h4>3. Đánh giá</h4>
+<ul><li>Hết đau, hết lo lắng.</li>
+<li>Có chế độ ăn uống phù hợp.</li>
+<li>Phát hiện và xử lý kịp thời biến chứng nếu có.</li></ul>`,
+nen:[
+{t:"Chẩn đoán, kế hoạch và thực hiện kế hoạch",src:"GT tr. 54–55",h:`<p>Mục 7.2, 7.3, 7.4, 7.5 của Bài 10.</p>`},
+{t:"Nguyên nhân loét",src:"GT tr. 50",h:`<p>Di truyền; tâm lý căng thẳng, stress; ăn uống thất thường, nhiều gia vị, rượu bia, thuốc lá; thuốc kháng viêm steroid và non-steroid; vi khuẩn <i>Helicobacter pylori</i>; một số bệnh khác (u tụy, cường vỏ thượng thận, Basedow).</p>`},
+{t:"Triệu chứng đau điển hình",src:"GT tr. 51",h:`<p>Đau thượng vị bỏng rát, quặn hoặc âm ỉ; có tính chu kỳ; loét tá tràng đau khi đói, ăn vào đỡ; loét dạ dày đau ngay sau ăn. Kèm ợ hơi, ợ chua.</p>`},
+{t:"Biến chứng",src:"GT tr. 52",h:`<p>Chảy máu tiêu hóa (hay gặp nhất), thủng ổ loét, hẹp môn vị, ung thư hóa (chỉ loét dạ dày).</p>`},
+{t:"Thuốc điều trị",src:"GT tr. 53",h:`<ul><li>Ức chế tiết HCl: kháng H₂ (cimetidin, ranitidin), ức chế bơm proton (omeprazol, lansoprazol).</li><li>Kháng acid (maalox, gelox) – uống nhiều lần trong ngày.</li><li>Bảo vệ niêm mạc: bismuth, sucralfat.</li><li>Diệt H.P: amoxicillin, tinidazol…</li></ul>`}
+]},
+
+{n:12,q:"Anh (chị) hãy trình bày nhận định, chẩn đoán chăm sóc và lập kế hoạch chăm sóc người bệnh đái tháo đường?",
+a:`<h4>1. Nhận định</h4>
+<p>Khi vào viện cần xác định người bệnh thuộc <b>typ 1 hay typ 2</b> để có kế hoạch thích hợp.</p>
+<p><b>a) Hỏi bệnh</b> (ân cần, tế nhị)</p>
+<ul><li>Phát hiện bệnh từ bao giờ? Triệu chứng đầu tiên là gì?</li>
+<li>Ăn nhiều, uống nhiều, tiểu nhiều, sút cân? Mệt mỏi, khô miệng, khô da?</li>
+<li>Vì người bệnh thường đến muộn khi đã có biến chứng, hỏi thêm:
+ <ul><li>Cảm giác rát bỏng, kiến bò, kim châm ở đầu chi, ngón tay chân? Mắt có mờ không?</li>
+ <li>Răng đau, lung lay dễ rụng, lợi hay viêm?</li>
+ <li>Vết xây xước lâu khỏi, dễ nhiễm trùng?</li>
+ <li>Đau vùng trước tim? Rối loạn tiêu hóa, đại tiện phân lỏng về ban đêm?</li>
+ <li>Các bệnh đã mắc và cách điều trị?</li></ul></li></ul>
+<p><b>b) Quan sát</b></p>
+<ul><li>Tổng trạng gầy hay béo; khả năng vận động.</li>
+<li>Tinh thần: mệt mỏi, chậm chạp hay hôn mê.</li>
+<li>Da: ngứa, mụn nhọt, lở loét; dấu viêm tắc vi mạch ở chi dưới.</li>
+<li>Người bệnh nặng: dấu hiệu tiền hôn mê do đái tháo đường.</li></ul>
+<p><b>c) Thăm khám</b></p>
+<ul><li>Dấu hiệu sinh tồn; tìm dấu xơ vữa động mạch; tình trạng phù.</li>
+<li>Mắt (khả năng nhìn, đục thủy tinh thể); răng (viêm mủ chân răng, lung lay).</li>
+<li>Hô hấp (khó thở, viêm phổi, lao phổi); tiêu hóa (tiêu chảy); tim mạch.</li></ul>
+<p><b>d) Thu thập dữ liệu</b> – qua gia đình, hồ sơ bệnh án, đặc biệt xét nghiệm (đường máu, đường niệu) và thuốc đã dùng.</p>
+<h4>2. Chẩn đoán chăm sóc</h4>
+<ol><li>Ăn nhiều do đái tháo đường.</li>
+<li>Uống nhiều, tiểu nhiều do tăng áp lực thẩm thấu.</li>
+<li>Tê tay chân, cảm giác kiến bò do viêm thần kinh ngoại biên.</li>
+<li>Nguy cơ hạ đường máu do sử dụng insulin.</li></ol>
+<h4>3. Lập kế hoạch chăm sóc</h4>
+<p><b>a) Chăm sóc cơ bản</b></p>
+<ul><li>Cho người bệnh nghỉ ngơi, nằm tư thế dễ chịu; buồng bệnh yên tĩnh, thoáng mát, sạch sẽ.</li>
+<li>Giải thích, trấn an người bệnh và gia đình.</li>
+<li>Có kế hoạch hằng ngày về ăn uống, dùng thuốc.</li>
+<li>Vệ sinh sạch sẽ hằng ngày.</li>
+<li>Theo dõi tình trạng hạ đường máu và dấu hiệu sinh tồn.</li></ul>
+<p><b>b) Thực hiện y lệnh</b></p>
+<ul><li>Tiêm insulin dưới da đúng liều, đúng giờ, luôn thay đổi vùng tiêm.</li>
+<li>Thuốc uống hạ đường huyết (sulfamid, biguanid…).</li>
+<li>Xét nghiệm cơ bản: đường máu, đường niệu, chuyển hóa cơ bản.</li></ul>
+<p><b>c) Theo dõi</b></p>
+<ul><li>Mạch, nhiệt độ, huyết áp, nhịp thở.</li>
+<li>Tình trạng hạ đường huyết.</li>
+<li>Việc dùng thuốc và biến chứng do thuốc.</li>
+<li>Các biến chứng của đái tháo đường.</li></ul>
+<p><b>d) Giáo dục sức khỏe</b></p>
+<ul><li>Người bệnh và gia đình biết nguyên nhân, triệu chứng, biến chứng, yếu tố thuận lợi.</li>
+<li>Phòng thoáng mát, sạch sẽ; giữ ấm mùa đông.</li>
+<li>Chế độ ăn uống, nghỉ ngơi, tập thể dục điều độ.</li>
+<li>Dùng thuốc hạ đường huyết theo hướng dẫn; theo dõi, ngăn ngừa biến chứng.</li></ul>`,
+nen:[
+{t:"Nhận định, chẩn đoán, lập kế hoạch",src:"GT tr. 69–71",h:`<p>Mục 2.1, 2.2, 2.3 của Bài 14.</p>`},
+{t:"Định nghĩa và tiêu chuẩn chẩn đoán",src:"GT tr. 67–68",h:`<p>Tăng đường huyết mạn tính do thiếu insulin hoặc đề kháng insulin. Chẩn đoán (WHO 1998/2002), ít nhất 2 lần ở 2 thời điểm, một trong ba:</p><ul><li>Glucose bất kỳ ≥ 11,1 mmol/l kèm tiểu nhiều, uống nhiều, sụt cân.</li><li>Glucose lúc đói (nhịn 8 giờ) ≥ 7 mmol/l.</li><li>Glucose 2 giờ sau uống 75 g đường ≥ 11,1 mmol/l.</li></ul>`},
+{t:"Đặc điểm typ 1 và typ 2",src:"GT tr. 68",h:`<ul><li><b>Typ 1:</b> trẻ em, người &lt; 40 tuổi; khởi phát rầm rộ; dễ hôn mê nhiễm toan ceton; phụ thuộc insulin từ đầu.</li><li><b>Typ 2:</b> người &gt; 40 tuổi, béo, ít vận động, có tính gia đình; tiến triển âm thầm, hay phát hiện qua biến chứng mạch máu lớn hoặc khám sức khỏe.</li></ul>`},
+{t:"Hạ đường máu – biến chứng hay gặp",src:"GT tr. 69, 73",h:`<p>Đường máu &lt; 3 mmol/l, thường do quá liều insulin, ăn quá ít, lao động quá nhiều. Hạ nhanh: vã mồ hôi, run tay chân, mạch nhanh, hồi hộp; hạ chậm: nhức đầu, lẫn lộn, nói líu, nhìn đôi, co giật, hôn mê.</p>`},
+{t:"Kỹ thuật tiêm insulin",src:"GT tr. 72",h:`<p>Luôn đổi vùng tiêm (tránh thoái hóa mỡ), mũi tiêm cách nhau 5 cm, không tiêm một chỗ quá 3 lần; kéo da lên 1 cm, tiêm thẳng góc vào nếp da.</p>`},
+{t:"Chế độ ăn",src:"GT tr. 71",h:`<p>Glucid 50%, lipid 33%, protid 17%; &lt; 40 tuổi khoảng 42 kcal/kg, &gt; 40 tuổi khoảng 32 kcal/kg; chia bữa sáng – trưa – tối – nửa đêm.</p>`}
+]},
+
+{n:13,q:"Anh (chị) hãy trình bày việc lập và thực hiện kế hoạch chăm sóc người bệnh viêm cầu thận cấp?",
+a:`<p class="tip">Cơ sở: viêm cầu thận cấp thường xảy ra 1–3 tuần sau nhiễm liên cầu ở họng hoặc da; biểu hiện phù (mặt, mi mắt rồi toàn thân), tiểu ít, nước tiểu đỏ (đái máu), tăng huyết áp, protein niệu. Biến chứng nguy hiểm: suy tim cấp – phù phổi cấp, tăng huyết áp gây co giật/phù não, suy thận cấp.</p>
+<h4>1. Lập kế hoạch chăm sóc</h4>
+<p>Từ các chẩn đoán chăm sóc thường gặp: (1) phù do giữ muối, nước; (2) tăng huyết áp do giữ nước – muối; (3) tiểu ít, nước tiểu đỏ do tổn thương cầu thận; (4) nguy cơ biến chứng (suy tim cấp, phù phổi, co giật, suy thận cấp); (5) thiếu kiến thức về bệnh và cách phòng tái phát – kế hoạch gồm:</p>
+<ul><li>Cho người bệnh nghỉ ngơi hợp lý.</li>
+<li>Giảm phù, kiểm soát huyết áp bằng chế độ ăn nhạt và hạn chế nước.</li>
+<li>Thực hiện y lệnh thuốc và xét nghiệm.</li>
+<li>Theo dõi sát diễn biến, phát hiện sớm biến chứng.</li>
+<li>Vệ sinh, phòng nhiễm khuẩn.</li>
+<li>Giáo dục sức khỏe.</li></ul>
+<h4>2. Thực hiện kế hoạch chăm sóc</h4>
+<p><b>a) Nghỉ ngơi</b></p>
+<ul><li>Nghỉ tuyệt đối tại giường trong giai đoạn cấp (còn phù, tăng huyết áp, đái máu đại thể); nằm đầu cao nếu khó thở.</li>
+<li>Phòng thoáng, ấm; giữ ấm cơ thể, tránh lạnh.</li>
+<li>Khi hết phù, huyết áp về bình thường mới vận động nhẹ tăng dần.</li></ul>
+<p><b>b) Chế độ ăn uống</b></p>
+<ul><li><b>Ăn nhạt tuyệt đối</b> khi còn phù, tăng huyết áp; hết phù ăn nhạt tương đối.</li>
+<li><b>Hạn chế nước:</b> lượng nước vào = lượng nước tiểu 24 giờ hôm trước + 300–500 ml.</li>
+<li><b>Hạn chế đạm</b> khi ure máu tăng, tiểu ít (ưu tiên đạm thực vật/đạm có giá trị sinh học cao với lượng ít); đủ năng lượng bằng glucid.</li>
+<li>Hạn chế thức ăn nhiều kali (chuối, cam…) khi tiểu ít, vô niệu.</li></ul>
+<p><b>c) Thực hiện y lệnh</b></p>
+<ul><li>Kháng sinh (penicillin…) để diệt liên cầu theo y lệnh.</li>
+<li>Thuốc lợi tiểu, thuốc hạ huyết áp; theo dõi tác dụng và tác dụng phụ.</li>
+<li>Xét nghiệm: nước tiểu (protein, hồng cầu, trụ niệu), ure, creatinin, điện giải máu, công thức máu, ASLO; lấy nước tiểu 24 giờ đúng quy trình.</li></ul>
+<p><b>d) Theo dõi</b></p>
+<ul><li>Mạch, nhiệt độ, <b>huyết áp</b> (2–3 lần/ngày hoặc theo y lệnh), nhịp thở.</li>
+<li><b>Lượng nước tiểu 24 giờ</b>, màu sắc nước tiểu; lập bảng cân bằng dịch vào – ra.</li>
+<li><b>Cân người bệnh hằng ngày</b> để theo dõi phù.</li>
+<li>Phát hiện sớm biến chứng:
+ <ul><li>Suy tim cấp, phù phổi cấp: khó thở, ho, khạc bọt hồng, ran ẩm.</li>
+ <li>Tăng huyết áp não: nhức đầu dữ dội, nôn, nhìn mờ, co giật.</li>
+ <li>Suy thận cấp: tiểu ít &lt; 400 ml/24 giờ hoặc vô niệu, ure – creatinin tăng.</li></ul>
+ Có bất thường phải báo bác sĩ ngay.</li></ul>
+<p><b>e) Vệ sinh, phòng nhiễm khuẩn</b></p>
+<ul><li>Vệ sinh răng miệng, họng, da hằng ngày; súc họng nước muối.</li>
+<li>Chăm sóc da vùng phù, xoa bóp, thay đổi tư thế tránh loét.</li>
+<li>Phát hiện và điều trị ổ nhiễm khuẩn (viêm họng, viêm amidan, chốc lở da).</li></ul>
+<p><b>f) Giáo dục sức khỏe</b></p>
+<ul><li>Giải thích về bệnh, nguyên nhân, biến chứng để người bệnh yên tâm và hợp tác.</li>
+<li>Sau ra viện: tránh lao động nặng, tránh lạnh; tiếp tục ăn nhạt theo hướng dẫn.</li>
+<li>Giữ vệ sinh răng miệng, họng, da; điều trị triệt để viêm họng, viêm amidan, mụn nhọt; cắt amidan khi có chỉ định.</li>
+<li>Không tự dùng thuốc độc cho thận; khám lại và xét nghiệm nước tiểu định kỳ để phát hiện chuyển thành viêm cầu thận mạn.</li></ul>
+<h4>3. Đánh giá</h4>
+<ul><li>Hết phù, huyết áp về bình thường, lượng nước tiểu tăng, hết đái máu.</li>
+<li>Không xảy ra biến chứng.</li>
+<li>Người bệnh hiểu bệnh và thực hiện đúng hướng dẫn phòng tái phát.</li></ul>`,
+nen:[
+{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không có bài viêm cầu thận cấp</span>Bài 16 của giáo trình là <b>viêm thận – bể thận cấp</b> (nhiễm khuẩn đài bể thận và tổ chức kẽ thận) – một bệnh khác với viêm cầu thận cấp. Đáp án viết theo kiến thức chuẩn về chăm sóc người bệnh viêm cầu thận cấp (Bộ Y tế, giáo trình điều dưỡng nội khoa). Các mục dưới đây là phần giáo trình có liên quan.</p>`},
+{t:"Phù do thận",src:"GT tr. 75",h:`<p>Phù do thận: phù mặt rồi đến chân, cuối cùng phù toàn thân; phù trắng, mềm, ấn lõm. Muốn theo dõi phù phải cân người bệnh hằng ngày.</p>`},
+{t:"Bệnh thận và tăng huyết áp",src:"GT tr. 9, 75",h:`<p>Viêm cầu thận cấp là nguyên nhân hay gặp của tăng huyết áp thứ phát (tr. 9). Bệnh thận và tăng huyết áp liên hệ khăng khít với nhau (tr. 75).</p>`},
+{t:"Triệu chứng bài tiết nước tiểu",src:"GT tr. 75",h:`<p>Lượng nước tiểu (đái nhiều, đái ít, vô niệu), tính chất thải tiết, màu sắc (trong, đục, mủ, máu).</p>`},
+{t:"Hạn chế dịch: công thức dùng chung",src:"GT tr. 21",h:`<p>Tổng lượng nước vào (uống, truyền) bằng lượng nước tiểu 24 giờ cộng 300–500 ml – giáo trình nêu trong chăm sóc suy tim, áp dụng tương tự khi người bệnh phù, tiểu ít.</p>`},
+{t:"Chế độ đạm theo ure máu (bài viêm thận – bể thận)",src:"GT tr. 80",h:`<p>Lượng đạm căn cứ vào ure máu: ure càng cao càng giảm đạm, bỏ đạm động vật; ure &gt; 1 g/l thì ăn chủ yếu glucid và một số acid amin cần thiết. Nếu có tăng huyết áp cần hạn chế nước (tr. 79).</p>`},
+{t:"Khung chăm sóc người bệnh thận trong giáo trình",src:"GT tr. 78–80",h:`<p>Nhận định (hỏi rối loạn tiểu tiện, màu nước tiểu, thuốc đã dùng; quan sát, đo nước tiểu; khám vùng thận), chăm sóc cơ bản, thực hiện y lệnh, theo dõi dấu hiệu sinh tồn – số lượng và màu sắc nước tiểu – biến chứng, giáo dục sức khỏe, đánh giá.</p>`}
+]}
+];
+(function(){
+const $=s=>document.querySelector(s);
+const list=$('#list'),viewer=$('#viewer'),app=$('#app'),sel=$('#sel'),totop=$('#totop');
+const short=t=>{t=t.replace(/^Anh \(chị\) hãy trình bày\s*/,'').replace(/^Trình bày\s*/,'').replace(/\?$/,'');return t.charAt(0).toUpperCase()+t.slice(1)};
+list.innerHTML=DC.map(d=>`<button class="item" data-go="c${d.n}"><span class="qn">Câu ${d.n}</span><span>${d.q}</span><span class="go" aria-hidden="true">›</span></button>`).join('');
+sel.innerHTML=DC.map(d=>`<option value="c${d.n}">Câu ${d.n}. ${short(d.q)}</option>`).join('');
+function page(d){
+ const p=DC.find(x=>x.n===d.n-1),n=DC.find(x=>x.n===d.n+1);
+ return `<div class="stem"><span class="qn">Câu ${d.n}</span><h1>${d.q}</h1></div>
+ <section class="sec"><h2>Đáp án</h2>${d.a}</section>
+ <details class="nen"><summary>Kiến thức nền (${d.nen.length} mục)<small>Theo giáo trình CSSK người bệnh nội khoa – Trường CĐ Dược Hà Nội, có ghi số trang</small></summary><div class="nbody">${d.nen.map(k=>`<div class="nitem">${k.src?`<span class="src">📖 ${k.src}</span>`:''}<h3>${k.t}</h3>${k.h}</div>`).join('')}</div></details>
+ <div class="navrow">${p?`<button class="btn" data-go="c${p.n}">‹ Câu ${p.n}</button>`:'<span></span>'}${n?`<button class="btn pri" data-go="c${n.n}">Câu ${n.n} ›</button>`:`<button class="btn" data-close>Về danh sách</button>`}</div>`;
+}
+let cur=null;
+function show(k){const m=/^c(\d+)$/.exec(k||'');const d=m&&DC.find(x=>x.n===+m[1]);
+ if(!d){close(false);return}
+ cur=k;sel.value=k;app.innerHTML=page(d);viewer.hidden=false;viewer.scrollTop=0;document.body.style.overflow='hidden';upTop()}
+function close(clear=true){viewer.hidden=true;app.innerHTML='';cur=null;document.body.style.overflow='';if(clear&&location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}upTop()}
+function go(k){if(location.hash.slice(1)===k)show(k);else location.hash=k}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}if(e.target.closest('[data-close]'))close()});
+sel.onchange=()=>go(sel.value);
+$('#vclose').onclick=()=>close();
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!viewer.hidden)close()});
+window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(!k){if(!viewer.hidden)close(false)}else if(k!==cur)show(k)});
+function upTop(){const y=viewer.hidden?window.scrollY:viewer.scrollTop;totop.classList.toggle('on',y>500)}
+window.addEventListener('scroll',upTop,{passive:true});viewer.addEventListener('scroll',upTop,{passive:true});
+totop.onclick=()=>{if(viewer.hidden)window.scrollTo({top:0,behavior:'smooth'});else viewer.scrollTo({top:0,behavior:'smooth'})};
+if(location.hash)show(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
