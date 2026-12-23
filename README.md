@@ -10,6 +10,7 @@ Web tự học các môn Cao đẳng Dược, chạy trên GitHub Pages.
 - `cham-soc-tam-than/` – Chăm sóc sức khỏe người bệnh tâm thần: chỉ làm đề cương tự luận (13 câu, `#c1`…`#c13`), câu 7 là kế hoạch chăm sóc người bệnh tâm thần phân liệt đầy đủ 5 bước. Không có trắc nghiệm.
 - `dieu-duong-co-so-1/` – Điều dưỡng cơ sở 1: chỉ làm đề cương tự luận (15 câu theo đề cương của giảng viên, `#c1`…`#c15`), mỗi câu có đáp án và Kiến thức nền ghi trang giáo trình. Không có trắc nghiệm.
 - `dieu-duong-co-so-2/` – Điều dưỡng cơ sở 2: chỉ làm đề cương tự luận (13 câu theo đề cương của giảng viên, `#c1`…`#c13`), mỗi câu có đáp án và Kiến thức nền ghi trang giáo trình. Câu 8, 10, 11 giáo trình không có bài nên soạn theo kiến thức chuẩn, có ghi chú. Không có trắc nghiệm.
+- `ky-nang-giao-tiep/` – Kỹ năng giao tiếp và tư vấn sức khoẻ: kế hoạch truyền thông 1 buổi giáo dục sức khoẻ (dùng kháng sinh an toàn cho trẻ dưới 5 tuổi, 40 bà mẹ), kèm bản Word theo biểu mẫu bài kiểm tra.
 
 Thêm môn mới: tạo thư mục `ten-mon/index.html` và thêm một dòng vào `SUBJECTS` trong `index.html`.
 
