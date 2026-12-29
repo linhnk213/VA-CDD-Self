@@ -27,14 +27,14 @@ h2{font-size:16.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mu
 .pick select{appearance:none;-webkit-appearance:none;width:100%;min-height:52px;padding:10px 46px 10px 16px;font-family:inherit;font-size:17px;font-weight:600;line-height:1.3;color:var(--ink);background:var(--card);border:2px solid var(--pri);border-radius:14px;cursor:pointer;text-overflow:ellipsis}
 .pick::after{content:"";position:absolute;right:20px;bottom:23px;width:10px;height:10px;border:solid var(--pri);border-width:0 3px 3px 0;transform:rotate(45deg);pointer-events:none}
 .pick select:focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
-.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
 .card{min-height:clamp(180px,48vw,300px);display:flex;flex-direction:column;padding:12px 9px 9px;background:var(--c);color:#14232e;border:2px solid transparent;border-radius:14px;text-decoration:none;transition:border-color .15s,transform .15s}
 .card.dark{color:#fff}
 a.card:hover{border-color:var(--pri);transform:translateY(-3px)}
 a.card:focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
 .t{font-size:clamp(14px,3.95vw,26px);font-weight:700;line-height:1.18;text-wrap:balance}
-.d{padding:5px 0 8px;font-size:clamp(12px,3vw,15.5px);font-weight:500;line-height:1.3}
-.card img{display:block;width:54%;height:auto;aspect-ratio:5/6;margin:auto 0 0 auto;border-radius:12px;box-shadow:0 0 0 2px #ffffffb3}
+.d{margin-top:auto;padding:8px 0;white-space:nowrap;font-size:clamp(12px,3vw,15.5px);font-weight:500;line-height:1.3}
+.card img{display:block;width:54%;height:auto;aspect-ratio:5/6;margin:0 0 0 auto;border-radius:12px;box-shadow:0 0 0 2px #ffffffb3}
 @media (max-width:600px){main{padding-left:12px;padding-right:12px}}
 @media (min-width:601px){.row{gap:14px}.card{padding:18px 16px 16px;border-radius:20px}.card img{width:50%;border-radius:16px}}
 footer{text-align:center;color:var(--mute);font-size:14.5px;padding:0 16px 30px}
@@ -72,9 +72,11 @@ const SUBJECTS = [
   {path:"phuc-hoi-chuc-nang/", color:"#ffd88a", title:"Phục hồi chức năng", note:"Tự luận 10 câu"},
   {path:"cap-cuu-tich-cuc/", color:"#27406b", dark:true, title:"Chăm sóc người bệnh cấp cứu và tích cực", note:"Tự luận 10 câu"},
   {path:"suc-khoe-phu-nu/", color:"#f7b6c6", title:"Chăm sóc sức khoẻ phụ nữ", note:"Tự luận 15 câu"},
-  {path:"ky-nang-giao-tiep/", color:"#8fc7f0", title:"Kỹ năng giao tiếp và tư vấn sức khoẻ", note:"Kế hoạch truyền thông"}
+  {path:"ky-nang-giao-tiep/", color:"#8fc7f0", title:"Kỹ năng giao tiếp và tư vấn sức khoẻ", note:"Truyền thông"}
 ];
 const row=document.getElementById('row'),pick=document.getElementById('pick');
+// Tự xếp theo bảng chữ cái tiếng Việt, nên thêm môn mới ở dòng nào cũng được.
+SUBJECTS.sort((a,b)=>a.title.localeCompare(b.title,'vi',{numeric:true}));
 for(const s of SUBJECTS){
   const a=document.createElement('a');a.className='card';a.href=s.path;
   a.style.setProperty('--c',s.color);if(s.dark)a.classList.add('dark');
