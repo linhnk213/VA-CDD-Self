@@ -3,7 +3,7 @@
 Web tự học các môn Cao đẳng Dược, chạy trên GitHub Pages.
 
 - `index.html` – trang chủ, danh sách môn (mảng `SUBJECTS`). Link cũ dạng `…/VA-CDD-Self/#b3-nen` tự chuyển sang môn Kiểm soát nhiễm khuẩn.
-- `kiem-soat-nhiem-khuan/` – hub Kiểm soát nhiễm khuẩn: kiến thức trọng tâm 8 bài theo giáo trình, chuyên đề COVID-19 từ bài giảng, số liệu cần nhớ, bài tập có đáp án và mục Bài tập tự luận (câu hỏi của giảng viên, đáp án chi tiết).
+- `kiem-soat-nhiem-khuan/` – Kiểm soát nhiễm khuẩn: chỉ làm đề cương tự luận (10 câu theo đề cương của giảng viên, `#c1`…`#c10`), mỗi câu có đáp án và Kiến thức nền ghi trang giáo trình. Phác đồ dự phòng HIV (câu 4), xử trí phản vệ (câu 9) và quy định chất thải (câu 6, 10) trong giáo trình đã cũ, có ghi chú. Không có trắc nghiệm.
 - `sinh-ly-benh/` – Sinh lý bệnh: chỉ làm đề cương tự luận (18 câu theo đề cương của giảng viên). Mỗi câu một mục riêng (`#c1`…`#c18`): đáp án, rồi mục Kiến thức nền thả xuống có ghi trang giáo trình. Không có bài tập trắc nghiệm.
 - `benh-noi-khoa/` – Bệnh nội khoa (Chăm sóc sức khỏe người lớn bệnh nội khoa): chỉ làm đề cương tự luận (13 câu theo đề cương của giảng viên, `#c1`…`#c13`), mỗi câu có đáp án và Kiến thức nền ghi trang giáo trình. Không có trắc nghiệm.
 - `cham-soc-ngoai-khoa/` – Chăm sóc sức khỏe người bệnh ngoại khoa: chỉ làm đề cương tự luận (15 câu theo đề cương của giảng viên, `#c1`…`#c15`), mỗi câu có đáp án và Kiến thức nền ghi trang giáo trình. Không có trắc nghiệm.
