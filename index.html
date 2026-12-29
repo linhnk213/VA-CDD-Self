@@ -51,6 +51,7 @@ footer{text-align:center;color:var(--mute);font-size:14.5px;padding:0 16px 30px}
 <body>
 <header><div class="w"><h1>VA-CDD-Self</h1><p>Góc tự học các môn Cao đẳng Dược</p></div></header>
 <main>
+<button class="tk-mo" type="button" data-tim><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Tìm trong tất cả các môn…</button>
 <label class="pick"><span>Chọn môn nhanh</span><select id="pick"><option value="">Chọn một môn…</option></select></label>
 <h2>Các môn học</h2>
 <div class="row" id="row"></div>
@@ -88,5 +89,6 @@ for(const s of SUBJECTS){
 pick.addEventListener('change',()=>{if(pick.value)location.href=pick.value;});
 addEventListener('pageshow',()=>{pick.value='';});
 </script>
+<script src="tim-kiem.js" defer></script>
 </body>
 </html>

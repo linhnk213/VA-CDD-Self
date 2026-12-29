@@ -16,7 +16,8 @@ Web tự học các môn Cao đẳng Dược, chạy trên GitHub Pages.
 - `suc-khoe-phu-nu/` – Chăm sóc sức khoẻ phụ nữ: chỉ làm đề cương tự luận (15 câu theo đề cương của giảng viên, `#c1`…`#c15`), mỗi câu có đáp án và Kiến thức nền ghi trang giáo trình. Câu 1 và câu 10 giáo trình không có bài riêng nên soạn theo kiến thức chuẩn; xử trí co giật (câu 8), thời điểm mổ rau tiền đạo (câu 6) và tắm trẻ (câu 13) trong giáo trình đã cũ; đều có ghi chú. Không có trắc nghiệm.
 - `cham-soc-cao-tuoi/` – Chăm sóc sức khoẻ người bệnh cao tuổi: chỉ làm đề cương tự luận (10 câu theo đề cương của giảng viên, `#c1`…`#c10`), mỗi câu có đáp án và Kiến thức nền ghi trang giáo trình. Câu 4 (Alzheimer), câu 5 (mất ngủ), câu 10 (nhồi máu cơ tim) và phần yếu tố ảnh hưởng tuổi thọ (câu 1) giáo trình không có nên soạn theo kiến thức chuẩn; câu 6 (tâm phế mạn) ghép từ bài COPD và phần điều trị; bisphosphonat (câu 8) trong giáo trình đã cũ; đều có ghi chú. Không có trắc nghiệm.
 - `ky-nang-giao-tiep/` – Kỹ năng giao tiếp và tư vấn sức khoẻ: kế hoạch truyền thông 1 buổi giáo dục sức khoẻ (dùng kháng sinh an toàn cho trẻ dưới 5 tuổi, 40 bà mẹ), kèm bản Word theo biểu mẫu bài kiểm tra.
+- `tim-kiem.js` – nút **Tìm** ở mọi trang: tìm trong câu hỏi, đáp án, kiến thức nền của tất cả các môn (có dấu hoặc không dấu), bấm kết quả là tới đúng đoạn. Script đọc thẳng nội dung các trang nên không phải cập nhật chỉ mục.
 
-Thêm môn mới: tạo thư mục `ten-mon/index.html` và thêm một dòng vào `SUBJECTS` trong `index.html`.
+Thêm môn mới: tạo thư mục `ten-mon/index.html` và thêm một dòng vào `SUBJECTS` trong `index.html`. Cuối trang môn, ngay trước `</body>`, đặt `<script src="../tim-kiem.js" defer></script>` để có nút Tìm.
 
 Xem web: https://linhnk213.github.io/VA-CDD-Self/
