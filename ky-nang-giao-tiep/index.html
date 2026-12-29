@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VA-CDD-Self – Kỹ năng giao tiếp và tư vấn sức khoẻ</title>
-<meta name="claude:search" content="Kế hoạch truyền thông 1 buổi giáo dục sức khoẻ: Dùng kháng sinh an toàn, hợp lý cho trẻ dưới 5 tuổi, 40 bà mẹ, có mục tiêu, chương trình, kinh phí và phiếu đánh giá.">
+<meta name="claude:search" content="Đề cương ôn tập tự luận môn Kỹ năng giao tiếp và tư vấn sức khoẻ (Cao đẳng Dược Hà Nội): 8 câu, đáp án và kiến thức nền có trang giáo trình; kèm kế hoạch truyền thông 1 buổi về dùng kháng sinh an toàn cho trẻ dưới 5 tuổi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -41,6 +41,34 @@ select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
 .tip{background:var(--warnbg);border-radius:10px;padding:10px 12px}
 .totop{position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;width:46px;height:46px;border-radius:50%;border:0;background:var(--pri);color:#fff;font-size:22px;box-shadow:0 4px 12px rgba(0,0,0,.3);cursor:pointer;display:none}
 .totop.on{display:block}
+/* viewer */
+.viewer{position:fixed;top:0;right:0;bottom:0;left:0;z-index:20;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.viewer[hidden]{display:none}
+.vbar{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:10px;background:var(--pri2);color:#fff;padding:calc(8px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px));box-shadow:0 6px 12px -10px rgba(0,0,0,.45)}
+.lsel{flex:1 1 200px;min-height:42px;border-radius:10px;background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.55);font-weight:700;font-size:16.5px;padding:0 8px;text-overflow:ellipsis}
+.lsel option{color:#16211b;background:#fff}
+.vclose{flex:none;background:#fff;color:var(--pri2);border:0;border-radius:8px;min-height:40px;padding:0 14px;font:700 16px "Be Vietnam Pro",sans-serif;cursor:pointer}
+#app{max-width:860px;margin:0 auto;padding:18px max(4vw,14px) 120px}
+.stem{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--pri);border-radius:14px;padding:14px 16px;margin:10px 0 16px}
+.stem h1{font-size:clamp(20px,4.6vw,25px);line-height:1.35;margin:6px 0 0}
+.tlkey{background:var(--pribg);border-left:4px solid var(--pri);border-radius:10px;padding:10px 14px;margin:12px 0 14px}.tlkey ol{margin:6px 0 2px;padding-left:22px}.tlkey li{margin:3px 0}
+.flag{background:var(--warnbg);border:1px solid rgba(160,110,0,.35);border-radius:10px;padding:10px 12px;margin:6px 0}
+.flag .h{display:block;font-weight:700;color:var(--warn)}
+details.nen{border:1.5px solid var(--pri);border-radius:14px;background:var(--card);margin-bottom:14px}
+details.nen>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--pri);list-style:none;font-size:17.5px}
+details.nen>summary::-webkit-details-marker{display:none}
+details.nen>summary::before{content:"▸ "}
+details.nen[open]>summary::before{content:"▾ "}
+details.nen>summary small{display:block;font-weight:500;color:var(--mute);font-size:14.5px}
+.nbody{padding:0 16px 12px}
+.nitem{border-top:1px solid var(--line);padding:10px 0}
+.nitem h3{font-size:17px;margin:0 0 2px}
+.src{display:inline-block;font-size:14px;font-weight:700;color:var(--pri);background:var(--pribg);border-radius:999px;padding:1px 10px;margin-bottom:4px}
+.nitem ul{padding-left:22px;margin:4px 0}
+.nitem p{margin:6px 0}
+.navrow{display:flex;gap:8px;justify-content:space-between;margin-top:20px;flex-wrap:wrap}
+.btn{font:600 16.5px "Be Vietnam Pro",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
 .sec{scroll-margin-top:12px}.sec h3{font-size:18px;color:var(--pri);margin:18px 0 6px}
 .toc{columns:2 300px;padding-left:0;list-style:none;margin:8px 0}.toc li{break-inside:avoid}.toc a{display:block;padding:7px 0;color:var(--pri);text-decoration:none;font-weight:600}.toc a:hover{text-decoration:underline}
 .dl{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:10px;background:var(--pri2);color:#fff;font-weight:700;text-decoration:none;margin:6px 0}
@@ -48,11 +76,20 @@ select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
 .sec a{overflow-wrap:anywhere}
 @media (min-width:1024px){.hrow,main{max-width:1120px}}
 @media print{.totop,.toc,.dl,a.hback{display:none!important}.sec{border:0;padding:0}.tblw{overflow:visible}.tbl{min-width:0!important}}
+#app .tbl{min-width:0}.nitem h3{color:inherit}
+.bh{font-size:22px;line-height:1.3;margin:0 0 6px}.bh.kh{margin-top:36px;padding-top:22px;border-top:2px solid var(--line)}.bd{margin:0 0 14px;color:var(--mute)}
+@media (min-width:1024px){#app{max-width:980px}}
+@media print{.list,.viewer{display:none!important}}
 </style>
 </head>
 <body>
-<header class="hero"><div class="hrow"><a class="hback" href="../">‹ Các môn VA-CDD-Self</a><b>Kỹ năng giao tiếp và tư vấn sức khoẻ</b><span>Kế hoạch truyền thông 1 buổi giáo dục sức khoẻ · Dùng kháng sinh an toàn, hợp lý cho trẻ dưới 5 tuổi</span></div></header>
+<header class="hero"><div class="hrow"><a class="hback" href="../">‹ Các môn VA-CDD-Self</a><b>Kỹ năng giao tiếp và tư vấn sức khoẻ</b><span>Đề cương ôn tập tự luận 8 câu · Kế hoạch truyền thông 1 buổi giáo dục sức khoẻ</span></div></header>
 <main>
+<h2 class="bh" id="de-cuong">Đề cương tự luận</h2>
+<div class="intro"><p><b>Đề cương:</b> 8 câu. Đề thi gồm <b>2 câu, làm trong 60 phút</b>.</p><p>Mỗi câu có <b>đáp án</b>, bên dưới là <b>Kiến thức nền</b> (bấm để mở) ghi trang giáo trình. Chỗ giáo trình không có hoặc không thống nhất thì có ghi chú vàng.</p></div>
+<div class="list" id="list"></div>
+<h2 class="bh kh" id="ke-hoach">Kế hoạch truyền thông 1 buổi</h2>
+<p class="bd">Dùng kháng sinh an toàn, hợp lý cho trẻ dưới 5 tuổi</p>
 <section class="sec info"><h2>Thông tin chung</h2><p>Thông điệp của buổi: “Kháng sinh – đúng bệnh, đúng đơn, đủ ngày”</p><div class="tblw"><table class="tbl"><tbody><tr><th scope="row">Tên buổi truyền thông</th><td>Dùng kháng sinh an toàn, hợp lý cho trẻ dưới 5 tuổi</td></tr><tr><th scope="row">Đối tượng đích</th><td><b>40 bà mẹ</b> có con dưới 5 tuổi tại một tổ dân phố (mời 45, dự kiến có mặt 40, tối thiểu 36)</td></tr><tr><th scope="row">Thời gian</th><td>Thứ Bảy <b>16/01/2027</b>, 8:00–10:10 (đón tiếp 20 phút, chương trình 110 phút)</td></tr><tr><th scope="row">Địa điểm</th><td>Nhà văn hoá tổ dân phố số ……, phường ……………… (sức chứa từ 50 người)</td></tr><tr><th scope="row">Hình thức</th><td>Truyền thông trực tiếp: nói chuyện sức khoẻ 20 phút, thảo luận 4 nhóm × 10 người, thực hành đọc đơn thuốc</td></tr><tr><th scope="row">Mục tiêu chính</th><td>Ngay sau buổi, ít nhất <b>32/40 bà mẹ (80%)</b> đạt từ 8/10 điểm kiến thức về dùng kháng sinh cho trẻ</td></tr><tr><th scope="row">Người thực hiện</th><td>Nhóm 6 sinh viên (SV1–SV6), phối hợp trạm y tế phường, tổ trưởng dân phố và chi hội phụ nữ</td></tr><tr><th scope="row">Kinh phí dự trù</th><td>1.496.000 đồng (chi tiết ở mục 7)</td></tr></tbody></table></div><a class="dl" href="ke-hoach-truyen-thong-khang-sinh.docx" download>Tải bản Word theo biểu mẫu</a></section>
 <nav class="intro" aria-label="Mục lục"><b>Mục lục</b><ul class="toc"><li><a href="#khai-quat">Bảng khái quát kế hoạch</a></li><li><a href="#ly-do">1. Vấn đề cần giáo dục và lý do lựa chọn</a></li><li><a href="#doi-tuong">2. Đối tượng giáo dục</a></li><li><a href="#muc-tieu">3. Mục tiêu</a></li><li><a href="#noi-dung">4. Nội dung truyền thông</a></li><li><a href="#phuong-phap">5. Phương pháp và phương tiện</a></li><li><a href="#chuong-trinh">6. Thời gian, địa điểm và chương trình chi tiết</a></li><li><a href="#nguon-luc">7. Phối hợp nguồn lực</a></li><li><a href="#danh-gia">8. Đánh giá kết quả</a></li><li><a href="#rui-ro">9. Khó khăn dự kiến và cách xử lý</a></li><li><a href="#muoi-cau">10. Tự kiểm tra kế hoạch theo 10 câu hỏi của giáo trình (tr. 40)</a></li><li><a href="#pl-a">Phụ lục A. Phiếu kiến thức trước và sau buổi</a></li><li><a href="#pl-b">Phụ lục B. Phiếu thực hành đọc đơn thuốc</a></li><li><a href="#pl-c">Phụ lục C. Phiếu cam kết và phiếu phản hồi</a></li><li><a href="#pl-d">Phụ lục D. Mẫu gọi điện sau 14 ngày (khoảng 3 phút)</a></li><li><a href="#pl-e">Phụ lục E. Nội dung tờ rơi A5</a></li><li><a href="#pl-f">Phụ lục F. Bảng kiểm trước giờ khai mạc</a></li><li><a href="#tham-khao">Tài liệu tham khảo</a></li></ul></nav>
 <section class="sec sum" id="khai-quat"><h2>Bảng khái quát kế hoạch</h2><div class="tblw"><table class="tbl"><thead><tr><th scope="col">Vấn đề</th><th scope="col">Đối tượng</th><th scope="col">Mục tiêu</th><th scope="col">Thông tin chính</th><th scope="col">Thời gian / địa điểm</th><th scope="col">Phương pháp &amp; phương tiện</th><th scope="col">Đánh giá</th><th scope="col">Người thực hiện</th></tr></thead><tbody><tr><td>Nhiều bà mẹ cho con dùng kháng sinh <b>không theo đơn</b>.<br>Khảo sát 96 bà mẹ ở Hà Nam (2024): chỉ 52,1% có kiến thức tốt; trong 78 người có con đã dùng kháng sinh, chỉ 59,0% dùng theo đơn bác sĩ.<br>Hậu quả: tác dụng phụ, che lấp bệnh nặng, vi khuẩn kháng thuốc.</td><td><b>40 bà mẹ</b> có con dưới 5 tuổi trong tổ dân phố.<br>Chia 4 nhóm, mỗi nhóm 10 người.</td><td><b>Mục tiêu chính:</b> ngay sau buổi, ≥ 32/40 bà mẹ (80%) đạt ≥ 8/10 điểm kiến thức.<br><b>Mục tiêu bổ trợ:</b><br>• ≥ 34/40 (85%) ký cam kết.<br>• ≥ 30/40 (75%) đọc đúng ≥ 4/5 mục của đơn mẫu.<br>• Sau 14 ngày: ≥ 28/40 (70%) nhớ đủ 3 thông điệp.</td><td><b>1. Đúng bệnh:</b> kháng sinh chỉ trị vi khuẩn, không trị virus gây cảm lạnh, cúm.<br><b>2. Đúng đơn:</b> chỉ dùng khi bác sĩ kê cho chính trẻ đó.<br><b>3. Đủ ngày:</b> đúng liều, đúng giờ, đủ số ngày; không để dành, không cho mượn.</td><td>Thứ Bảy <b>16/01/2027</b>, 8:00–10:10.<br>Nhà văn hoá tổ dân phố.<br>Theo dõi lại: 30/01/2027 qua điện thoại.</td><td><b>Phương pháp:</b> nói chuyện sức khoẻ, thảo luận nhóm, trò chơi, thực hành.<br><b>Phương tiện:</b> loa, micro, máy chiếu, tranh lật, áp phích, tờ rơi, đơn thuốc mẫu, lịch uống thuốc.</td><td>So sánh <b>phiếu 10 câu trước và sau</b> buổi.<br>Bổ trợ: phiếu thực hành, phiếu cam kết, phiếu phản hồi, gọi lại sau 14 ngày.</td><td><b>6 sinh viên:</b> SV1 điều phối, dẫn chương trình; SV2 nói chuyện; SV3 thực hành; SV4 thư ký, đánh giá; SV5 truyền thông; SV6 hậu cần.<br>Cố vấn: bác sĩ hoặc dược sĩ trạm y tế.</td></tr></tbody></table></div></section>
@@ -74,11 +111,251 @@ select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{
 <section class="sec" id="pl-f"><h2>Phụ lục F. Bảng kiểm trước giờ khai mạc</h2><ul class="chk"><li>☐ Có văn bản hoặc tin nhắn đồng ý của địa phương; cố vấn đã duyệt nội dung.</li><li>☐ Danh sách 45 người, số điện thoại liên hệ khẩn cấp.</li><li>☐ 45 bộ: phiếu trước, phiếu sau và phản hồi, phiếu thực hành, phiếu cam kết; cùng một mã số.</li><li>☐ 50 tờ rơi, 45 lịch uống thuốc, 2 áp phích, 1 bộ tranh lật, thẻ màu.</li><li>☐ Loa, 2 micro, máy chiếu, laptop, ổ cắm, pin dự phòng đã thử.</li><li>☐ 50 chai nước, 5 phần quà, bút, giấy A0.</li><li>☐ Lối đi thông thoáng, góc trẻ em an toàn, biển chỉ dẫn.</li></ul></section>
 <section class="sec" id="tham-khao"><h2>Tài liệu tham khảo</h2><ul><li><b>Giáo trình (GT)</b> Trường Cao đẳng Dược Hà Nội (2018). Giáo trình Kỹ năng giao tiếp và tư vấn sức khỏe. Số trang ghi theo số in ở cuối trang sách.</li><li><b>[1]</b> WHO (2026). Antimicrobial resistance – Fact sheet. <a href="https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance">https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance</a></li><li><b>[2]</b> WHO Việt Nam. Kháng kháng sinh. <a href="https://www.who.int/vietnam/vi/health-topics/antimicrobial-resistance">https://www.who.int/vietnam/vi/health-topics/antimicrobial-resistance</a></li><li><b>[3]</b> Phạm Phương Liên (2026). Kiến thức, thực hành về sử dụng kháng sinh cho trẻ dưới 5 tuổi của các bà mẹ tại xã Liêm Cần, huyện Thanh Liêm, tỉnh Hà Nam năm 2024. Tạp chí Y học Cộng đồng, tập 67, số 2. <a href="https://tapchiyhcd.vn/index.php/yhcd/en/article/view/4381">https://tapchiyhcd.vn/index.php/yhcd/en/article/view/4381</a></li><li><b>[4]</b> CDC Hoa Kỳ. Healthy Habits: Antibiotic Do&#x27;s and Don&#x27;ts. <a href="https://www.cdc.gov/antibiotic-use/about/index.html">https://www.cdc.gov/antibiotic-use/about/index.html</a></li><li><b>[5]</b> CDC Hoa Kỳ. Manage Common Cold. <a href="https://www.cdc.gov/common-cold/treatment/index.html">https://www.cdc.gov/common-cold/treatment/index.html</a></li><li><b>[6]</b> The Open University. IMNCI – 1.5 General danger signs (theo hướng dẫn xử trí lồng ghép bệnh trẻ em của WHO/UNICEF). <a href="https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=245&amp;section=1.7">https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=245&amp;section=1.7</a></li></ul></section>
 </main>
+<div class="viewer" id="viewer" hidden>
+ <div class="vbar"><select class="lsel" id="sel" aria-label="Chọn câu"></select><button class="vclose" id="vclose" type="button">Đóng ✕</button></div>
+ <div id="app"></div>
+</div>
 <button class="totop" id="totop" type="button" aria-label="Về đầu trang">↑</button>
 <script>
-const t=document.getElementById('totop');
-addEventListener('scroll',()=>t.classList.toggle('on',scrollY>500),{passive:true});
-t.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const DC=[
+{n:1,q:"Trình bày được khái niệm hành vi, hành vi sức khỏe và 5 yếu tố ảnh hưởng đến hành vi sức khỏe?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Hành vi: cách ứng xử của con người trong một hoàn cảnh cụ thể, biểu hiện bằng lời nói, cử chỉ, hành động.</li><li>Hành vi sức khỏe: hành vi liên quan đến tạo ra, bảo vệ, nâng cao sức khỏe hoặc đến một vấn đề sức khỏe; gồm 3 loại: tăng cường, duy trì, có hại.</li><li>5 yếu tố: cá nhân – các mối quan hệ cá nhân – môi trường học tập, làm việc – pháp luật, chính sách xã hội – cộng đồng.</li></ol></div>
+<h4>1. Khái niệm hành vi</h4>
+<ul><li><b>Hành vi</b> là cách ứng xử của con người đối với một sự vật, sự kiện, hiện tượng trong một hoàn cảnh, một tình huống cụ thể, được biểu hiện bằng <b>lời nói, cử chỉ, hành động</b> nhất định.</li>
+<li>Hành vi hàm chứa các yếu tố <b>kiến thức, thái độ, niềm tin, giá trị xã hội</b> cụ thể của con người. Các yếu tố này đan xen, liên kết chặt chẽ với nhau.</li></ul>
+<h4>2. Khái niệm hành vi sức khỏe</h4>
+<p><b>Hành vi sức khỏe</b> là hành vi của con người có liên quan đến việc <b>tạo ra, bảo vệ và nâng cao sức khỏe</b>, hoặc liên quan đến một vấn đề sức khỏe nhất định.</p>
+<p>Hành vi sức khỏe bao gồm:</p>
+<ul><li><b>Hành vi tăng cường (có lợi) cho sức khỏe:</b> tập thể dục buổi sáng đều đặn.</li>
+<li><b>Hành vi duy trì sức khỏe:</b> ăn thức ăn có hàm lượng chất béo thấp để giảm nguy cơ tiểu đường, cao huyết áp, béo phì.</li>
+<li><b>Hành vi có hại cho sức khỏe:</b> hút thuốc lá, đọc sách trong phòng thiếu ánh sáng, phụ nữ có thai lao động nặng nhọc.</li></ul>
+<h4>3. Năm yếu tố ảnh hưởng đến hành vi sức khỏe</h4>
+<p><b>a) Yếu tố cá nhân</b></p>
+<ul><li>Gồm <b>kiến thức, thái độ và kỹ năng</b> của từng cá nhân có liên quan đến sức khỏe.</li></ul>
+<p><b>b) Các mối quan hệ cá nhân</b> (gia đình, bạn bè, đồng nghiệp)</p>
+<ul><li><b>Gia đình</b> là nơi bắt nguồn của nhiều hành vi sức khỏe, đặc biệt là thói quen học được từ nhỏ: đánh răng, tập thể dục, cách ăn uống.</li>
+<li><b>Bạn bè</b> ảnh hưởng nhiều ở lứa tuổi vị thành niên: hút thuốc lá, uống rượu, sử dụng ma túy.</li>
+<li>Các mối quan hệ này có thể hỗ trợ hành vi có lợi, cũng có thể làm phát triển hành vi có hại.</li></ul>
+<p><b>c) Môi trường học tập và làm việc</b></p>
+<ul><li>Rất quan trọng vì mọi người dành <b>1/3 đến 1/2 thời gian trong ngày</b> ở nơi học tập, làm việc.</li>
+<li>Mặt bất lợi: tiếp xúc hóa chất độc hại, nguy cơ tai nạn, chấn thương, căng thẳng.</li>
+<li>Mặt có lợi: tạo môi trường hỗ trợ thay đổi hành vi, ví dụ nhà ăn cung cấp bữa ăn đủ dinh dưỡng và thông tin về dinh dưỡng. Trường học, cơ quan là nơi lý tưởng để giáo dục sức khỏe.</li></ul>
+<p><b>d) Yếu tố pháp luật và chính sách xã hội</b></p>
+<ul><li>Giới hạn hoặc nghiêm cấm hành vi nguy hại, khuyến khích hành vi có lợi, giúp duy trì bền vững hành vi có lợi.</li>
+<li>Ví dụ: không hút thuốc nơi công cộng, không xả rác bừa bãi, đội mũ bảo hiểm khi đi xe máy.</li></ul>
+<p><b>e) Yếu tố cộng đồng</b> (các mối quan hệ xã hội)</p>
+<ul><li>Các tổ chức xã hội phối hợp thực hiện các chương trình, mục tiêu nâng cao sức khỏe trong cộng đồng.</li>
+<li>Ví dụ: hội phụ nữ xã phối hợp với cộng tác viên dân số giúp nhiều cá nhân thực hiện các biện pháp tránh thai.</li></ul>
+<p class="tip"><b>Kết luận:</b> cả 5 yếu tố đều ảnh hưởng trực tiếp hoặc gián tiếp đến hành vi sức khỏe của cá nhân và có mối tương quan với nhau.</p>`,
+nen:[
+{t:"Các định nghĩa khác về hành vi",src:"GT tr. 5",h:`<ul><li><b>Green và Kreuter (Mỹ):</b> hành vi là bất kỳ phản ứng nào có thể quan sát được của con người, có mục đích, xảy ra trong một thời gian cụ thể, dù người đó có ý thức được hay không.</li><li><b>Một số tác giả khác:</b> hành vi là phản ứng tương tác giữa con người với nhau, với môi trường sống; là sản phẩm của môi trường, văn hóa và di truyền.</li></ul>`},
+{t:"Hành vi sức khỏe theo Gochman (1982)",src:"GT tr. 5",h:`<p>Là các thuộc tính cá nhân như niềm tin, sự mong đợi, động lực thúc đẩy, giá trị, nhận thức và kinh nghiệm; cùng tình cảm, cảm xúc, các loại hành vi, hành động và thói quen liên quan đến duy trì, phục hồi và cải thiện sức khỏe. Có hành vi quan sát được (hút thuốc lá), có trạng thái khó quan sát (thái độ đối với việc mua bảo hiểm).</p>`},
+{t:"Đừng nhầm: 4 nhóm yếu tố quyết định sức khỏe",src:"GT tr. 6",h:`<p>Đây là yếu tố quyết định <b>sức khỏe</b>, không phải 5 yếu tố ảnh hưởng đến <b>hành vi</b> sức khỏe:</p><ul><li>Di truyền, gen và sinh học.</li><li>Môi trường: không khí, nguồn nước, sự ô nhiễm.</li><li>Điều kiện kinh tế, sống, làm việc, văn hóa, pháp luật.</li><li>Quy mô và chất lượng dịch vụ chăm sóc sức khỏe.</li></ul>`},
+{t:"Mô hình 5 cấp độ ảnh hưởng",src:"GT tr. 6–8",h:`<p>Hành vi hình thành trong mối quan hệ giữa con người và xã hội. Khi các yếu tố xã hội thay đổi thì hành vi của từng cá nhân cũng thay đổi, nên mỗi cấp độ là một đối tượng can thiệp của chương trình nâng cao sức khỏe. Sơ đồ ở tr. 8 đặt “Hành vi sức khỏe” ở giữa, 5 yếu tố xung quanh cùng tác động vào.</p>`}
+]},
+{n:2,q:"Trình bày được khái niệm giao tiếp và tầm quan trọng của giao tiếp trong hoạt động của nhân viên y tế?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Giao tiếp: trao đổi thông tin giữa người với người bằng hệ thống thông tin chung (lời nói, điệu bộ, cử chỉ, hành vi); có tính tương tác, bằng lời hoặc không lời.</li><li>Tầm quan trọng: tối cần thiết để thiết lập quan hệ với <b>người bệnh</b>, <b>người thân người bệnh</b>, <b>thầy thuốc và đồng nghiệp</b>.</li><li>Kết luận: giao tiếp hiệu quả hỗ trợ cho các kỹ năng chuyên môn khác.</li></ol></div>
+<h4>1. Khái niệm giao tiếp</h4>
+<ul><li><b>Giao tiếp</b> là sự <b>trao đổi thông tin giữa người với người</b> bằng một hệ thống thông tin chung như lời nói, điệu bộ, cử chỉ, hành vi.</li>
+<li>Nói cách khác, giao tiếp là một quy trình có tính <b>tương tác</b> giữa hai hay nhiều người, <b>bằng lời hay không lời</b>.</li>
+<li>Giao tiếp là một quy trình của xã hội, nên muốn giao tiếp có hiệu quả cần phải rèn luyện thông qua các hoạt động xã hội.</li></ul>
+<h4>2. Tầm quan trọng của giao tiếp trong hoạt động của nhân viên y tế</h4>
+<p>Trong đời sống, trao đổi thông tin là hoạt động thiết yếu, không thể thiếu được. Trong công tác của người cán bộ y tế, giao tiếp là <b>tối cần thiết</b> để thiết lập mối quan hệ với người bệnh, gia đình người bệnh, với thầy thuốc và đồng nghiệp.</p>
+<p><b>a) Giao tiếp với người bệnh</b></p>
+<ul><li>Là sự tương tác <b>có mục đích và có trọng tâm</b>, nhằm vào các nhu cầu của người bệnh.</li>
+<li>Giúp người bệnh diễn tả được cảm xúc hay các vấn đề liên quan đến bệnh lý, điều trị, chăm sóc.</li></ul>
+<p><b>b) Giao tiếp với người thân của người bệnh</b></p>
+<ul><li>Gia đình, người thân có vai trò khá tích cực trong quá trình điều trị và chăm sóc.</li>
+<li>Giao tiếp tốt với họ sẽ có tác động tốt đến người bệnh và kết quả điều trị.</li>
+<li>Vì vậy cán bộ y tế cần hiểu hoàn cảnh gia đình, mối quan hệ và vai trò của người thân với người bệnh.</li></ul>
+<p><b>c) Giao tiếp với thầy thuốc và đồng nghiệp</b></p>
+<ul><li>Muốn chăm sóc và điều trị có hiệu quả, các thành viên trong nhóm phải <b>trao đổi thông tin, chia sẻ, hợp tác chặt chẽ và hỗ trợ nhau</b> trong công việc.</li></ul>
+<p class="tip"><b>Tóm lại:</b> hoạt động y tế đòi hỏi nhân viên y tế phải giao tiếp có hiệu quả để hỗ trợ cho các kỹ năng chuyên môn khác.</p>`,
+nen:[
+{t:"Mối quan hệ đa chiều",src:"GT tr. 13",h:`<p>Sơ đồ trong giáo trình là một tam giác có mũi tên hai chiều: thầy thuốc ↔ nhân viên y tế ↔ người bệnh và gia đình ↔ thầy thuốc.</p>`},
+{t:"Sáu yếu tố của giao tiếp",src:"GT tr. 14–16",h:`<ul><li><b>Thông điệp:</b> chính xác, ngắn gọn súc tích, rõ ràng, đơn giản.</li><li><b>Người truyền tin:</b> tác động bằng điệu bộ – cử chỉ, từ ngữ, giọng điệu.</li><li><b>Người nhận tin:</b> tuổi, giới, nghề nghiệp, trình độ, nhu cầu ảnh hưởng đến việc thu nhận.</li><li><b>Kênh truyền thông:</b> lời nói, chữ viết, điện thoại, truyền hình…</li><li><b>Phản hồi:</b> giúp quá trình thành hai chiều, để người truyền tin điều chỉnh.</li><li><b>Nhiễu thông tin:</b> tiếng ồn, lỗi kỹ thuật, tâm lý, ý kiến thiên lệch.</li></ul>`},
+{t:"Năm kỹ năng giao tiếp cơ bản",src:"GT tr. 16–17",h:`<ul><li>Hỏi chuyện (phỏng vấn): câu hỏi đóng, câu hỏi mở.</li><li>Lắng nghe tích cực.</li><li>Thông cảm.</li><li>Tiếp xúc thích hợp.</li><li>Sử dụng sự im lặng.</li></ul>`},
+{t:"Giao tiếp bằng văn bản",src:"GT tr. 18",h:`<p>Ghi hồ sơ bệnh án vừa có giá trị pháp lý, vừa là cách giao tiếp giữa đồng nghiệp, nên phải chính xác, trung thực, đầy đủ, dễ đọc, ghi ngày tháng và ký tên.</p>`}
+]},
+{n:3,q:"Nêu nguyên tắc tư vấn – giáo dục sức khỏe? Trình bày 5 bước tư vấn sức khỏe?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>6 nguyên tắc: thời điểm, địa điểm thích hợp – xác định rõ nhu cầu – cung cấp đủ thông tin – thảo luận biện pháp giải quyết – giữ bí mật, tôn trọng riêng tư – không phán xét.</li><li>5 bước: tạo mối quan hệ tốt → xác định nhu cầu → giúp xác định các lựa chọn → giúp chọn và thực hiện giải pháp thích hợp nhất → giúp lập kế hoạch thực hiện.</li></ol></div>
+<h4>1. Sáu nguyên tắc tư vấn</h4>
+<ol><li><b>Chọn thời điểm và địa điểm thích hợp:</b> phù hợp với đối tượng và công việc của người tư vấn; nên có phòng riêng hoặc nơi bảo đảm riêng tư, thoải mái, bảo mật.</li>
+<li><b>Xác định rõ nhu cầu tư vấn:</b> dùng câu hỏi mở, lắng nghe, phân tích, quan sát nét mặt, trạng thái, cảm xúc của đối tượng.</li>
+<li><b>Cung cấp đủ thông tin cần thiết</b> để đối tượng hiểu rõ vấn đề của họ; kèm tranh, ảnh, tờ rơi liên quan.</li>
+<li><b>Thảo luận các biện pháp giải quyết thích hợp:</b> đưa ra ít nhất <b>hai giải pháp</b>, giới thiệu các cơ sở hỗ trợ sẵn có, khuyến khích đối tượng tự suy nghĩ để chọn.</li>
+<li><b>Giữ bí mật và tôn trọng điều riêng tư:</b> hiểu trình độ, khả năng nhận thức của đối tượng, thông cảm, tạo niềm tin.</li>
+<li><b>Không phán xét đối tượng:</b> không phân biệt kinh tế, văn hóa; không phán xét kiến thức, thái độ, hành vi; giữ ý kiến trung lập, tôn trọng quyết định của họ.</li></ol>
+<h4>2. Năm bước tư vấn sức khỏe</h4>
+<p><b>Bước 1. Tạo mối quan hệ tốt với đối tượng</b></p>
+<ul><li>Chào hỏi thân mật.</li><li>Quan tâm ân cần: hoàn cảnh, gia đình, bản thân, trình độ văn hóa, nghề nghiệp.</li><li>Dùng cử chỉ, điệu bộ, ánh mắt tạo sự thân thiết để đối tượng yên tâm.</li></ul>
+<p><b>Bước 2. Xác định nhu cầu của người được tư vấn</b></p>
+<ul><li>Chuẩn bị trước các câu hỏi, thường dùng <b>câu hỏi mở</b>.</li><li>Khích lệ để họ nói ra những vấn đề sức khỏe đang gặp.</li></ul>
+<p><b>Bước 3. Giúp đối tượng xác định các lựa chọn</b></p>
+<ul><li>Phân tích các vấn đề vừa xác định, rồi đưa ra <b>2 đến 3 giải pháp</b>.</li><li>Dùng câu hỏi gợi mở để họ thấy rõ mục đích trong tương lai, ví dụ: “Bạn cảm thấy như thế nào nếu…?”.</li></ul>
+<p><b>Bước 4. Giúp đối tượng chọn và thực hiện giải pháp thích hợp nhất</b></p>
+<ul><li>Cân nhắc mặt lợi và mặt hạn chế của từng giải pháp.</li><li>Xem xét những thay đổi (kết quả) chắc chắn sẽ xảy ra của mỗi giải pháp.</li><li>Quyết định giải pháp phù hợp khả năng, có tính khả thi, đem lại cải thiện sức khỏe.</li><li><b>Đối tượng là người chọn và quyết định</b>; người tư vấn chỉ giúp đỡ.</li></ul>
+<p><b>Bước 5. Giúp đối tượng lập kế hoạch thực hiện</b></p>
+<ul><li>Xác định thời gian thực hiện.</li><li>Xác định nguồn hỗ trợ: gia đình, bạn bè, cộng đồng, xã hội.</li><li>Xác định khó khăn có thể gặp để chủ động khắc phục.</li><li>Ghi sổ theo dõi ngày, tháng đánh giá hành vi thay đổi; giám sát sự tiến bộ, có thể qua nhật ký hằng ngày.</li></ul>`,
+nen:[
+{t:"Khái niệm tư vấn",src:"GT tr. 19",h:`<p>Tư vấn là hoạt động trao đổi thông tin giữa người có nhu cầu tư vấn và người tư vấn, giúp người có nhu cầu hiểu biết hơn về vấn đề sức khỏe của họ, tự tin hơn khi quyết định thay đổi hành vi, làm tiền đề để tự giải quyết vấn đề sức khỏe của mình.</p>`},
+{t:"Ba mục đích của tư vấn",src:"GT tr. 19",h:`<ul><li>Hỗ trợ tâm lý, kiến thức về sức khỏe, giúp cá nhân thay đổi hành vi.</li><li>Giúp đối tượng giảm mặc cảm về bệnh tật, ổn định tinh thần, xây dựng nội lực vượt qua khủng hoảng.</li><li>Ngăn chặn tác hại và phòng tránh những điều không có lợi cho sức khỏe.</li></ul>`},
+{t:"Nơi có thể tư vấn",src:"GT tr. 19",h:`<p>Trung tâm y tế dự phòng, phòng khám đa khoa của bệnh viện, trung tâm y tế huyện, trung tâm bảo vệ sức khỏe bà mẹ trẻ em – kế hoạch hóa gia đình, <b>nhà thuốc, quầy thuốc</b>.</p>`},
+{t:"Vị trí trong giáo trình",src:"GT tr. 19–21",h:`<p>Nguyên tắc ở mục 2 (tr. 19–20), các bước ở mục 3 (tr. 20–21) của Bài 3. Giáo trình đánh số nhầm bước 3 và 4 thành “1.3”, “1.4”; bước 2 in là “nhu cầu của người tư vấn”, hiểu đúng là nhu cầu của người <b>được</b> tư vấn.</p>`}
+]},
+{n:4,q:"Trình bày được tầm quan trọng của việc lập kế hoạch Truyền thông – giáo dục sức khỏe? Trình bày các bước xác định mục tiêu Truyền thông – giáo dục sức khỏe?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>5 thuận lợi của kế hoạch tốt: hướng vào mục tiêu – dùng tối đa nguồn lực – dự đoán, khắc phục khó khăn – huy động cộng đồng – đạt kết quả cao nhất.</li><li>Mục tiêu là gì và 5 tiêu chuẩn: cụ thể, đo lường được, phù hợp, thiết thực, có giới hạn thời gian.</li><li>4 yếu tố phải xác định: hành động – mức độ hoàn thành – đối tượng đích – điều kiện và thời gian.</li><li>Kiểm tra mục tiêu có thích hợp không: nhu cầu bức thiết, tâm sinh lý đối tượng, thực tế địa phương.</li></ol></div>
+<h4>1. Tầm quan trọng của việc lập kế hoạch</h4>
+<p>Lập kế hoạch đóng vai trò quan trọng trong quản lý nói chung và giáo dục sức khỏe nói riêng. Kết quả của chương trình cao hay thấp <b>phụ thuộc chủ yếu</b> vào kế hoạch có chi tiết, cụ thể và xác thực hay không. Kế hoạch tốt có những thuận lợi:</p>
+<ul><li>Các hoạt động luôn <b>hướng vào mục tiêu</b> đã đề ra.</li>
+<li>Sử dụng <b>tối đa và có hiệu quả các nguồn lực</b> sẵn có tại cộng đồng.</li>
+<li><b>Dự đoán và khắc phục</b> có hiệu quả những khó khăn có thể gặp.</li>
+<li><b>Huy động được sự tham gia</b> tích cực và có hiệu quả của cộng đồng.</li>
+<li>Giúp chương trình đạt <b>kết quả cao nhất</b> so với mục tiêu ban đầu.</li></ul>
+<h4>2. Xác định mục tiêu truyền thông – giáo dục sức khỏe</h4>
+<p><b>Mục tiêu</b> là điều chúng ta phấn đấu đạt được thông qua những hoạt động với nguồn nhân lực, tài lực, vật lực sẵn có, trong khoảng thời gian nhất định do chúng ta đặt ra. Mục tiêu giáo dục sức khỏe chính là <b>sự thay đổi hành vi có lợi cho sức khỏe</b> của đối tượng sau khi giáo dục.</p>
+<p><b>Tiêu chuẩn viết mục tiêu:</b> cụ thể; đo lường được; phù hợp; thiết thực; có giới hạn về thời gian.</p>
+<p><b>Các bước xác định một mục tiêu cụ thể:</b></p>
+<ol><li><b>Xác định hành động</b> (việc làm) cụ thể mà đối tượng phải làm được để thay đổi hành vi sức khỏe.</li>
+<li><b>Xác định mức độ hoàn thành</b> của hành động đó, sao cho quan sát và đánh giá được.</li>
+<li><b>Nêu rõ đối tượng đích</b>, là những người được hưởng kết quả của hành động đó.</li>
+<li><b>Nêu các điều kiện cụ thể và thời gian</b> để hoàn thành hành động đó.</li></ol>
+<p><b>Sau đó kiểm tra mục tiêu có thích hợp không.</b> Mục tiêu thích hợp phải đáp ứng đúng:</p>
+<ul><li>Một nhu cầu hay vấn đề giáo dục sức khỏe <b>bức thiết nhất</b> phải giải quyết.</li><li>Đặc điểm <b>tâm sinh lý</b> của đối tượng.</li><li>Điều kiện, hoàn cảnh <b>thực tế của địa phương</b>.</li></ul>
+<div class="tblw"><table class="tbl"><tr><th colspan="2">Ví dụ: “Sau khi tham gia buổi truyền thông, 80% bà mẹ đang nuôi con nhỏ tự pha được Orezol ngay tại nhà”</th></tr>
+<tr><td><b>Hành động</b></td><td>Tự pha được Orezol</td></tr><tr><td><b>Mức độ hoàn thành</b></td><td>80%</td></tr><tr><td><b>Đối tượng đích</b></td><td>Bà mẹ đang nuôi con nhỏ</td></tr><tr><td><b>Điều kiện, thời gian</b></td><td>Tại nhà, sau khi tham gia buổi truyền thông</td></tr></table></div>`,
+nen:[
+{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không chia “các bước xác định mục tiêu”</span>Mục 2.1 (tr. 38–40) chỉ nêu định nghĩa, 5 tiêu chuẩn, 4 yếu tố của một mục tiêu và 3 điều kiện để mục tiêu thích hợp. Đáp án sắp 4 yếu tố đó thành trình tự các bước. Nếu cô muốn hỏi “các bước <b>lập kế hoạch</b>” thì xem 5 bước ở ngay bên dưới.</p><p>Câu “trước đó họ <i>chưa có</i> những hành vi có hại” ở tr. 39 có vẻ in nhầm: đúng ý phải là trước đó họ <i>đã có</i> hành vi có hại, hoặc chưa có hành vi có lợi.</p>`},
+{t:"Năm bước lập kế hoạch truyền thông – giáo dục sức khỏe",src:"GT tr. 38–42",h:`<ol><li>Xác định mục tiêu.</li><li>Lựa chọn các hoạt động ưu tiên (phân nhóm đối tượng, chọn phương pháp).</li><li>Phối hợp, huy động các nguồn lực: nhân lực, vật lực, tài lực, thời gian, địa điểm; thử nghiệm tài liệu.</li><li>Triển khai thực hiện.</li><li>Đánh giá kết quả.</li></ol><p>Sơ đồ tr. 39 đặt “giám sát, đánh giá” ở giữa, tác động đến cả 5 bước.</p>`},
+{t:"Khi lập kế hoạch cần",src:"GT tr. 38",h:`<ul><li>Lồng ghép vào chương trình y tế – xã hội của địa phương.</li><li>Thống nhất, bàn bạc với chính quyền, đoàn thể, tổ chức xã hội và cộng đồng; tránh áp đặt kế hoạch có sẵn.</li><li>Phối hợp liên ngành, cán bộ y tế chuyên trách làm nòng cốt.</li></ul>`},
+{t:"10 câu hỏi kế hoạch phải trả lời được",src:"GT tr. 40",h:`<ol><li>Tại sao phải giáo dục vấn đề đó?</li><li>Giáo dục cho ai?</li><li>Nội dung là gì?</li><li>Bằng những hình thức nào?</li><li>Dùng phương tiện, tài liệu nào?</li><li>Ai có thể làm được? Có cần đào tạo lại không?</li><li>Ngân sách lấy ở đâu?</li><li>Thực hiện ở đâu?</li><li>Thực hiện thế nào, việc nào trước, việc nào sau?</li><li>Đánh giá kết quả ra sao?</li></ol>`},
+{t:"Ví dụ thứ hai về mục tiêu",src:"GT tr. 39",h:`<p>70% bà mẹ đang nuôi con dưới 3 tuổi trong một xã nhận biết được các phản ứng có thể xảy ra sau khi tiêm chủng mỗi loại vắc xin. Khi phân tích, xem thêm mục tiêu nhằm thay đổi nhận thức, thái độ, hành động hay cả ba.</p>`}
+]},
+{n:5,q:"Trình bày các kỹ năng giáo dục sức khỏe?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh – 7 kỹ năng:</b><ol><li>Làm quen</li><li>Quan sát</li><li>Lắng nghe</li><li>Đặt câu hỏi</li><li>Giải thích</li><li>Sử dụng tài liệu</li><li>Khuyến khích, động viên, khen ngợi</li></ol></div>
+<h4>1. Kỹ năng làm quen</h4>
+<ul><li>Chào hỏi thân mật khi tiếp xúc với đối tượng.</li><li>Nêu rõ lý do, ý nghĩa của buổi giáo dục sức khỏe để đối tượng hiểu và hợp tác.</li><li>Khi mở đầu, quan tâm đến đặc điểm, các vấn đề của gia đình, tạo sự gần gũi, thân thiện.</li></ul>
+<h4>2. Kỹ năng quan sát</h4>
+<ul><li>Quan sát tổng thể các sự kiện, hiện tượng liên quan đến chủ đề sắp nói; có thể tranh thủ quan sát trên đường đến hộ gia đình.</li><li>Trong buổi nói chuyện, quan sát bao quát để biết mức độ quan tâm, chú ý của đối tượng mà điều chỉnh.</li><li>Khi có điều kiện, nhờ gia đình dẫn đi quan sát môi trường xung quanh và lân cận.</li><li>Phát hiện vấn đề ảnh hưởng xấu đến sức khỏe thì có thể trao đổi ngay để tìm hướng giải quyết.</li></ul>
+<h4>3. Kỹ năng lắng nghe</h4>
+<ul><li>Nghe <b>chủ động</b>, chú ý; không chỉ nghe bằng tai mà còn thể hiện qua ánh mắt, cử chỉ, dáng điệu.</li><li>Nhìn vào mắt người nói, biểu hiện thân thiện, khích lệ, đồng cảm, thấu hiểu.</li><li>Yên lặng khi bắt đầu nghe; không đột ngột ngắt lời, không làm việc khác, không nhìn đi nơi khác, không tỏ ra sốt ruột, khó chịu.</li></ul>
+<h4>4. Kỹ năng đặt câu hỏi</h4>
+<ul><li>Mục đích: tìm hiểu vấn đề, đánh giá mức độ hiểu biết và thái độ của đối tượng.</li><li><b>Câu hỏi đóng:</b> trả lời có/không, đúng/sai, biết/không biết; dùng để đánh giá nhanh, biết tình hình chung.</li><li><b>Câu hỏi mở:</b> “thế nào?”, “tại sao?”; dùng để tìm hiểu quan điểm, thái độ, nguyên nhân, cách đề xuất.</li><li>Nên kết hợp hai dạng tùy tình huống. Câu hỏi phải liên quan đến chủ đề, rõ ràng, ngắn gọn, dễ hiểu, phù hợp đối tượng.</li><li>Không hỏi lan man, không hỏi kiểu kiểm tra kiến thức, không hỏi liên tục gây ức chế.</li></ul>
+<h4>5. Kỹ năng giải thích</h4>
+<ul><li>Nắm vững nội dung liên quan đến vấn đề mà đối tượng quan tâm.</li><li>Giải thích trình tự, logic, đầy đủ, rõ ràng; dùng từ dễ hiểu, phù hợp văn hóa địa phương; minh họa bằng phương tiện trực quan (tài liệu, tranh ảnh).</li><li>Dành thời gian giải đáp đầy đủ thắc mắc; nếu chưa trả lời ngay được thì hẹn dịp khác.</li><li>Luôn thể hiện sự tôn trọng đối tượng.</li></ul>
+<h4>6. Kỹ năng sử dụng tài liệu</h4>
+<ul><li>Chuẩn bị đầy đủ tài liệu, vật liệu truyền thông liên quan.</li><li>Sử dụng thích hợp, <b>đúng thời điểm</b> để minh họa, làm rõ nội dung, tăng hiệu quả truyền thông.</li></ul>
+<h4>7. Kỹ năng khuyến khích, động viên, khen ngợi</h4>
+<ul><li>Khi góp ý, <b>bắt đầu bằng khen ngợi</b>; cố gắng tìm điểm tốt dù nhỏ để tạo sự tự tin.</li><li>Không phê phán gay gắt những hiểu biết sai, việc làm chưa đúng hay chưa làm.</li><li>Tạo điều kiện hỗ trợ đối tượng thực hành những kỹ năng cần thiết.</li></ul>`,
+nen:[
+{t:"Vị trí trong giáo trình",src:"GT tr. 31–32",h:`<p>Toàn bộ đáp án nằm ở mục 4 của Bài 4. Giáo trình đánh thứ tự a, b, c, d, e rồi chuyển sang 4.6, 4.7, nên dễ bỏ sót hai kỹ năng cuối. Bài tập tr. 37 cũng ghi rõ là <b>7 kỹ năng</b>.</p>`},
+{t:"Tư thế lắng nghe tích cực",src:"GT tr. 16",h:`<ul><li>Ngồi thoải mái, đối diện với người bệnh.</li><li>Thái độ cởi mở, hơi nghiêng người về phía người bệnh.</li><li>Tiếp xúc bằng mắt vừa phải.</li><li>Thư giãn để lắng nghe.</li></ul><p>Cản trở: quan liêu, hấp tấp, vội vàng, căng thẳng, ngồi không thoải mái, phân tán tư tưởng.</p>`},
+{t:"Biểu hiện thông cảm và không thông cảm",src:"GT tr. 17",h:`<div class="tblw"><table class="tbl"><tr><th>Thông cảm</th><th>Không thông cảm</th></tr><tr><td>Câu hỏi mở, giọng ấm áp, không thiên vị</td><td>Câu hỏi đóng, nói đều đều, phán xét</td></tr><tr><td>Nhìn vào mắt, gật đầu, hơi mỉm cười</td><td>Nhìn chỗ khác, gật đầu quá nhiều, quá nghiêm nghị</td></tr><tr><td>Điệu bộ nhẹ nhàng, nghiêng về trước</td><td>Cười lớn, khoanh tay</td></tr></table></div>`},
+{t:"Điều quan trọng để làm tốt",src:"GT tr. 32",h:`<p>Hiểu rõ bản chất quá trình truyền thông – giáo dục sức khỏe, nắm vững các phương pháp và rèn luyện các kỹ năng để vận dụng nhuần nhuyễn ở cơ sở.</p>`}
+]},
+{n:6,q:"Trình bày các bước của quá trình thay đổi hành vi?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh – 5 bước:</b><ol><li>Chưa quan tâm đến sự thay đổi</li><li>Đã quan tâm đến sự thay đổi</li><li>Chuẩn bị thay đổi</li><li>Hành động (thực hiện hành vi mới)</li><li>Duy trì hành vi mới</li></ol></div>
+<p>Với mỗi bước, nêu <b>đặc điểm của đối tượng</b> và <b>việc cần làm để giúp họ</b>.</p>
+<h4>Bước 1. Chưa quan tâm đến sự thay đổi hành vi</h4>
+<p><i>(từ chưa hiểu biết đến hiểu biết nhưng chưa chấp nhận)</i></p>
+<ul><li><b>Đặc điểm:</b> chưa hiểu biết về vấn đề sức khỏe của mình và/hoặc chưa nhận thấy nguy cơ tiềm ẩn của hành vi hiện có.</li><li><b>Hỗ trợ:</b> cung cấp thông tin về nguy cơ bệnh tật và thực hành lối sống cá nhân, để họ thấy mặt có lợi nếu thay đổi.</li><li>Đây là giai đoạn <b>khó khăn nhất</b> đối với người truyền thông.</li></ul>
+<h4>Bước 2. Đã có quan tâm thay đổi hành vi</h4>
+<p><i>(từ chưa chấp nhận đến chấp nhận)</i></p>
+<ul><li><b>Đặc điểm:</b> đã quan tâm và hiểu phần nào, đã xem xét việc thay đổi nhưng còn thiếu kiến thức, kinh nghiệm hoặc gặp khó khăn cản trở.</li><li><b>Hỗ trợ:</b> tiếp tục đưa thông tin về nguy cơ và lợi ích của việc thay đổi; hỗ trợ tinh thần, vật chất; nhờ các tổ chức đoàn thể, bạn bè tạo môi trường thuận lợi.</li></ul>
+<h4>Bước 3. Chuẩn bị thay đổi hành vi</h4>
+<p><i>(từ chưa có ý định đến có ý định thực hiện)</i></p>
+<ul><li><b>Đặc điểm:</b> đã thấy bất lợi của hành vi cũ và lợi ích của hành vi mới; đã quyết tâm và có kế hoạch thay đổi.</li><li><b>Hỗ trợ:</b> gia đình, bạn bè, xã hội giúp về kiến thức, kỹ năng, điều kiện cần thiết; giúp <b>lập kế hoạch cụ thể</b>, hướng dẫn chuẩn bị vượt qua khó khăn tạm thời trong những ngày đầu.</li></ul>
+<h4>Bước 4. Hành động (thực hiện hành vi mới)</h4>
+<ul><li><b>Đặc điểm:</b> sẵn sàng thay đổi và thực hiện theo kế hoạch, đồng thời đánh giá những lợi ích nhận được.</li><li><b>Hỗ trợ:</b> rất cần sự quan tâm, khuyến khích của bạn bè, gia đình, cộng đồng và phương tiện cần thiết. Ví dụ: cung cấp bơm kim tiêm sạch để bỏ thói quen dùng chung bơm kim tiêm.</li></ul>
+<h4>Bước 5. Duy trì hành vi đã thay đổi</h4>
+<ul><li><b>Đặc điểm:</b> thực hiện và duy trì hành vi có lợi; có thể phổ biến, vận động người khác làm theo.</li><li>Môi trường <b>thuận lợi</b>: hành vi mới ổn định, bền vững.</li><li>Môi trường <b>không thuận lợi</b>, có yếu tố cản trở: dễ bị phá vỡ, đối tượng có thể quay lại hành vi cũ.</li><li><b>Hỗ trợ:</b> củng cố, hỗ trợ của xã hội và kỹ năng ứng phó với khó khăn.</li></ul>
+<p class="tip"><b>Lưu ý:</b> thực tế các bước không phải lúc nào cũng tuần tự mà có thể như <b>vòng xoáy ốc</b>; đối tượng vẫn có thể quay lại tình trạng ban đầu nếu không được hỗ trợ kịp thời. Can thiệp phù hợp với từng giai đoạn sẽ đạt kết quả cao hơn.</p>`,
+nen:[
+{t:"Ví dụ minh họa: bỏ thuốc lá",src:"",h:`<p class="flag"><span class="h">Ví dụ tự soạn, không có trong giáo trình</span>Có thể thêm vào bài thi cho dễ hiểu.</p><ul><li><b>Bước 1:</b> “Tôi hút 20 năm có sao đâu.”</li><li><b>Bước 2:</b> biết thuốc lá có hại, muốn bỏ nhưng sợ không bỏ được.</li><li><b>Bước 3:</b> chọn ngày bỏ thuốc, báo cho gia đình, cất gạt tàn.</li><li><b>Bước 4:</b> ngừng hút, vượt qua cơn thèm thuốc.</li><li><b>Bước 5:</b> không hút lại, khuyên bạn bè cùng bỏ.</li></ul>`},
+{t:"Hai hướng thay đổi hành vi",src:"GT tr. 8",h:`<ul><li><b>Thay đổi tự nhiên:</b> thay đổi theo cộng đồng xung quanh mà không suy nghĩ về điều đó.</li><li><b>Thay đổi có kế hoạch:</b> chủ động vạch kế hoạch, như giảm dần số thuốc hút hằng ngày rồi bỏ hẳn.</li></ul>`},
+{t:"Bốn việc người truyền thông cần làm",src:"GT tr. 8–9",h:`<ol><li>Xác định hành vi của đối tượng có lợi hay có hại.</li><li>Xác định các yếu tố tác động đến hành vi.</li><li>Phát hiện những yếu tố cản trở quá trình thay đổi.</li><li>Lựa chọn các can thiệp thích hợp, hiệu quả.</li></ol>`},
+{t:"Can thiệp để chuyển sang bước tiếp theo",src:"GT tr. 10",h:`<ul><li><b>1 → 2:</b> cung cấp thông tin về vấn đề của đối tượng.</li><li><b>2 → 3:</b> giúp họ suy nghĩ về hành vi có hại và cách từ bỏ.</li><li><b>3 → 4:</b> giúp họ cam kết, quyết tâm dứt khoát: khi nào, làm gì, làm thế nào.</li><li><b>4 → 5:</b> củng cố, hỗ trợ của xã hội và kỹ năng ứng phó với khó khăn.</li></ul>`},
+{t:"Vị trí trong giáo trình",src:"GT tr. 9–10",h:`<p>5 bước nằm ở mục 3.1 của Bài 1; sơ đồ bậc thang ở tr. 9.</p>`}
+]},
+{n:7,q:"Trình bày các điều kiện cần thiết để thay đổi hành vi?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh – 5 điều kiện:</b><ol><li>Đối tượng tự nguyện</li><li>Hành vi nổi bật, điển hình, gây hậu quả nhiều tới sức khỏe</li><li>Hành vi thay đổi được duy trì qua thời gian</li><li>Việc thay đổi không quá khó cho đối tượng</li><li>Có sự trợ giúp của xã hội</li></ol><p>Kèm theo: trước khi giáo dục phải tìm hiểu vì sao họ có hành vi đó.</p></div>
+<p>Hành vi cá nhân bị thay đổi bởi rất nhiều yếu tố, nên cần xem xét toàn diện về tác động tâm lý xã hội và môi trường, và phải có những điều kiện cần thiết sau:</p>
+<h4>1. Việc thay đổi hành vi phải do đối tượng tự nguyện</h4>
+<ul><li>Đối tượng phải có <b>động cơ</b> muốn thay đổi.</li><li>Nếu ép buộc khi họ chưa thấy lợi ích và nguy cơ thì việc thay đổi chỉ là đối phó tạm thời.</li><li>Cần đưa thông điệp thật rõ ràng để họ nhận thấy nguy cơ và tự nguyện thay đổi.</li></ul>
+<h4>2. Hành vi phải nổi bật, điển hình, gây hậu quả nhiều tới sức khỏe</h4>
+<ul><li>Phần lớn hành vi hình thành như thói quen, cá nhân ít để ý (hút thuốc lá, uống rượu).</li><li>Người truyền thông cần xác định hành vi ảnh hưởng đến sức khỏe thế nào, ở mức độ nào, để có thông điệp đủ mạnh thuyết phục.</li></ul>
+<h4>3. Các hành vi thay đổi phải được duy trì qua thời gian</h4>
+<ul><li>Hành vi mới phải trở thành <b>thường xuyên</b>, duy trì hằng ngày trong cuộc sống.</li><li>Nên gợi ý hành động <b>đơn giản</b>, dễ thực hiện. Ví dụ: đi bộ, tập thể dục tại nhà dễ hơn tập ở trung tâm thể hình.</li></ul>
+<h4>4. Việc thay đổi hành vi không quá khó cho đối tượng</h4>
+<ul><li>Không vượt quá sức và khả năng, không ảnh hưởng nhiều đến cuộc sống, công việc thường lệ.</li><li>Đôi khi nên để đối tượng tự xác định cách thay đổi thích hợp với họ.</li></ul>
+<h4>5. Phải có sự trợ giúp của xã hội</h4>
+<ul><li>Sự quan tâm, trợ giúp của <b>bạn bè, gia đình và xã hội</b> rất quan trọng để khuyến khích, tạo điều kiện cho đối tượng thay đổi và duy trì hành vi đã thay đổi.</li></ul>
+<p class="tip"><b>Trước khi giáo dục sức khỏe</b> phải hiểu tại sao mọi người lại thực hiện hành vi đó: họ đã có kiến thức cần thiết chưa? Có tin tưởng, hưởng ứng không? Có điều kiện để thực hiện không? Nguồn lực, niềm tin và những người quan trọng nào ảnh hưởng đến hành vi ấy?</p>`,
+nen:[
+{t:"Lưu ý về nguồn: 5 hay 6 điều kiện?",src:"",h:`<p class="flag"><span class="h">Giáo trình không thống nhất</span>Mục tiêu bài học (tr. 5) ghi <b>5 điều kiện</b>, nhưng phần nội dung (tr. 10–11) đánh số 3.1.1 đến 3.1.6. Mục thứ 6 “Trước khi giáo dục sức khỏe phải hiểu tại sao…” là việc của người truyền thông, nên đáp án để thành ý kèm theo. Khi thi nên viết cả ý này để không mất điểm.</p>`},
+{t:"Các điều kiện cần thiết",src:"GT tr. 10–11",h:`<p>Toàn bộ đáp án lấy ở mục “Các điều kiện cần thiết để thay đổi hành vi” của Bài 1.</p>`},
+{t:"Vì sao người nghe không tiếp nhận?",src:"GT tr. 40",h:`<ul><li>Chưa thỏa mãn một nhu cầu cơ bản nào đó.</li><li>Vấn đề không phù hợp mối quan tâm và thái độ vốn có.</li><li>Hoàn cảnh kinh tế eo hẹp.</li><li>Thói quen ăn sâu, phong tục, niềm tin không đúng hình thành từ lâu đời: phải kiên trì, làm từng bước, không nóng vội.</li></ul>`},
+{t:"Bản chất của giáo dục sức khỏe",src:"GT tr. 11",h:`<p>Là quá trình tác động có mục đích, có kế hoạch đến tình cảm và lý trí của con người nhằm làm thay đổi hành vi có hại thành hành vi có lợi cho sức khỏe cá nhân và cộng đồng.</p>`}
+]},
+{n:8,q:"Trình bày các phương pháp truyền thông – giáo dục sức khỏe gián tiếp?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Khái niệm: người giáo dục <b>không tiếp xúc trực tiếp</b> với đối tượng; thông điệp chuyển qua phương tiện thông tin đại chúng.</li><li>Ưu điểm: phổ biến, đến được quảng đại quần chúng. Nhược điểm: thông tin một chiều, cần phối hợp hình thức khác.</li><li>7 loại phương tiện: đài/loa phát thanh – truyền hình – video – báo, tạp chí – pa nô, áp phích – tranh lật – tờ rơi, sách mỏng.</li></ol></div>
+<h4>1. Khái niệm</h4>
+<p>Là phương pháp mà người giáo dục sức khỏe <b>không tiếp xúc trực tiếp</b> với đối tượng; các nội dung (thông điệp) được chuyển tới đối tượng qua các <b>phương tiện thông tin đại chúng</b>.</p>
+<ul><li><b>Ưu điểm:</b> được sử dụng phổ biến, có tác dụng tốt; cung cấp thông tin phòng bệnh, bảo vệ, nâng cao sức khỏe cho quảng đại quần chúng.</li>
+<li><b>Nhược điểm:</b> là hình thức <b>thông tin một chiều</b>, nên phải lồng ghép, phối hợp với các hình thức giáo dục khác để tăng hiệu quả.</li></ul>
+<h4>2. Các phương tiện thường dùng</h4>
+<p><b>a) Đài/loa phát thanh</b></p>
+<ul><li>Hình thức: bài nói chuyện, bản tin sức khỏe, hỏi đáp về phòng bệnh.</li><li>Đối tượng: quảng đại quần chúng. Cần chọn thời điểm phát có đông người nghe nhất.</li></ul>
+<p><b>b) Vô tuyến truyền hình</b></p>
+<ul><li>Hình thức: bản tin, tiểu phẩm, hỏi đáp trực tiếp, quảng cáo.</li><li>Ưu: hấp dẫn vì có cả lời nói và hình ảnh sinh động, gây ấn tượng, nhớ lâu.</li><li>Nhược: đòi hỏi chuyên nghiệp, công phu, <b>chi phí cao</b>; cần y tế và truyền hình phối hợp chặt chẽ.</li></ul>
+<p><b>c) Video</b></p>
+<ul><li>Ưu: phương tiện nghe nhìn hiện đại, sinh động, <b>chủ động hơn truyền hình</b>; dùng được cho một nhóm đối tượng.</li><li>Nhược: chuẩn bị kịch bản, thu băng cần người có chuyên môn, kỹ thuật và kinh phí.</li><li>Phối hợp với nói chuyện, thảo luận nhóm sẽ có kết quả tốt hơn.</li></ul>
+<p><b>d) Báo, tạp chí</b></p>
+<ul><li>Hình thức: bản tin sức khỏe, bài viết, hướng dẫn phòng bệnh, rèn luyện sức khỏe.</li><li>Ưu: nhiều người tiếp cận được, hình thức đa dạng, có thời gian đọc và suy nghĩ kỹ, giá chấp nhận được.</li><li>Nhược: <b>chỉ thích hợp với người có khả năng đọc</b>; nội dung phải phù hợp, dễ hiểu, rõ ràng.</li></ul>
+<p><b>e) Pa nô, áp phích</b></p>
+<ul><li>Là bảng lớn, tờ giấy lớn có tranh, biểu tượng và câu ngắn gọn thể hiện một thông điệp (nguyên nhân, triệu chứng, đường lây, hậu quả, cách phòng bệnh).</li><li>Ưu: đặt nơi công cộng, gây chú ý cho nhiều người.</li><li>Nhược: cần người có chuyên môn thiết kế, tốn kinh phí.</li><li>Chỉ trình bày <b>một vấn đề, một ý tưởng</b> để dễ hiểu, tránh nhầm lẫn.</li></ul>
+<p><b>f) Tranh lật (sách lật)</b></p>
+<ul><li>Là một loạt tranh, hình ảnh trình bày về một chủ đề sức khỏe một cách trật tự, đơn giản.</li><li>Thường <b>kết hợp với giáo dục sức khỏe trực tiếp</b>.</li></ul>
+<p><b>g) Tờ rơi (tờ bướm), sách mỏng</b></p>
+<ul><li>Phổ biến, sử dụng thuận tiện.</li><li>Phát trong các buổi thảo luận nhóm, nói chuyện, thăm hộ gia đình, tư vấn; hoặc trưng bày tại phòng giáo dục sức khỏe của cơ sở y tế, triển lãm y tế.</li></ul>
+<p>Ngoài ra còn có bảng tin, tài liệu chuyên đề, sách hỏi/đáp…</p>`,
+nen:[
+{t:"Vị trí trong giáo trình",src:"GT tr. 28–29",h:`<p>Toàn bộ đáp án nằm ở mục 2.2 của Bài 4. Giáo trình không chia sẵn thành ưu điểm, nhược điểm cho từng loại; đáp án sắp lại cho dễ học, nội dung giữ nguyên ý.</p>`},
+{t:"So sánh trực tiếp và gián tiếp",src:"GT tr. 25–28",h:`<div class="tblw"><table class="tbl"><tr><th></th><th>Trực tiếp</th><th>Gián tiếp</th></tr><tr><td><b>Tiếp xúc</b></td><td>Có, với cá nhân hoặc nhóm</td><td>Không, qua phương tiện đại chúng</td></tr><tr><td><b>Thông tin</b></td><td>Hai chiều, có phản hồi</td><td>Một chiều</td></tr><tr><td><b>Ưu điểm</b></td><td>Thay đổi hành vi nhanh, giải đáp được thắc mắc, hiểu rõ nguyên nhân</td><td>Đến được đông đảo quần chúng</td></tr><tr><td><b>Nhược điểm</b></td><td>Khó thực hiện cho cả cộng đồng</td><td>Cần phối hợp với hình thức khác</td></tr></table></div>`},
+{t:"Bốn hình thức truyền thông trực tiếp",src:"GT tr. 26–28",h:`<ul><li>Tổ chức nói chuyện về sức khỏe.</li><li>Tổ chức thảo luận nhóm.</li><li>Giáo dục sức khỏe với cá nhân.</li><li>Giáo dục sức khỏe với gia đình (thăm hộ gia đình).</li></ul>`},
+{t:"Độ dài bài viết",src:"GT tr. 30",h:`<ul><li>Bài phát thanh: không quá <b>10 phút</b>.</li><li>Bài nói chuyện trực tiếp: không quá <b>20 phút</b>.</li></ul>`},
+{t:"Thử nghiệm tài liệu trước khi dùng",src:"GT tr. 42",h:`<p>Kiểm tra: có dễ nhìn, dễ hiểu, đơn giản, hài hòa, hấp dẫn không; chủ đề có rõ ràng, tập trung không. Thử trong nội bộ trước, sau đó thử với một mẫu đối tượng tại địa phương.</p>`}
+]}
+];
+(function(){
+const $=s=>document.querySelector(s);
+const list=$('#list'),viewer=$('#viewer'),app=$('#app'),sel=$('#sel'),totop=$('#totop');
+const short=t=>{t=t.replace(/^Anh \(chị\) hãy (trình bày |nêu |kể tên )?,?\s*/i,'').replace(/^(Trình bày|Nêu)( được)?\s*/,'').replace(/\?$/,'');return t.charAt(0).toUpperCase()+t.slice(1)};
+list.innerHTML=DC.map(d=>`<button class="item" data-go="c${d.n}"><span class="qn">Câu ${d.n}</span><span>${d.q}</span><span class="go" aria-hidden="true">›</span></button>`).join('');
+sel.innerHTML=DC.map(d=>`<option value="c${d.n}">Câu ${d.n}. ${short(d.q)}</option>`).join('');
+function page(d){
+ const p=DC.find(x=>x.n===d.n-1),n=DC.find(x=>x.n===d.n+1);
+ return `<div class="stem"><span class="qn">Câu ${d.n}</span><h1>${d.q}</h1></div>
+ <section class="sec"><h2>Đáp án</h2>${d.a}</section>
+ <details class="nen"><summary>Kiến thức nền (${d.nen.length} mục)<small>Theo giáo trình Kỹ năng giao tiếp và tư vấn sức khỏe, có ghi số trang</small></summary><div class="nbody">${d.nen.map(k=>`<div class="nitem">${k.src?`<span class="src">📖 ${k.src}</span>`:''}<h3>${k.t}</h3>${k.h}</div>`).join('')}</div></details>
+ <div class="navrow">${p?`<button class="btn" data-go="c${p.n}">‹ Câu ${p.n}</button>`:'<span></span>'}${n?`<button class="btn pri" data-go="c${n.n}">Câu ${n.n} ›</button>`:`<button class="btn" data-close>Về danh sách</button>`}</div>`;
+}
+let cur=null;
+function show(k){const m=/^c(\d+)$/.exec(k||'');const d=m&&DC.find(x=>x.n===+m[1]);
+ if(!d){close(false);return}
+ cur=k;sel.value=k;app.innerHTML=page(d);viewer.hidden=false;viewer.scrollTop=0;document.body.style.overflow='hidden';upTop()}
+function close(clear=true){viewer.hidden=true;app.innerHTML='';cur=null;document.body.style.overflow='';if(clear&&location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}}upTop()}
+function go(k){if(location.hash.slice(1)===k)show(k);else location.hash=k}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}if(e.target.closest('[data-close]'))close()});
+sel.onchange=()=>go(sel.value);
+$('#vclose').onclick=()=>close();
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!viewer.hidden)close()});
+window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(!k){if(!viewer.hidden)close(false)}else if(k!==cur)show(k)});
+function upTop(){const y=viewer.hidden?window.scrollY:viewer.scrollTop;totop.classList.toggle('on',y>500)}
+window.addEventListener('scroll',upTop,{passive:true});viewer.addEventListener('scroll',upTop,{passive:true});
+totop.onclick=()=>{if(viewer.hidden)window.scrollTo({top:0,behavior:'smooth'});else viewer.scrollTo({top:0,behavior:'smooth'})};
+if(location.hash)show(location.hash.slice(1));
+})();
 </script>
 <script src="../tim-kiem.js" defer></script>
 </body>

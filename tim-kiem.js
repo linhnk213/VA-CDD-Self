@@ -1,7 +1,7 @@
 /* Nút tìm kiếm dùng chung cho trang chủ và mọi trang môn.
    Gắn vào trang bằng một dòng: <script src="../tim-kiem.js" defer></script> (trang chủ: src="tim-kiem.js").
    Không có file chỉ mục riêng: khi mở ô tìm kiếm, script đọc danh sách SUBJECTS ở trang chủ rồi đọc thẳng
-   nội dung từng môn (mảng DC, hoặc các <section id> nếu trang không có DC), nên sửa bài hay thêm môn là tìm được ngay. */
+   nội dung từng môn (mảng DC và các <section id> trong <main>), nên sửa bài hay thêm môn là tìm được ngay. */
 (function(){
 'use strict';
 const ROOT=new URL('.',document.currentScript.src);
@@ -93,12 +93,11 @@ function indexSubject(html){
       const [h,a,nen]=doc.body.children;
       it.title=h.textContent;add(it,'q',h);add(it,'a',a);add(it,'nen',nen);items.push(it);
     }
-  }else{
-    for(const s of parser.parseFromString(html,'text/html').querySelectorAll('main section')){
-      const h=s.querySelector('h2');
-      const it={hash:s.id,label:'Mục',title:h?h.textContent:'',blocks:[]};
-      add(it,'s',s);items.push(it);
-    }
+  }
+  for(const s of parser.parseFromString(html,'text/html').querySelectorAll('main section')){
+    const h=s.querySelector('h2');
+    const it={hash:s.id,label:'Mục',title:h?h.textContent:'',blocks:[]};
+    add(it,'s',s);items.push(it);
   }
   return items;
 }
