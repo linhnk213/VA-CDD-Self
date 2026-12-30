@@ -78,7 +78,7 @@ details.cd>summary{cursor:pointer;padding:12px 0;font-weight:700;color:var(--pri
 <body>
 <header class="hero"><div class="hrow"><a class="hback" href="../">‹ Các môn VA-CDD-Self</a><b>Chăm sóc sức khoẻ người bệnh cao tuổi</b><span>Đề cương ôn tập tự luận · 10 câu · đáp án và kiến thức nền theo giáo trình Chăm sóc sức khỏe người bệnh cao tuổi</span></div></header>
 <main>
- <div class="intro"><p><b>Đề cương:</b> Phần I gồm câu 1–7, mỗi câu 3 điểm; Phần II gồm câu 8–10, mỗi câu 4 điểm.</p><p>Mỗi câu có <b>đáp án</b>, bên dưới là <b>Kiến thức nền</b> (bấm để mở) ghi trang giáo trình. Chỗ giáo trình không có, in sai hoặc khác thực hành hiện nay thì có ghi chú vàng.</p></div>
+ <div class="intro"><p><b>Đề cương:</b> Phần I gồm câu 1–7, mỗi câu 3 điểm; Phần II gồm câu 8–10, mỗi câu 4 điểm.</p><p>Câu hỏi và đáp án theo file đề cương có đáp án của cô. Mỗi câu có <b>đáp án</b>, bên dưới là <b>Kiến thức nền</b> (bấm để mở) ghi trang giáo trình. Chỗ giáo trình không có, in sai hoặc khác thực hành hiện nay thì có ghi chú vàng.</p></div>
  <div class="list" id="list"></div>
 </main>
 <div class="viewer" id="viewer" hidden>
@@ -88,31 +88,40 @@ details.cd>summary{cursor:pointer;padding:12px 0;font-weight:700;color:var(--pri
 <button class="totop" id="totop" type="button" aria-label="Về đầu trang">↑</button>
 <script>
 const DC=[
-{n:1,q:"Lão khoa là gì? Anh (chị) hãy trình bày những yếu tố ảnh hưởng đến tuổi thọ?",
-a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Lão khoa: ngành y học nghiên cứu cơ thể, bệnh lý, điều trị và chăm sóc người cao tuổi.</li><li>Yếu tố bên trong: di truyền, giới tính, bệnh tật.</li><li>Yếu tố bên ngoài: lối sống, dinh dưỡng, lao động – vận động, môi trường, tâm lý – gia đình, kinh tế – xã hội và y tế.</li></ol></div>
-<h4>1. Lão khoa là gì?</h4>
-<ul><li><b>Lão khoa</b> (y học lão khoa, lão khoa lâm sàng) là ngành y học đề cập đến <b>đặc điểm cơ thể</b> người cao tuổi, <b>đặc điểm bệnh lý</b> và <b>đặc điểm điều trị, chăm sóc</b> bệnh người cao tuổi.</li>
-<li>Đối tượng là người cao tuổi, tức người <b>từ 60 tuổi trở lên</b>.</li>
-<li>Mục đích: phòng bệnh, chữa bệnh, phục hồi chức năng, giúp người cao tuổi sống lâu, sống khỏe và tự chủ trong sinh hoạt.</li></ul>
-<h4>2. Những yếu tố ảnh hưởng đến tuổi thọ</h4>
-<p><b>a) Yếu tố bên trong (khó hoặc không thay đổi được)</b></p>
-<ul><li><b>Di truyền:</b> gia đình có ông bà, cha mẹ sống lâu thì con cháu thường sống lâu; một số bệnh di truyền làm giảm tuổi thọ.</li>
-<li><b>Giới tính:</b> nữ thường sống lâu hơn nam, do khác biệt về nội tiết, nhiễm sắc thể và nam thường hút thuốc, uống rượu, làm việc nguy hiểm nhiều hơn.</li>
-<li><b>Bệnh tật:</b> tăng huyết áp, bệnh tim mạch, đái tháo đường, ung thư, bệnh phổi mạn tính làm giảm tuổi thọ nếu không được phát hiện và điều trị tốt.</li></ul>
-<p><b>b) Yếu tố bên ngoài (có thể thay đổi được)</b></p>
-<ul><li><b>Lối sống:</b> hút thuốc lá, lạm dụng rượu bia, thức khuya làm giảm tuổi thọ; sinh hoạt điều độ, ngủ đủ làm tăng tuổi thọ.</li>
-<li><b>Dinh dưỡng:</b> thiếu dinh dưỡng hoặc thừa cân béo phì, ăn nhiều muối, đường, mỡ động vật đều có hại; nên ăn cân đối, nhiều rau và hoa quả.</li>
-<li><b>Lao động và vận động:</b> lao động vừa sức, tập luyện đều đặn giúp sống lâu; lười vận động hoặc lao động quá nặng nhọc, độc hại làm giảm tuổi thọ.</li>
-<li><b>Môi trường sống:</b> không khí trong lành, nước sạch, nhà ở hợp vệ sinh; ngược lại là ô nhiễm, khí hậu khắc nghiệt, dịch bệnh, tai nạn.</li>
-<li><b>Tâm lý, gia đình:</b> sống lạc quan, gia đình hòa thuận, có bạn bè giúp sống lâu; căng thẳng kéo dài, cô đơn, trầm cảm làm giảm tuổi thọ.</li>
-<li><b>Kinh tế – xã hội và y tế:</b> thu nhập, học vấn, an sinh xã hội, chiến tranh hay hòa bình; việc tiêm chủng, khám sức khỏe định kỳ và tiếp cận dịch vụ y tế.</li></ul>
-<p class="tip"><b>Kết luận:</b> tuổi thọ là kết quả tác động qua lại của nhiều yếu tố. Di truyền không đổi được, nhưng lối sống, dinh dưỡng, vận động, môi trường và chăm sóc y tế thì cải thiện được.</p>`,
+{n:1,q:"Y học lão khoa là gì? Anh (chị) hãy trình bày đặc điểm sinh lý (sự lão hóa của các hệ cơ quan) ở người cao tuổi?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Người cao tuổi: từ 60 tuổi, chia 3 nhóm 60–74, 75–89, từ 90 tuổi.</li><li>Y học lão khoa: đề cập đến đặc điểm cơ thể, bệnh lý và điều trị, chăm sóc bệnh ở người cao tuổi.</li><li>Sự lão hóa của 6 hệ: thần kinh, tim mạch, hô hấp, thận, tiêu hóa, nội tiết.</li></ol></div>
+<h4>1. Khái niệm người cao tuổi và y học lão khoa</h4>
+<ul><li><b>Người cao tuổi</b> là những người <b>từ 60 tuổi trở lên</b>, trong đó:
+<ul><li>60–74 tuổi: người có tuổi.</li><li>75–89 tuổi: người già.</li><li>Từ 90 tuổi trở lên: người sống rất già (sống lâu, đại lão).</li></ul></li>
+<li><b>Y học lão khoa</b> (lão khoa lâm sàng – Gériatrie) là ngành y học đề cập đến <b>đặc điểm cơ thể</b> người cao tuổi, <b>đặc điểm bệnh lý</b> và <b>đặc điểm điều trị, chăm sóc</b> bệnh ở người cao tuổi.</li></ul>
+<h4>2. Đặc điểm sinh lý (sự lão hóa của các hệ cơ quan)</h4>
+<p><b>a) Hệ thần kinh</b></p>
+<ul><li><b>Giải phẫu:</b> khối lượng não giảm dần: lúc 85 tuổi còn khoảng 1.180 g ở nam và 1.060 g ở nữ, so với 1.400 g ở nam và 1.260 g ở nữ lúc 25 tuổi.</li>
+<li><b>Sinh lý:</b> giảm khả năng thụ cảm (thị lực, thính lực, khứu giác, vị giác, xúc giác); giảm tính linh hoạt trong dẫn truyền xung động thần kinh; rối loạn giấc ngủ.</li>
+<li><b>Tâm lý:</b> giảm tốc độ và tính linh hoạt của mọi hoạt động; trí nhớ về kiến thức chung thuộc nghiệp vụ vẫn khá tốt, nhưng trí nhớ về việc mới xảy ra và vấn đề trừu tượng thường giảm.</li></ul>
+<p><b>b) Hệ tim mạch</b></p>
+<ul><li>Tuần hoàn nuôi tim giảm hiệu lực, ảnh hưởng đến nuôi dưỡng cơ tim.</li>
+<li>Động mạch bị xơ hóa, tĩnh mạch giảm trương lực, mao mạch kém hiệu lực.</li>
+<li>Huyết áp động mạch thường tăng theo tuổi nhưng không vượt quá giới hạn.</li></ul>
+<p><b>c) Hệ hô hấp</b></p>
+<ul><li>Hình dạng lồng ngực biến đổi do sụn sườn bị vôi hóa, khớp sụn và cột sống xơ cứng, đốt sống và đĩa đệm thoái hóa, cơ lưng dài teo, làm hạn chế cử động.</li>
+<li>Chất nhầy phế quản giảm lượng và cô đặc.</li>
+<li>Dung tích phổi giảm, khả năng hấp thu oxy vào máu động mạch giảm, dẫn đến thiếu oxy tổ chức.</li></ul>
+<p><b>d) Thận</b></p>
+<ul><li>Từ tuổi 20 đã có biến đổi ở các động mạch nhỏ và trung bình của thận; đến tuổi 70–80, số nephron còn hoạt động giảm khoảng <b>1/3 đến 1/2</b> so với lúc mới sinh.</li>
+<li>Chức năng lọc cầu thận giảm dần. Tuy nhiên ở người cao tuổi khỏe mạnh không có hiện tượng tích lũy chất cặn bã trong máu, nhờ mức chuyển hóa của cơ thể cũng giảm.</li></ul>
+<p><b>e) Hệ tiêu hóa</b></p>
+<ul><li>Ống tiêu hóa giảm trọng lượng, thu teo; thành bụng và dây chằng suy yếu dẫn đến sa nội tạng; giảm hoạt lực các hệ tiết dịch tiêu hóa.</li>
+<li>Gan giảm trọng lượng, nhu mô có chỗ teo, mô liên kết dày lên, mật độ gan chắc hơn.</li>
+<li>Từ tuổi 40, thành túi mật và ống dẫn mật giảm đàn hồi do xơ hóa cơ vòng Oddi, dễ rối loạn điều hòa dẫn mật.</li></ul>
+<p><b>g) Hệ nội tiết</b></p>
+<ul><li>Biến đổi không đồng thời và không đồng tốc: sớm nhất là <b>tuyến ức</b>, tiếp đến <b>tuyến sinh dục</b>, <b>tuyến giáp</b>, cuối cùng là <b>tuyến yên và tuyến thượng thận</b>.</li>
+<li>Làm thay đổi tính chất các phản ứng thích nghi của cơ thể đối với stress.</li></ul>`,
 nen:[
-{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không có phần “yếu tố ảnh hưởng đến tuổi thọ”</span>Định nghĩa lão khoa lấy ở Bài 1 (tr. 3). Các yếu tố ảnh hưởng đến tuổi thọ soạn theo kiến thức chung về lão khoa. Giáo trình chỉ nhắc rằng kinh tế, xã hội, khoa học và y học tiến bộ thì tuổi thọ ngày càng cao. Nếu cô có cho ghi các ý riêng trên lớp, hãy ưu tiên học theo vở ghi.</p>`},
-{t:"Lão khoa và tuổi thọ",src:"GT tr. 3",h:`<ul><li>Cùng với sự phát triển của kinh tế, xã hội, khoa học và y học, tuổi thọ con người ngày càng cao, số người cao tuổi ngày càng nhiều.</li><li>Y học lão khoa (lão khoa lâm sàng) đề cập đến đặc điểm cơ thể, đặc điểm bệnh lý và đặc điểm điều trị, chăm sóc bệnh người cao tuổi.</li></ul>`},
-{t:"Phân chia lứa tuổi",src:"GT tr. 3",h:`<div class="tblw"><table class="tbl"><tr><th>Tuổi</th><th>Tên gọi</th></tr><tr><td>60–74</td><td>Người có tuổi</td></tr><tr><td>75–89</td><td>Người già</td></tr><tr><td>Từ 90</td><td>Người sống rất già (sống lâu, đại lão)</td></tr></table></div>`},
-{t:"Sự lão hóa của các cơ quan",src:"GT tr. 3–4",h:`<ul><li><b>Thần kinh:</b> khối lượng não giảm; giảm thị lực, thính lực, khứu giác, vị giác, xúc giác; rối loạn giấc ngủ; giảm nhớ việc mới xảy ra.</li><li><b>Tim mạch:</b> tuần hoàn nuôi tim giảm, động mạch xơ hóa, huyết áp thường tăng theo tuổi nhưng không vượt quá giới hạn.</li><li><b>Hô hấp:</b> lồng ngực biến đổi, dung tích phổi giảm, hấp thu oxy giảm.</li><li><b>Thận:</b> ở tuổi 70–80, số nephron hoạt động giảm khoảng 1/3 đến 1/2; lọc cầu thận giảm.</li><li><b>Tiêu hóa:</b> ống tiêu hóa thu teo, dễ sa nội tạng, giảm dịch tiêu hóa; gan giảm trọng lượng.</li><li><b>Nội tiết:</b> thoái triển lần lượt tuyến ức, tuyến sinh dục, tuyến giáp, cuối cùng là tuyến yên và thượng thận.</li></ul>`},
-{t:"Chế độ ăn cho người cao tuổi",src:"GT tr. 5",h:`<p>Giàu chất xơ, nhiều rau xanh; ít đạm, ít chất béo; giảm thức ăn nhiều đường, bột; ăn ít muối.</p>`}
+{t:"Khái niệm và đặc điểm cơ thể người cao tuổi",src:"GT tr. 3–4",h:`<p>Toàn bộ đáp án nằm ở phần mở đầu và mục I của Bài 1.</p>`},
+{t:"Vì sao cần học lão khoa?",src:"GT tr. 3",h:`<p>Cùng với sự phát triển của kinh tế, xã hội, khoa học và y học, tuổi thọ con người ngày càng cao, số người cao tuổi ngày càng nhiều.</p>`},
+{t:"Lão hóa liên quan đến bệnh lý",src:"GT tr. 4",h:`<p>Tuổi cao tạo điều kiện cho bệnh phát sinh và phát triển; người cao tuổi thường mắc nhiều bệnh cùng lúc, triệu chứng ít điển hình và kém hồi phục (xem câu 2).</p>`},
+{t:"Ứng dụng khi chăm sóc",src:"GT tr. 4–5",h:`<ul><li><b>Tiếp xúc:</b> kính trọng, thông cảm, luôn hỗ trợ tinh thần.</li><li><b>Chế độ ăn:</b> giàu chất xơ, nhiều rau xanh; ít đạm, ít chất béo; giảm đường, bột; ít muối.</li><li><b>Dùng thuốc:</b> càng ít loại càng tốt, chọn thuốc an toàn, đề phòng tai biến.</li><li><b>Phục hồi chức năng:</b> bắt đầu càng sớm càng tốt.</li></ul>`}
 ]},
 {n:2,q:"Anh (chị) hãy trình bày một số đặc điểm bệnh lý và các bệnh thường gặp ở người cao tuổi?",
 a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>4 đặc điểm bệnh lý: tuổi cao là điều kiện thuận lợi cho bệnh; mắc nhiều bệnh cùng lúc; triệu chứng không điển hình; kém hồi phục.</li><li>9 nhóm bệnh: tim mạch (hàng đầu), hô hấp, tiêu hóa, thận – tiết niệu, nội tiết – chuyển hóa, máu, tâm thần, thần kinh, ngũ quan (mắt, tai mũi họng, da, răng hàm mặt).</li></ol></div>
@@ -143,7 +152,7 @@ nen:[
 {t:"Nguyên tắc phục hồi chức năng",src:"GT tr. 5",h:`<ul><li>Bắt đầu càng sớm càng tốt.</li><li>Tự giác, có cơ sở khoa học để kiên trì lâu dài.</li><li>Kết hợp tự rèn luyện với hỗ trợ chuyên môn.</li><li>Tùy điều kiện: tại bệnh viện, cơ sở an dưỡng, câu lạc bộ hoặc tại nhà, có kiểm tra định kỳ.</li></ul>`}
 ]},
 {n:3,q:"Anh (chị) hãy trình bày bước nhận định và chẩn đoán chăm sóc người bệnh bị loãng xương?",
-a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Hỏi: yếu tố nguy cơ, đau, tiền sử gãy xương, lối sống – vận động, chế độ ăn, tiền sử dùng thuốc.</li><li>Khám: đau, biến dạng xương, gãy xương, cân nặng.</li><li>Tham khảo hồ sơ: cận lâm sàng, thuốc.</li><li>3 chẩn đoán: đau; giảm vận động; nguy cơ biến dạng, gãy xương.</li></ol></div>
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Hỏi: yếu tố nguy cơ, đau, tiền sử gãy xương, lối sống – vận động, chế độ ăn, tiền sử dùng thuốc.</li><li>Khám: đau, biến dạng xương, gãy xương, cân nặng, chiều cao, dấu hiệu sinh tồn.</li><li>Tham khảo hồ sơ: cận lâm sàng, thuốc.</li><li>3 chẩn đoán: đau; giảm vận động; nguy cơ biến dạng, gãy xương.</li></ol></div>
 <h4>1. Nhận định</h4>
 <p><b>a) Hỏi bệnh</b></p>
 <ul><li><b>Yếu tố nguy cơ:</b> tuổi cao, nữ sau mãn kinh, tiền sử gia đình; thấp bé, nhẹ cân; hút thuốc, uống rượu; bất động lâu ngày; bệnh nội tiết, bệnh khớp mạn tính, bệnh ruột kém hấp thu.</li>
@@ -156,14 +165,14 @@ a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Hỏi: yếu tố n
 <ul><li><b>Đau:</b> vị trí, tính chất; đau cột sống, đau dọc các xương dài.</li>
 <li><b>Biến dạng xương:</b> lưng còng, gù vẹo cột sống, chiều cao giảm.</li>
 <li><b>Gãy xương:</b> chú ý phần thấp cẳng tay, cổ xương đùi, cổ xương cánh tay, xương sườn, cột sống.</li>
-<li><b>Cân nặng</b>, thể trạng và khả năng vận động, đi lại.</li></ul>
+<li><b>Đo cân nặng, chiều cao</b>, theo dõi <b>dấu hiệu sinh tồn</b>; quan sát thể trạng, khả năng vận động.</li></ul>
 <p><b>c) Tham khảo hồ sơ bệnh án</b></p>
 <ul><li>Cận lâm sàng: X quang cột sống, đo tỷ trọng khoáng xương (loãng xương khi T-score ≤ −2,5).</li>
 <li>Các thuốc đã và đang sử dụng.</li></ul>
 <h4>2. Chẩn đoán chăm sóc</h4>
 <ul><li>Người bệnh <b>đau</b> do nén đốt sống hoặc kích thích rễ thần kinh.</li>
 <li>Người bệnh <b>giảm vận động</b> do đau và biến dạng cột sống.</li>
-<li><b>Nguy cơ biến dạng xương, gãy xương</b> cột sống do giảm tỷ trọng khoáng chất của xương.</li></ul>`,
+<li><b>Nguy cơ biến dạng xương, gãy xương</b> cột sống (và các xương khác) do giảm tỷ trọng khoáng chất của xương.</li></ul>`,
 nen:[
 {t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Chỗ giáo trình khác tài liệu hiện nay</span>Giáo trình (tr. 11) ghi loãng xương là T-score &lt; −2,5; tiêu chuẩn của WHO là <b>≤ −2,5</b>. Giáo trình cũng ghi loãng xương nguyên phát là “type 2”, thứ phát là “type 1”; cách phân loại thường dùng thì typ 1 (sau mãn kinh) và typ 2 (tuổi già) <b>đều là nguyên phát</b>.</p>`},
 {t:"Nhận định và chẩn đoán chăm sóc",src:"GT tr. 12–13",h:`<p>Mục 6.1 và 6.2 của Bài 3. Giáo trình chỉ nêu các đầu mục; phần chi tiết trong đáp án ghép từ yếu tố nguy cơ (tr. 11) và triệu chứng (tr. 11–12).</p>`},
@@ -173,98 +182,74 @@ nen:[
 {t:"Triệu chứng lâm sàng",src:"GT tr. 11–12",h:`<ul><li>Chỉ biểu hiện khi trọng lượng xương giảm trên 30%.</li><li><b>Đau:</b> chủ yếu ở cột sống, nặng lên khi ngồi hoặc đứng lâu, đỡ khi nghỉ; có thể đau dây thần kinh hông, liên sườn.</li><li><b>Biến dạng cột sống:</b> còng, gù vẹo, xẹp đốt sống; chiều cao có thể giảm tới 12 cm hoặc hơn.</li><li><b>Gãy xương:</b> nén đốt sống hay gặp ở tuổi 55–70; gãy cổ xương đùi thường muộn hơn và nguy hiểm vì phải nằm lâu.</li></ul>`},
 {t:"Cận lâm sàng",src:"GT tr. 12",h:`<p>X quang (độ dày vỏ xương, biến dạng cột sống, gãy xương); đo tỷ trọng khoáng xương bằng hấp thu photon, hấp thu tia X năng lượng đơn và kép, cắt lớp vi tính.</p>`}
 ]},
-{n:4,q:"Anh (chị) hãy nêu bước nhận định và chẩn đoán chăm sóc người bệnh Alzheimer?",
-a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Hỏi người bệnh <b>và người nhà</b>: thời điểm khởi phát, trí nhớ, ngôn ngữ, hành vi, sinh hoạt, tiền sử.</li><li>Khám: nhận thức, tâm thần – hành vi, khả năng tự chăm sóc, toàn thân, an toàn.</li><li>Hồ sơ: trắc nghiệm MMSE, CT/MRI não, xét nghiệm, thuốc.</li><li>Chẩn đoán: rối loạn trí nhớ – nhận thức, giảm tự chăm sóc, nguy cơ tai nạn, giao tiếp kém, rối loạn hành vi – giấc ngủ, nguy cơ suy dinh dưỡng, gánh nặng của người chăm sóc.</li></ol></div>
-<p>Alzheimer là bệnh thoái hóa não tiến triển từ từ, là nguyên nhân thường gặp nhất của sa sút trí tuệ ở người cao tuổi.</p>
+{n:4,q:"Anh (chị) hãy nêu bước nhận định và chẩn đoán chăm sóc người bệnh tăng huyết áp?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Nhận định toàn diện: thực thể, tinh thần, kinh tế, văn hóa, xã hội, môi trường sống, tín ngưỡng.</li><li>Trọng tâm: đo huyết áp đúng kỹ thuật.</li><li>Khai thác 6 ý: nguyên phát hay thứ phát, yếu tố nguy cơ, nguyên nhân, biến chứng, bệnh phối hợp, nhận thức của người bệnh.</li><li>4 chẩn đoán: nguy cơ biến chứng; khó chịu, thiếu hụt chức năng; tác dụng phụ của thuốc; nguy cơ không tuân thủ điều trị.</li></ol></div>
 <h4>1. Nhận định</h4>
-<p><b>a) Hỏi bệnh</b> (hỏi cả người bệnh và người nhà vì người bệnh hay quên, trả lời không chính xác)</p>
-<ul><li><b>Khởi phát và diễn biến:</b> bắt đầu từ bao giờ, từ từ hay đột ngột, có nặng dần không.</li>
-<li><b>Trí nhớ:</b> quên việc mới xảy ra, hỏi lặp lại, để đồ sai chỗ; về sau quên cả tên người thân, chuyện cũ.</li>
-<li><b>Ngôn ngữ, định hướng:</b> khó tìm từ; nhầm ngày tháng, lạc đường ở nơi quen thuộc.</li>
-<li><b>Hành vi, cảm xúc:</b> thờ ơ, trầm cảm, cáu gắt, nghi ngờ, hoang tưởng, đi lang thang, mất ngủ hoặc đảo ngược ngày đêm.</li>
-<li><b>Sinh hoạt hằng ngày:</b> ăn uống, tắm rửa, mặc quần áo, đi vệ sinh, quản lý tiền, dùng thuốc: tự làm được hay cần giúp.</li>
-<li><b>Tiền sử:</b> gia đình có người sa sút trí tuệ; tăng huyết áp, đái tháo đường, rối loạn lipid máu, hút thuốc, chấn thương sọ não, đột quỵ; các thuốc đang dùng.</li>
-<li><b>Hoàn cảnh gia đình:</b> ai chăm sóc chính, có mệt mỏi, căng thẳng không.</li></ul>
-<p><b>b) Khám, quan sát</b></p>
-<ul><li><b>Nhận thức:</b> trí nhớ gần và xa, định hướng thời gian, không gian, bản thân; chú ý, tính toán, ngôn ngữ, phán đoán. Có thể dùng thang MMSE.</li>
-<li><b>Tâm thần:</b> nét mặt, cảm xúc, hoang tưởng, ảo giác, kích động.</li>
-<li><b>Vận động và mức độ tự chăm sóc:</b> dáng đi, nguy cơ ngã, khả năng cầm nắm, mặc quần áo.</li>
-<li><b>Toàn thân:</b> dấu hiệu sinh tồn, cân nặng, dinh dưỡng, khả năng nuốt, da (loét), đại tiểu tiện, thị lực, thính lực.</li>
-<li><b>Môi trường sống:</b> sàn trơn, bếp ga, ổ điện, cầu thang, cửa ra vào có an toàn không.</li></ul>
-<p><b>c) Tham khảo hồ sơ bệnh án</b></p>
-<ul><li>CT hoặc MRI sọ não (teo não), xét nghiệm máu, TSH, vitamin B12 để loại trừ nguyên nhân khác.</li>
-<li>Kết quả trắc nghiệm tâm lý, chẩn đoán và thuốc đang điều trị.</li></ul>
-<p class="tip"><b>Xác định giai đoạn:</b> <b>nhẹ</b> – hay quên, còn tự sinh hoạt; <b>vừa</b> – cần giúp trong sinh hoạt, rối loạn hành vi rõ; <b>nặng</b> – phụ thuộc hoàn toàn, khó nuốt, nằm liệt giường.</p>
+<p><b>a) Nhận định chung</b></p>
+<ul><li>Nhận định chi tiết về thực thể, tinh thần, kinh tế, văn hóa, xã hội, môi trường sống và tín ngưỡng của người bệnh.</li></ul>
+<p><b>b) Trọng tâm của nhận định thực thể: đo huyết áp đúng kỹ thuật</b></p>
+<ul><li>Đo <b>nhiều lần, ở những thời điểm khác nhau</b>.</li>
+<li>Một số trường hợp cần đo ở <b>nhiều tư thế</b> (nằm, ngồi, đứng) và đo ở <b>cả 4 chi</b>.</li></ul>
+<p><b>c) Qua hỏi bệnh, khám thực thể và tham khảo cận lâm sàng, cần khai thác được</b></p>
+<ul><li>Tăng huyết áp <b>nguyên phát</b> (tiên phát) hay <b>thứ phát</b>?</li>
+<li><b>Yếu tố nguy cơ</b>, nhất là với tăng huyết áp nguyên phát: hút thuốc lá, rối loạn lipid máu, đái tháo đường, béo phì, ít vận động, tuổi cao, tiền sử gia đình…</li>
+<li><b>Nguyên nhân</b> đối với tăng huyết áp thứ phát: bệnh thận, bệnh tim mạch, bệnh nội tiết…</li>
+<li><b>Biến chứng, tổn thương cơ quan đích</b> (tim, não, thận, mắt), biểu hiện bằng đau đầu, chóng mặt, đau ngực, mệt nhọc, mờ mắt…</li>
+<li><b>Bệnh phối hợp:</b> đái tháo đường, bệnh thận mạn, bệnh tim mạch.</li>
+<li><b>Nhận thức</b> của người bệnh về tăng huyết áp và việc tuân thủ điều trị.</li></ul>
 <h4>2. Chẩn đoán chăm sóc</h4>
-<ul><li><b>Suy giảm trí nhớ, nhận thức, định hướng</b> do thoái hóa tế bào não.</li>
-<li><b>Giảm khả năng tự chăm sóc</b> (ăn uống, vệ sinh, mặc quần áo) do suy giảm nhận thức.</li>
-<li><b>Nguy cơ tai nạn, chấn thương, đi lạc</b> do mất định hướng, giảm phán đoán.</li>
-<li><b>Giao tiếp kém hiệu quả</b> do rối loạn ngôn ngữ, giảm trí nhớ.</li>
-<li><b>Rối loạn hành vi, cảm xúc</b> (kích động, lo âu, trầm cảm) do tổn thương não, thay đổi môi trường.</li>
-<li><b>Rối loạn giấc ngủ</b> do thay đổi nhịp thức – ngủ.</li>
-<li><b>Nguy cơ thiếu dinh dưỡng, mất nước</b> do quên ăn, ăn kém, khó nuốt.</li>
-<li>Giai đoạn nặng: <b>nguy cơ loét ép, viêm phổi, nhiễm khuẩn tiết niệu</b> do nằm lâu, sặc, đại tiểu tiện không tự chủ.</li>
-<li><b>Gia đình lo lắng, mệt mỏi</b> do chăm sóc kéo dài và thiếu kiến thức về bệnh.</li></ul>`,
+<ul><li><b>Nguy cơ bị biến chứng</b> do chưa kiểm soát được huyết áp.</li>
+<li><b>Khó chịu hoặc thiếu hụt một số chức năng</b> do hậu quả hoặc biến chứng của tăng huyết áp.</li>
+<li><b>Khó chịu do tác dụng phụ của thuốc</b> điều trị tăng huyết áp.</li>
+<li><b>Nguy cơ người bệnh không tuân thủ điều trị</b> và kiểm soát tăng huyết áp do thiếu kiến thức về bệnh.</li></ul>`,
 nen:[
-{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không có bài Alzheimer</span>Giáo trình chỉ nhắc tên bệnh ở tr. 4. Đáp án soạn theo kiến thức chuẩn (có đối chiếu bài Bệnh Alzheimer trên Cẩm nang MSD bản tiếng Việt), theo đúng khung Hỏi – Khám – Tham khảo hồ sơ mà giáo trình dùng cho các bệnh khác. Nếu cô có phát tài liệu riêng, hãy ưu tiên tài liệu đó.</p>`},
-{t:"Alzheimer trong nhóm bệnh tâm thần người cao tuổi",src:"GT tr. 4",h:`<p>Bệnh tâm thần ở người cao tuổi hay gặp trạng thái trầm cảm, hoang tưởng, sa sút trí tuệ kiểu Alzheimer.</p>`},
-{t:"Thay đổi bình thường của não khi già",src:"GT tr. 3",h:`<ul><li>Khối lượng não giảm dần: nam 1400 g lúc 25 tuổi còn 1180 g lúc 85 tuổi; nữ 1260 g còn 1060 g.</li><li>Trí nhớ về kiến thức chung, nghiệp vụ vẫn khá tốt, nhưng nhớ việc mới xảy ra và vấn đề trừu tượng thường giảm.</li></ul>`},
-{t:"Tiếp xúc với người bệnh lú lẫn",src:"GT tr. 5",h:`<p>Việc tiếp xúc rất khó khăn, cần tranh thủ sự giúp đỡ của gia đình, người quen để khai thác tiền sử, triệu chứng; đồng thời nhận định kỹ lưỡng và tận dụng kết quả cận lâm sàng.</p>`},
-{t:"Phân biệt với quên do tuổi già và sảng (bổ sung)",src:"",h:`<ul><li><b>Quên do tuổi già:</b> thỉnh thoảng quên, được nhắc thì nhớ lại, vẫn tự sinh hoạt bình thường.</li><li><b>Alzheimer:</b> quên tăng dần, ảnh hưởng đến sinh hoạt, vẫn tỉnh táo.</li><li><b>Sảng:</b> khởi phát cấp trong vài giờ đến vài ngày, ý thức dao động, thường do nhiễm khuẩn, thuốc, mất nước: phải báo bác sĩ ngay.</li></ul>`},
-{t:"Thuốc thường dùng (bổ sung)",src:"",h:`<p>Donepezil, rivastigmin, galantamin (ức chế cholinesterase; theo dõi buồn nôn, tiêu chảy, mạch chậm); memantin cho giai đoạn vừa và nặng. Các thuốc này cải thiện triệu chứng, không chữa khỏi bệnh.</p>`}
+{t:"Nhận định và chẩn đoán chăm sóc",src:"GT tr. 22",h:`<p>Mục VI.1 và VI.2 của Bài 5. Danh sách yếu tố nguy cơ và nguyên nhân lấy ở tr. 20, biến chứng ở tr. 21.</p>`},
+{t:"Định nghĩa và phân độ",src:"GT tr. 20",h:`<ul><li>Tăng huyết áp khi huyết áp tâm thu từ 140 mmHg và/hoặc tâm trương từ 90 mmHg trở lên, với ít nhất hai lần khám, mỗi lần đo ở hai thời điểm khác nhau.</li><li>Bình thường cao: 130–139/85–89.</li><li>Độ I: 140–159/90–99.</li><li>Độ II: từ 160/100 trở lên.</li></ul>`},
+{t:"Nguyên nhân tăng huyết áp thứ phát (khoảng 10%)",src:"GT tr. 20",h:`<ul><li><b>Thận:</b> hẹp động mạch thận, sỏi thận, viêm cầu thận, viêm đài bể thận, thận đa nang, lao thận.</li><li><b>Tim mạch:</b> hẹp eo động mạch chủ, hở van động mạch chủ.</li><li><b>Nội tiết:</b> cường aldosteron tiên phát, Cushing, u tủy thượng thận, cường giáp, to đầu chi.</li><li><b>Khác:</b> nhiễm độc thai nghén, tăng hồng cầu, nhiễm toan hô hấp.</li></ul>`},
+{t:"Yếu tố nguy cơ của tăng huyết áp nguyên phát (trên 90%)",src:"GT tr. 20",h:`<p>Hút thuốc lá, rối loạn chuyển hóa lipid, đái tháo đường, tuổi trên 60, nam giới và phụ nữ mãn kinh, gia đình có bệnh tim mạch sớm; béo phì, ít hoạt động thể lực, sang chấn tinh thần, nghiện rượu.</p>`},
+{t:"Biến chứng",src:"GT tr. 21",h:`<ul><li><b>Tim:</b> suy tim trái (cơn hen tim, phù phổi cấp), đau thắt ngực, nhồi máu cơ tim, rối loạn nhịp.</li><li><b>Não:</b> bệnh não do tăng huyết áp, xuất huyết não, nhũn não.</li><li><b>Thận:</b> suy thận.</li><li><b>Mắt:</b> mờ mắt, xuất tiết, xuất huyết võng mạc, phù gai thị.</li></ul>`},
+{t:"Tác dụng phụ của các nhóm thuốc",src:"GT tr. 21–22",h:`<ul><li><b>Lợi tiểu:</b> rối loạn điện giải.</li><li><b>Tác động giao cảm trung ương</b> (methyldopa): hạ huyết áp nhẹ khi đứng, khó tập trung.</li><li><b>Chẹn beta:</b> không dùng khi nhịp chậm, hen phế quản; ngừng đột ngột có thể gây cơn tăng huyết áp.</li><li><b>Ức chế calci:</b> nóng bừng mặt, hồi hộp, đau đầu.</li><li><b>Ức chế men chuyển:</b> ho khan; không dùng khi hẹp động mạch thận hai bên.</li></ul>`},
+{t:"Mục tiêu chăm sóc tương ứng",src:"GT tr. 22",h:`<p>Không bị hoặc hạn chế tối đa biến chứng; cải thiện thiếu hụt chức năng; bớt khó chịu do tác dụng phụ của thuốc; hiểu về bệnh, loại bỏ yếu tố nguy cơ và tuân thủ điều trị lâu dài.</p>`}
 ]},
-{n:5,q:"Anh (chị) hãy nêu bước lập kế hoạch và thực hiện kế hoạch chăm sóc người bệnh mất ngủ?",
-a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Lập kế hoạch: cải thiện giấc ngủ, loại bỏ nguyên nhân, giảm lo âu, thực hiện y lệnh, bảo đảm dinh dưỡng – an toàn, theo dõi, giáo dục sức khỏe.</li><li>Thực hiện: môi trường ngủ, vệ sinh giấc ngủ, thư giãn, xử trí nguyên nhân, thuốc ngủ đúng y lệnh, phòng ngã, hướng dẫn tại nhà.</li></ol></div>
-<p>Mất ngủ là tình trạng khó đi vào giấc ngủ, khó duy trì giấc ngủ hoặc thức dậy quá sớm, làm người bệnh mệt mỏi, giảm hoạt động ban ngày.</p>
+{n:5,q:"Anh (chị) hãy nêu bước lập kế hoạch và thực hiện kế hoạch chăm sóc người bệnh thoái khớp?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Kế hoạch gồm 4 phần: chăm sóc cơ bản, thực hiện y lệnh, theo dõi, giáo dục sức khỏe.</li><li>Cơ bản: nghỉ ở tư thế cơ năng, hỗ trợ tự phục vụ, tâm lý, dinh dưỡng, vệ sinh.</li><li>Y lệnh: thuốc chống viêm, giảm đau <b>uống sau khi ăn no</b>.</li><li>Theo dõi: dấu hiệu sinh tồn, khớp, biến chứng dạ dày do thuốc.</li><li>Giáo dục: hiểu bệnh, tập luyện đúng, biết tác dụng phụ của thuốc.</li></ol></div>
 <h4>1. Lập kế hoạch chăm sóc</h4>
-<p>Các mục tiêu cần đạt:</p>
-<ul><li>Người bệnh <b>ngủ dễ hơn, đủ giấc hơn</b>, sáng dậy đỡ mệt.</li>
-<li><b>Loại bỏ hoặc giảm các nguyên nhân</b> gây mất ngủ (đau, khó thở, tiểu đêm, tiếng ồn, chất kích thích…).</li>
-<li><b>Giảm lo lắng</b>, căng thẳng.</li>
-<li><b>Dùng thuốc an toàn</b>, đúng y lệnh.</li>
-<li>Bảo đảm <b>dinh dưỡng, vận động</b> hợp lý và <b>không bị ngã</b>, tai nạn.</li>
-<li>Người bệnh và gia đình <b>biết cách phòng mất ngủ</b>.</li></ul>
+<ul><li><b>Chăm sóc cơ bản:</b> nghỉ ngơi, hỗ trợ tự phục vụ, tâm lý, dinh dưỡng, vệ sinh.</li>
+<li><b>Thực hiện các y lệnh</b> thuốc và xét nghiệm cận lâm sàng.</li>
+<li><b>Theo dõi</b> dấu hiệu sinh tồn, tổn thương khớp và tác dụng phụ của thuốc.</li>
+<li><b>Giáo dục sức khỏe</b> cho người bệnh và gia đình.</li></ul>
 <h4>2. Thực hiện kế hoạch chăm sóc</h4>
-<p><b>a) Tạo môi trường ngủ tốt</b></p>
-<ul><li>Phòng yên tĩnh, thoáng, nhiệt độ dễ chịu, ánh sáng dịu; giường, chăn, gối sạch, êm.</li>
-<li>Hạn chế khách thăm buổi tối; sắp xếp tiêm, đo dấu hiệu sinh tồn tránh giờ ngủ khi có thể.</li></ul>
-<p><b>b) Hướng dẫn thói quen ngủ đúng (vệ sinh giấc ngủ)</b></p>
-<ul><li>Đi ngủ và thức dậy <b>đúng giờ cố định</b>; ngủ trưa không quá 30 phút.</li>
-<li>Chỉ lên giường khi buồn ngủ; nằm khoảng 20 phút không ngủ được thì dậy làm việc nhẹ nhàng rồi quay lại.</li>
-<li>Không xem ti vi, điện thoại trên giường.</li>
-<li>Không uống cà phê, chè đặc từ buổi chiều; không rượu, thuốc lá.</li>
-<li>Không ăn quá no hoặc để đói, hạn chế uống nước trước khi ngủ; đi tiểu trước khi lên giường.</li></ul>
-<p><b>c) Giúp thư giãn, giảm lo âu</b></p>
-<ul><li>Thái độ kính trọng, lắng nghe, giải thích để người bệnh yên tâm; khuyên gia đình quan tâm, trò chuyện.</li>
-<li>Trước khi ngủ: ngâm chân nước ấm (thử nhiệt độ trước, thận trọng ở người đái tháo đường), xoa bóp, hít thở sâu, nghe nhạc nhẹ.</li></ul>
-<p><b>d) Giảm nguyên nhân gây mất ngủ</b></p>
-<ul><li>Đau: thực hiện thuốc giảm đau theo y lệnh, đặt tư thế dễ chịu.</li>
-<li>Khó thở: nằm đầu cao, báo bác sĩ.</li>
-<li>Tiểu đêm: dùng thuốc lợi tiểu vào buổi sáng theo y lệnh.</li>
-<li>Rà soát các thuốc có thể gây mất ngủ (corticoid, một số thuốc giãn phế quản, chống trầm cảm) và báo bác sĩ.</li>
-<li>Phát hiện dấu hiệu trầm cảm, lú lẫn, ngừng thở khi ngủ để báo bác sĩ.</li></ul>
-<p><b>e) Thực hiện y lệnh thuốc</b></p>
-<ul><li>Cho thuốc an thần, gây ngủ <b>đúng thuốc, đúng liều, đúng giờ</b>, thường là liều thấp và ngắn ngày; điều dưỡng chứng kiến người bệnh uống, không để người bệnh tự tích trữ thuốc.</li>
-<li>Theo dõi tác dụng phụ: ngủ gà ban ngày, lú lẫn, chóng mặt, <b>ngã</b>, thở chậm, lệ thuộc thuốc.</li>
-<li>Không dùng chung với rượu; không tự tăng liều hoặc ngừng đột ngột.</li></ul>
-<p><b>f) Dinh dưỡng, vận động, an toàn</b></p>
-<ul><li>Ăn đủ chất, bữa tối nhẹ, dễ tiêu; ban ngày tiếp xúc ánh sáng, đi bộ, dưỡng sinh khoảng 30 phút, không tập nặng gần giờ ngủ.</li>
-<li>Phòng ngã ban đêm: có đèn ngủ, chuông gọi, sàn khô, lối đi thoáng, thay đổi tư thế từ từ.</li></ul>
-<p><b>g) Theo dõi</b></p>
-<ul><li>Ghi giờ ngủ, giờ thức, số lần thức giấc, chất lượng giấc ngủ; mạch, huyết áp, tinh thần ban ngày.</li></ul>
-<p><b>h) Giáo dục sức khỏe</b></p>
-<ul><li>Giải thích nguyên nhân mất ngủ, tầm quan trọng của thói quen ngủ đúng và điều trị bệnh kèm theo.</li>
-<li><b>Không tự mua thuốc ngủ.</b> Khám lại nếu mất ngủ kéo dài, buồn chán, sa sút trí nhớ.</li></ul>`,
+<p><b>a) Chăm sóc cơ bản</b></p>
+<ul><li>Cho người bệnh nằm nghỉ ngơi ở <b>tư thế cơ năng</b> trong giai đoạn cấp.</li>
+<li>Hướng dẫn cách <b>tự phục vụ</b> nếu đã có biến dạng khớp: sắp xếp đồ dùng hằng ngày ở vị trí thích hợp, tiện sử dụng.</li>
+<li>Động viên, trấn an để người bệnh yên tâm điều trị.</li>
+<li>Ăn uống đầy đủ năng lượng, nhiều sinh tố; giảm cân nếu thừa cân, béo phì.</li>
+<li>Vệ sinh răng miệng và thân thể sạch sẽ hằng ngày.</li></ul>
+<p><b>b) Thực hiện các y lệnh</b></p>
+<ul><li><b>Thuốc:</b> thực hiện đầy đủ y lệnh thuốc tiêm, thuốc uống:
+<ul><li>Chống viêm không steroid: Voltaren.</li><li>Giảm đau: Paracetamol.</li><li>Chống thoái hóa khớp: Glucosamin.</li><li>Bảo vệ dạ dày: Omeprazol.</li></ul></li>
+<li>Hướng dẫn uống thuốc chống viêm, giảm đau <b>sau khi ăn no</b>; có bất thường phải báo ngay cho bác sĩ.</li>
+<li><b>Cận lâm sàng</b> theo chỉ định: chụp X quang khớp, siêu âm khớp, điện tim…</li></ul>
+<p><b>c) Theo dõi</b></p>
+<ul><li>Dấu hiệu sinh tồn: mạch, nhiệt độ, huyết áp, nhịp thở.</li>
+<li>Tình trạng tổn thương khớp: mức độ đau, sưng, tràn dịch, tầm vận động.</li>
+<li>Tình trạng sử dụng thuốc và <b>biến chứng do thuốc</b>: viêm loét dạ dày, xuất huyết tiêu hóa, thủng dạ dày, dị ứng…</li></ul>
+<p><b>d) Giáo dục sức khỏe</b></p>
+<ul><li>Giải thích cho người bệnh và người nhà về nguyên nhân, tổn thương và tiến triển của bệnh.</li>
+<li>Hướng dẫn tập luyện phù hợp để tránh biến dạng khớp: tránh quá tải khớp, tập vận động đúng cách, bơi lội, đạp xe tại chỗ…</li>
+<li>Hướng dẫn nhận biết các tác dụng phụ của thuốc chống viêm và tái khám đúng hẹn.</li></ul>`,
 nen:[
-{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không có bài chăm sóc người bệnh mất ngủ</span>Đáp án soạn theo kiến thức điều dưỡng chuẩn về vệ sinh giấc ngủ và dùng thuốc an toàn ở người cao tuổi. Các mục có ghi trang dưới đây là những chỗ giáo trình có nhắc đến giấc ngủ.</p>`},
-{t:"Rối loạn giấc ngủ do lão hóa",src:"GT tr. 3",h:`<p>Sự lão hóa hệ thần kinh làm giảm tính linh hoạt trong dẫn truyền xung động thần kinh và gây rối loạn giấc ngủ.</p>`},
-{t:"Mất ngủ do đau",src:"GT tr. 18",h:`<p>“Mất ngủ do đau nhiều về đêm” là một chẩn đoán điều dưỡng ở người bệnh viêm khớp dạng thấp. Muốn cải thiện giấc ngủ phải giảm đau.</p>`},
-{t:"Mất ngủ do dùng thuốc lợi tiểu buổi tối",src:"GT tr. 23",h:`<p>Nên cho người bệnh dùng thuốc lợi niệu buổi sáng, không nên dùng buổi tối làm người bệnh mất ngủ.</p>`},
-{t:"Nguyên tắc dùng thuốc ở người cao tuổi",src:"GT tr. 5",h:`<p>Nếu có thể nên dùng phương pháp không cần thuốc. Khi phải dùng: càng ít loại càng tốt, chọn thuốc an toàn, đề phòng tai biến; dùng lâu dài phải theo dõi, ghi chép.</p>`},
-{t:"Đánh giá kết quả (bổ sung)",src:"",h:`<p>Chăm sóc tốt khi người bệnh dễ vào giấc, ít thức giấc, sáng dậy tỉnh táo; bớt lo lắng; không ngã, không lệ thuộc thuốc; biết thực hiện vệ sinh giấc ngủ.</p>`}
+{t:"Lập và thực hiện kế hoạch chăm sóc",src:"GT tr. 9–10",h:`<p>Mục VII.3 và VII.4 của Bài 2. Tên thuốc và cách tập luyện lấy ở phần điều trị (tr. 8).</p>`},
+{t:"Định nghĩa",src:"GT tr. 6",h:`<p>Thoái khớp là bệnh đặc trưng bởi tổn thương thoái hóa sụn khớp tiến triển, kèm theo tăng tạo xương mới, gai xương và những thay đổi bệnh lý của các cấu trúc quanh khớp. Hay gặp nhất ở cột sống thắt lưng, cột sống cổ, gối, háng.</p>`},
+{t:"Nguyên nhân, yếu tố nguy cơ",src:"GT tr. 6",h:`<ul><li><b>Tiên phát:</b> lão hóa xương và sụn, vi chấn thương kéo dài, di truyền, thay đổi thành phần sụn.</li><li><b>Thứ phát:</b> dị tật, chấn thương khớp, bệnh khớp viêm cũ, hoại tử xương, chảy máu khớp, bệnh thần kinh, nội tiết.</li><li><b>Nguy cơ:</b> béo phì, tăng trọng tải do nghề nghiệp.</li></ul>`},
+{t:"Triệu chứng",src:"GT tr. 6–7",h:`<ul><li>Đau khi vận động, giảm khi nghỉ ngơi.</li><li>Cứng khớp buổi sáng ngắn, khoảng 10–15 phút.</li><li>Lục khục khi cử động, biến dạng khớp giai đoạn muộn, có thể tràn dịch khớp gối; ít khi nóng đỏ.</li><li>X quang có 3 dấu hiệu: hẹp khe khớp, đặc xương dưới sụn, mọc gai xương.</li></ul>`},
+{t:"Chẩn đoán điều dưỡng làm cơ sở lập kế hoạch",src:"GT tr. 9",h:`<ul><li>Đau khớp do phản ứng viêm tại chỗ và chèn ép.</li><li>Hạn chế vận động do đau và phản ứng co cơ.</li><li>Nguy cơ cứng khớp do không vận động.</li><li>Nguy cơ thiếu hụt dinh dưỡng do ăn uống kém.</li><li>Mất ngủ do đau nhiều về đêm.</li><li>Lo lắng do thiếu kiến thức về bệnh.</li></ul>`},
+{t:"Thuốc và biện pháp điều trị",src:"GT tr. 8",h:`<ul><li>Voltaren 50 mg, ngày 2 viên chia 2 lần; kèm Omeprazol 20 mg uống tối để phòng xuất huyết tiêu hóa.</li><li>Paracetamol; corticoid chỉ tiêm nội khớp, tránh lạm dụng, chống chỉ định dùng toàn thân.</li><li>Glucosamin sulfat 1–1,5 g/ngày; acid hyaluronic tiêm nội khớp.</li><li>Vật lý trị liệu, dùng nạng khi cần, giảm cân; nội soi rửa khớp, thay khớp khi nặng.</li></ul>`},
+{t:"Đánh giá",src:"GT tr. 10",h:`<p>Tốt khi: giảm hoặc hết đau, không bị giới hạn vận động; không để lại di chứng biến dạng khớp; người bệnh và gia đình hợp tác điều trị; các nhu cầu của người bệnh được đáp ứng.</p>`},
+{t:"Lưu ý khi dùng thuốc chống viêm ở người cao tuổi (bổ sung)",src:"",h:`<p>Người cao tuổi dùng thuốc chống viêm không steroid dễ bị xuất huyết tiêu hóa, tăng huyết áp, suy thận. Cần theo dõi thêm phân đen, huyết áp, lượng nước tiểu và không tự ý mua thuốc dùng kéo dài.</p>`}
 ]},
 {n:6,q:"Anh (chị) hãy trình bày lập và thực hiện kế hoạch chăm sóc người bệnh tâm phế mạn?",
-a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Nguyên tắc: chăm sóc <b>suy tim phải</b> + chăm sóc <b>bệnh phổi</b> gây ra tâm phế mạn (chủ yếu là COPD).</li><li>Lập kế hoạch: cải thiện thông khí, giảm thiếu oxy, làm sạch đường thở, giảm ứ trệ tuần hoàn, phòng nhiễm khuẩn, dinh dưỡng – tinh thần, hướng dẫn tự chăm sóc.</li><li>Thực hiện từng mục, trong đó chú ý: oxy liều thấp, ăn nhạt, theo dõi cân nặng và nước tiểu.</li></ol></div>
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Nguyên tắc: chăm sóc <b>suy tim phải</b> + chăm sóc <b>bệnh phổi</b> gây ra tâm phế mạn (chủ yếu là COPD).</li><li>Lập kế hoạch: cải thiện thông khí, giảm thiếu oxy, làm sạch đường thở, giảm ứ trệ tuần hoàn, phòng nhiễm khuẩn, dinh dưỡng – tinh thần, hướng dẫn tự chăm sóc.</li><li>Thực hiện từng mục, trong đó chú ý: oxy liều thấp, ăn nhạt, lợi tiểu Spironolacton hoặc Diamox (không dùng Furosemid, Thiazid), theo dõi cân nặng và nước tiểu.</li></ol></div>
 <p>Tâm phế mạn là tình trạng phì đại thất phải thứ phát do tăng áp lực động mạch phổi, gây nên bởi những bệnh làm tổn thương cấu trúc, chức năng của phổi. Vì vậy phải chăm sóc cả phổi và tim.</p>
 <h4>1. Lập kế hoạch chăm sóc</h4>
 <ul><li>Tăng khả năng <b>thông khí</b>, đỡ khó thở.</li>
@@ -273,11 +258,12 @@ a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Nguyên tắc: chă
 <li><b>Giảm ứ trệ tuần hoàn</b> ngoại biên, giảm gánh nặng cho tim phải.</li>
 <li><b>Khống chế nhiễm khuẩn</b> hô hấp.</li>
 <li>Cải thiện <b>dinh dưỡng, tinh thần</b>.</li>
+<li>Thực hiện đầy đủ <b>y lệnh thuốc</b> (giãn phế quản, corticoid, kháng sinh, lợi tiểu không thải kali, trợ tim) và thở oxy.</li>
 <li>Người bệnh biết <b>tự chăm sóc</b> và phòng bệnh tại nhà.</li></ul>
 <h4>2. Thực hiện kế hoạch chăm sóc</h4>
 <p><b>a) Cải thiện thông khí</b></p>
 <ul><li>Buồng bệnh thông thoáng, nới rộng quần áo, nằm đầu cao (tư thế Fowler).</li>
-<li>Thực hiện y lệnh thuốc giãn phế quản, corticoid; hướng dẫn dùng bình xịt đúng cách; theo dõi mạch nhanh, run tay.</li></ul>
+<li>Thực hiện y lệnh thuốc giãn phế quản <b>(Salbutamol, Atrovent, Theophylin)</b>, corticoid trong đợt cấp; hướng dẫn dùng bình xịt đúng cách; theo dõi mạch nhanh, run tay.</li></ul>
 <p><b>b) Làm sạch đường thở</b></p>
 <ul><li>Dẫn lưu tư thế nếu người bệnh chịu được, vỗ rung lồng ngực, tập thở sâu và ho có hiệu quả.</li>
 <li>Thuốc long đờm theo y lệnh; hút đờm dãi khi khạc khó.</li>
@@ -289,7 +275,7 @@ a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Nguyên tắc: chă
 <p><b>d) Giảm ứ trệ tuần hoàn, chăm sóc suy tim phải</b></p>
 <ul><li><b>Nghỉ ngơi</b>, tránh gắng sức; khi suy tim nặng nghỉ tại giường, xoa bóp và cử động nhẹ hai chân để phòng tắc mạch.</li>
 <li><b>Ăn nhạt</b>, hạn chế nước khi có phù.</li>
-<li>Thực hiện y lệnh <b>thuốc lợi tiểu</b>; theo dõi nước tiểu, dấu hiệu rối loạn điện giải (mệt, chuột rút, loạn nhịp).</li>
+<li>Thực hiện y lệnh <b>thuốc lợi tiểu</b>: nhóm kháng aldosteron không thải kali <b>(Spironolacton)</b> hoặc ức chế anhydrase carbonic <b>(Diamox)</b>. <b>Không dùng Furosemid và Thiazid</b> vì gây kiềm chuyển hóa, làm nặng thêm giảm thông khí phế nang. Theo dõi nước tiểu, dấu hiệu rối loạn điện giải (mệt, chuột rút, loạn nhịp).</li>
 <li>Thực hiện y lệnh <b>thuốc trợ tim</b>: đếm mạch trước khi dùng digoxin; mạch dưới 60 lần/phút thì chưa cho thuốc và báo bác sĩ.</li>
 <li>Theo dõi hằng ngày: mạch, huyết áp, nhịp thở, <b>cân nặng, phù, lượng nước tiểu 24 giờ</b>, tĩnh mạch cổ nổi, gan to.</li></ul>
 <p><b>e) Khống chế nhiễm khuẩn</b></p>
@@ -305,7 +291,7 @@ a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Nguyên tắc: chă
 <li>Nếu phải thở oxy tại nhà: hướng dẫn cách tiến hành, dùng đúng liều, tránh xa lửa.</li>
 <li>Dùng thuốc đúng đơn; khám ngay khi khó thở tăng, phù tăng, sốt, đờm đục, lơ mơ.</li></ul>`,
 nen:[
-{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không viết sẵn kế hoạch chăm sóc tâm phế mạn</span>Bài 8 (tr. 34) chỉ ghi: chăm sóc như người bệnh suy tim và chăm sóc bệnh phổi gây ra tâm phế mạn, rồi hướng dẫn tự chăm sóc tại nhà. Đáp án ghép từ phần chăm sóc COPD (tr. 30–31), điều trị tâm phế mạn (tr. 33) và mục 4.2 (tr. 34). Giáo trình này <b>không có bài suy tim</b>, nên các ý đếm mạch trước khi dùng digoxin, cử động chân, theo dõi cân nặng là phần bổ sung theo kiến thức chuẩn.</p><p class="flag"><span class="h">Về thuốc lợi tiểu</span>Giáo trình (tr. 33) ghi không dùng furosemid và thiazid vì gây kiềm chuyển hóa. Thực tế hiện nay furosemid vẫn được dùng thận trọng khi phù nhiều, có theo dõi điện giải và khí máu. Khi thi, trả lời theo giáo trình.</p>`},
+{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không viết sẵn kế hoạch chăm sóc tâm phế mạn</span>Bài 8 (tr. 34) chỉ ghi: chăm sóc như người bệnh suy tim và chăm sóc bệnh phổi gây ra tâm phế mạn, rồi hướng dẫn tự chăm sóc tại nhà. Đáp án ghép từ phần chăm sóc COPD (tr. 30–31), điều trị tâm phế mạn (tr. 33) và mục 4.2 (tr. 34). Giáo trình này <b>không có bài suy tim</b>, nên các ý đếm mạch trước khi dùng digoxin, cử động chân, theo dõi cân nặng là phần bổ sung theo kiến thức chuẩn.</p><p class="flag"><span class="h">Về thuốc lợi tiểu</span>Giáo trình (tr. 33) ghi không dùng furosemid và thiazid vì gây kiềm chuyển hóa và làm giảm thông khí phế nang nặng hơn; đáp án của cô cũng ghi như vậy. Thực tế hiện nay furosemid vẫn được dùng thận trọng khi phù nhiều, có theo dõi điện giải và khí máu. Khi thi, trả lời theo giáo trình và đáp án của cô.</p>`},
 {t:"Nội dung chăm sóc và tự chăm sóc tại nhà",src:"GT tr. 34",h:`<p>Mục 4.1 và 4.2 của Bài 8.</p>`},
 {t:"Định nghĩa, nguyên nhân",src:"GT tr. 32",h:`<ul><li>Phì đại thất phải thứ phát do tăng áp lực động mạch phổi vì bệnh của phổi; loại trừ tăng áp do bệnh tim trái bẩm sinh hoặc mắc phải (hẹp van hai lá).</li><li>Hay gặp nhất: bệnh phổi tắc nghẽn mạn tính, hen phế quản.</li><li>Bệnh phổi hạn chế: lao xơ phổi, bụi phổi, giãn phế quản, gù vẹo cột sống, dị dạng lồng ngực, dày dính màng phổi.</li><li>Tăng áp lực động mạch phổi nguyên phát.</li></ul>`},
 {t:"Triệu chứng giai đoạn suy thất phải",src:"GT tr. 32",h:`<ul><li>Khó thở khi gắng sức, về sau cả khi nghỉ; đau vùng gan.</li><li>Tím môi, mắt lồi như mắt ếch; tăng áp lực tĩnh mạch.</li><li>Tim nhanh, dấu hiệu Harzer, T2 đanh mạnh ở ổ van động mạch phổi.</li><li>Gan to, tĩnh mạch cổ đập theo nhịp tim, phù chân, cổ chướng.</li></ul>`},
@@ -313,25 +299,25 @@ nen:[
 {t:"Điều trị",src:"GT tr. 33",h:`<ul><li><b>Cải thiện thông khí:</b> thở oxy ngắt quãng áp lực thấp, làm sạch đường thở, giãn phế quản, corticoid đợt cấp, kháng sinh khi cần, dẫn lưu tư thế, thở máy nếu suy thở.</li><li><b>Suy tim phải:</b> nghỉ ngơi, ăn nhạt; spironolacton 100 mg/ngày, Diamox 10 mg/kg; thuốc trợ tim.</li></ul>`},
 {t:"Các biện pháp chăm sóc COPD áp dụng cho tâm phế mạn",src:"GT tr. 30–31",h:`<p>Tăng lưu thông đường thở, làm sạch dịch tiết, giảm thiếu oxy máu, khống chế nhiễm khuẩn, cải thiện dinh dưỡng và tinh thần, giáo dục sức khỏe. Mức nước uống 2–3 lít/24 giờ chỉ dùng khi <b>chưa có suy tim</b>.</p>`}
 ]},
-{n:7,q:"Anh (chị) hãy trình bày bước nhận định và chẩn đoán chăm sóc người bệnh phổi tắc nghẽn mãn tính?",
+{n:7,q:"Anh (chị) hãy trình bày bước nhận định và chẩn đoán chăm sóc người bệnh phổi tắc nghẽn mạn tính?",
 a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Hỏi: tuổi, hút thuốc, nghề nghiệp, khó thở, đợt nhiễm khuẩn, ho, khạc đờm, gia đình.</li><li>Khám: tím, lồng ngực – kiểu thở, nghe phổi, nghe tim, dấu hiệu sinh tồn.</li><li>Hồ sơ: sổ y bạ, thuốc, xét nghiệm.</li><li>7 chẩn đoán: giảm lưu thông đường thở, làm sạch đường thở kém, nguy cơ thiếu oxy máu, nguy cơ nhiễm khuẩn, dinh dưỡng, lo lắng, thiếu kiến thức.</li></ol></div>
 <h4>1. Nhận định</h4>
 <p><b>a) Hỏi bệnh</b></p>
 <ul><li><b>Tuổi, tiền sử hút thuốc</b>; nghề nghiệp có tiếp xúc với khói, bụi ô nhiễm, khói bếp, lò sưởi.</li>
 <li><b>Khó thở:</b> xuất hiện từ bao giờ, có tăng lên khi gắng sức không.</li>
 <li>Có những <b>đợt nhiễm khuẩn hô hấp cấp</b> không.</li>
-<li><b>Ho:</b> ngắt quãng, ho khan hay ho có đờm.</li>
+<li><b>Ho:</b> ngắt quãng hay ho khan, kéo dài bao lâu.</li>
 <li><b>Khạc đờm:</b> số lượng, màu sắc, tính chất.</li>
 <li><b>Tiền sử gia đình.</b></li></ul>
 <p><b>b) Thăm khám</b></p>
 <ul><li><b>Tím</b> môi, toàn thân.</li>
-<li><b>Quan sát lồng ngực</b> (cố định ở vị trí thở vào, cử động cả khối), <b>kiểu thở</b> (thở mím môi), <b>co kéo cơ hô hấp phụ</b> (cơ liên sườn, hõm ức, hố thượng đòn).</li>
+<li><b>Quan sát lồng ngực</b> (hình thùng, cố định ở thì thở vào, cử động cả khối), <b>kiểu thở</b> (thở mím môi), <b>co kéo cơ hô hấp phụ</b> (cơ liên sườn, hõm ức, hố thượng đòn).</li>
 <li><b>Nghe phổi:</b> rì rào phế nang giảm, ran rít, ran ngáy; có ran ẩm, ran nổ khi bội nhiễm.</li>
 <li><b>Nghe tim:</b> nhịp nhanh, loạn nhịp, T2 đanh; tìm dấu hiệu suy tim phải (tĩnh mạch cổ nổi, gan to, phù chân).</li>
 <li><b>Mạch, huyết áp, nhiệt độ</b>, nhịp thở, SpO<sub>2</sub>.</li></ul>
 <p><b>c) Tham khảo hồ sơ bệnh án</b></p>
 <ul><li>Sổ y bạ, giấy tờ liên quan; thuốc đã sử dụng.</li>
-<li>Các xét nghiệm: chức năng hô hấp (FEV1/VC &lt; 70%), X quang phổi, khí máu (PaO<sub>2</sub> giảm, PaCO<sub>2</sub> tăng), điện tâm đồ.</li></ul>
+<li>Các xét nghiệm: chức năng hô hấp (FEV1/VC &lt; 70%), X quang phổi, khí máu (PaO<sub>2</sub> giảm, PaCO<sub>2</sub> tăng), công thức máu, điện tâm đồ.</li></ul>
 <h4>2. Chẩn đoán chăm sóc</h4>
 <ul><li><b>Giảm lưu thông đường thở</b> do co thắt cơ trơn phế quản, tăng tiết dịch phế quản, phù nề niêm mạc phế quản.</li>
 <li><b>Khả năng làm sạch đường thở không hiệu quả</b> do tăng tiết dịch phế quản, đờm đặc quánh, người bệnh không biết cách ho hiệu quả.</li>
@@ -341,7 +327,7 @@ a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Hỏi: tuổi, hút
 <li><b>Lo lắng</b> do thay đổi tình trạng sức khỏe.</li>
 <li><b>Thiếu kiến thức</b> tự chăm sóc và phòng bệnh.</li></ul>`,
 nen:[
-{t:"Nhận định và chẩn đoán chăm sóc",src:"GT tr. 29–30",h:`<p>Mục V.1 và V.2 của Bài 7. Phần mô tả chi tiết khi khám lấy từ triệu chứng ở tr. 28–29; nhịp thở và SpO<sub>2</sub> là ý bổ sung.</p>`},
+{t:"Nhận định và chẩn đoán chăm sóc",src:"GT tr. 29–30",h:`<p>Mục V.1 và V.2 của Bài 7. Phần mô tả chi tiết khi khám lấy từ triệu chứng ở tr. 28–29; lồng ngực hình thùng, thời gian ho, nhịp thở và công thức máu lấy theo đáp án của cô; SpO<sub>2</sub> là ý bổ sung.</p>`},
 {t:"Định nghĩa",src:"GT tr. 28",h:`<p>COPD là tình trạng bệnh có rối loạn thông khí tắc nghẽn không có khả năng hồi phục hoàn toàn. Sự cản trở thông khí thường tiến triển từ từ và liên quan đến phản ứng viêm bất thường của phổi do các phân tử hoặc khí độc hại.</p>`},
 {t:"Yếu tố nguy cơ",src:"GT tr. 28",h:`<ul><li><b>Thuốc lá:</b> nguyên nhân chính, tăng nguy cơ gấp 10 lần; 80–90% người bệnh COPD có hút thuốc.</li><li><b>Môi trường:</b> bụi, hóa chất nghề nghiệp, ô nhiễm trong và ngoài nhà, khí hậu.</li><li><b>Nhiễm trùng đường hô hấp.</b></li><li><b>Cá thể:</b> tăng phản ứng đường thở, thiếu α1-antitrypsin, phổi kém phát triển từ bào thai.</li></ul>`},
 {t:"Triệu chứng cần tìm khi khám",src:"GT tr. 28–29",h:`<ul><li>Thở mím môi, dùng cơ hô hấp phụ, dấu hiệu Campbell (khí quản đi xuống khi hít vào), Hoover (giảm đường kính lồng ngực khi hít vào).</li><li>Rung thanh giảm, gõ vang, rì rào phế nang giảm.</li><li>Tăng áp lực động mạch phổi: mắt lồi, tim nhanh, T2 đanh, tĩnh mạch cổ nổi, gan to, phù chân, cổ chướng.</li></ul>`},
@@ -349,10 +335,11 @@ nen:[
 {t:"Từ chẩn đoán đến kế hoạch chăm sóc",src:"GT tr. 30",h:`<p>Tăng thông khí; làm sạch dịch ứ đọng; giảm nguy cơ thiếu oxy; khống chế nhiễm khuẩn; cải thiện dinh dưỡng, tinh thần; người bệnh biết tự chăm sóc và phòng bệnh.</p>`}
 ]},
 {n:8,q:"Anh (chị) hãy trình bày bước lập kế hoạch và thực hiện kế hoạch chăm sóc người bệnh bị loãng xương?",
-a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Lập kế hoạch: vận động, chế độ ăn, thực hiện y lệnh, giáo dục sức khỏe.</li><li>Vận động: nghỉ khi đau cấp nhưng tránh bất động hoàn toàn.</li><li>Ăn: đủ năng lượng và canxi, 1/4 lít sữa tươi hoặc 2 hộp sữa chua mỗi ngày.</li><li>Y lệnh: nội tiết, calcitonin, bisphosphonat, vitamin D.</li></ol></div>
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Lập kế hoạch: giảm đau, vận động, chế độ ăn, thực hiện y lệnh, giáo dục sức khỏe.</li><li>Vận động: nghỉ khi đau cấp nhưng tránh bất động hoàn toàn.</li><li>Ăn: đủ năng lượng và canxi, 1/4 lít sữa tươi hoặc 2 hộp sữa chua mỗi ngày.</li><li>Y lệnh: nội tiết, calcitonin, bisphosphonat, vitamin D.</li></ol></div>
 <h4>1. Lập kế hoạch chăm sóc</h4>
 <div class="tblw"><table class="tbl"><tr><th>Kế hoạch</th><th>Mục tiêu</th></tr>
-<tr><td><b>Chế độ vận động</b></td><td>Giảm đau, duy trì vận động khớp và cơ, phòng gãy xương</td></tr>
+<tr><td><b>Giảm đau</b></td><td>Giảm đau xương, khớp liên quan đến loãng xương</td></tr>
+<tr><td><b>Chế độ vận động</b></td><td>Hợp lý, an toàn; duy trì vận động khớp và cơ, phòng gãy xương</td></tr>
 <tr><td><b>Chế độ ăn</b></td><td>Đủ năng lượng, canxi, vitamin D</td></tr>
 <tr><td><b>Thực hiện y lệnh</b></td><td>Dùng thuốc đúng, phát hiện tác dụng phụ</td></tr>
 <tr><td><b>Giáo dục sức khỏe</b></td><td>Người bệnh hiểu bệnh, biết phòng biến chứng</td></tr></table></div>
@@ -379,7 +366,7 @@ a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Lập kế hoạch:
 <li>Hướng dẫn cách sử dụng thuốc và theo dõi các tác dụng phụ có thể xảy ra.</li>
 <li>Hướng dẫn thức ăn có lợi và cách vận động phù hợp, tránh biến chứng.</li></ul>`,
 nen:[
-{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Bisphosphonat: giáo trình đã cũ</span>Giáo trình (tr. 13) ghi “hiện nay nhiều tác dụng phụ nên ít dùng”. Các hướng dẫn hiện nay lại coi bisphosphonat (alendronat, risedronat, zoledronat) là <b>thuốc hàng đầu</b> điều trị loãng xương, còn calcitonin ít được dùng.</p><p class="flag"><span class="h">Phần bổ sung ngoài giáo trình</span>Cột mục tiêu trong bảng, phòng ngã, cách uống bisphosphonat, thức ăn giàu canxi ngoài trứng và sữa, tắm nắng.</p>`},
+{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Bisphosphonat: giáo trình đã cũ</span>Giáo trình (tr. 13) ghi “hiện nay nhiều tác dụng phụ nên ít dùng”. Các hướng dẫn hiện nay lại coi bisphosphonat (alendronat, risedronat, zoledronat) là <b>thuốc hàng đầu</b> điều trị loãng xương, còn calcitonin ít được dùng.</p><p class="flag"><span class="h">Phần bổ sung ngoài giáo trình</span>Mục tiêu giảm đau và phòng ngã lấy theo đáp án của cô. Cột mục tiêu trong bảng, cách uống bisphosphonat, thức ăn giàu canxi ngoài trứng và sữa, tắm nắng.</p>`},
 {t:"Lập và thực hiện kế hoạch chăm sóc",src:"GT tr. 13–14",h:`<p>Mục 6.3 và 6.4 của Bài 3.</p>`},
 {t:"Chẩn đoán chăm sóc làm cơ sở lập kế hoạch",src:"GT tr. 13",h:`<ul><li>Đau do nén đốt sống hoặc kích thích rễ thần kinh.</li><li>Giảm vận động do đau và biến dạng cột sống.</li><li>Nguy cơ biến dạng xương, gãy xương cột sống do giảm tỷ trọng khoáng chất.</li></ul>`},
 {t:"Nguyên tắc điều trị",src:"GT tr. 12",h:`<ul><li>Thuốc giảm đau, giãn cơ; thuốc điều trị thích hợp.</li><li>Vận động phù hợp: duy trì trọng lượng cơ thể, tập lưng, tập bụng, đề phòng ngã.</li><li>Chế độ ăn hợp lý; giảm hoặc loại bỏ yếu tố nguy cơ; nẹp lưng chỉnh hình.</li></ul>`},
@@ -421,53 +408,50 @@ nen:[
 {t:"Mục tiêu chăm sóc tương ứng",src:"GT tr. 26",h:`<p>Duy trì dòng máu não thỏa đáng; không bị biến chứng; cải thiện hoạt động thể lực và tự chăm sóc; cải thiện thông tin; đảm bảo dinh dưỡng; đại tiểu tiện bình thường.</p>`},
 {t:"Nhận biết nhanh đột quỵ (bổ sung)",src:"",h:`<p>Quy tắc FAST: <b>F</b>ace – méo miệng, <b>A</b>rm – yếu tay chân một bên, <b>S</b>peech – nói khó, <b>T</b>ime – gọi cấp cứu 115 ngay và ghi lại giờ khởi phát.</p>`}
 ]},
-{n:10,q:"Anh (chị) hãy nêu bước lập kế hoạch và thực hiện kế hoạch chăm sóc người bệnh nhồi máu cơ tim?",
-a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Lập kế hoạch: giảm đau ngực, cải thiện tưới máu cơ tim và oxy, phát hiện sớm biến chứng, giảm lo lắng, dinh dưỡng – vệ sinh – vận động, giáo dục sức khỏe.</li><li>Thực hiện: bất động tại giường, oxy khi thiếu oxy, thuốc giảm đau – chống kết tập tiểu cầu – chống đông theo y lệnh, theo dõi monitor, chuẩn bị can thiệp mạch vành, chăm sóc cơ bản, vận động sớm tăng dần, hướng dẫn ra viện.</li></ol></div>
-<p>Nhồi máu cơ tim là tình trạng hoại tử một vùng cơ tim do tắc động mạch vành gây thiếu máu nuôi đột ngột và kéo dài. Đây là <b>cấp cứu</b>, càng tái thông mạch vành sớm càng cứu được nhiều cơ tim.</p>
+{n:10,q:"Anh (chị) hãy nêu bước lập kế hoạch và thực hiện kế hoạch chăm sóc người bệnh đái tháo đường?",
+a:`<div class="tlkey"><b>Khung trả lời nhanh:</b><ol><li>Kế hoạch 3 phần: dinh dưỡng hợp lý, hạn chế biến chứng, tăng hiểu biết về bệnh.</li><li>Dinh dưỡng: bột đường 50–65%, béo 15–20%, đạm 15–20%; hạn chế muối, rượu.</li><li>Hạn chế biến chứng: insulin và thuốc uống đúng liều, đúng giờ; theo dõi đường máu; vệ sinh, chăm sóc bàn chân.</li><li>Giáo dục: chế độ ăn, luyện tập, vệ sinh, khám định kỳ.</li></ol></div>
 <h4>1. Lập kế hoạch chăm sóc</h4>
-<ul><li><b>Giảm đau ngực</b> nhanh.</li>
-<li><b>Cải thiện tưới máu cơ tim</b>, bảo đảm oxy và giảm gánh nặng cho tim.</li>
-<li><b>Theo dõi, phát hiện sớm biến chứng:</b> loạn nhịp, sốc tim, suy tim – phù phổi cấp, chảy máu do thuốc.</li>
-<li><b>Giảm lo lắng, sợ hãi.</b></li>
-<li>Bảo đảm <b>dinh dưỡng, vệ sinh, bài tiết</b>; phục hồi <b>vận động</b> tăng dần.</li>
-<li>Người bệnh <b>hiểu bệnh, phòng tái phát</b>.</li></ul>
+<ul><li>Xây dựng <b>chế độ dinh dưỡng</b> hợp lý, phù hợp cho người bệnh.</li>
+<li>Thực hiện y lệnh điều trị, theo dõi và vệ sinh để người bệnh <b>không bị hoặc hạn chế tối đa các biến chứng</b>.</li>
+<li><b>Tăng cường sự hiểu biết</b> cho người bệnh và gia đình về bệnh đái tháo đường và chế độ điều trị lâu dài.</li></ul>
 <h4>2. Thực hiện kế hoạch chăm sóc</h4>
-<p><b>a) Giảm đau ngực</b></p>
-<ul><li>Cho người bệnh <b>nằm nghỉ tuyệt đối tại giường</b>, đầu cao vừa phải; không để tự đi lại; nới rộng quần áo.</li>
-<li>Báo bác sĩ ngay, <b>ghi điện tâm đồ 12 chuyển đạo trong vòng 10 phút</b>.</li>
-<li>Thực hiện y lệnh nitroglycerin, morphin: đo huyết áp, nhịp thở trước và sau dùng. Không dùng nitrat khi <b>tụt huyết áp</b>, nghi nhồi máu thất phải, mới dùng thuốc điều trị rối loạn cương.</li>
-<li>Theo dõi vị trí, mức độ, thời gian đau và đáp ứng với thuốc.</li></ul>
-<p><b>b) Cải thiện tưới máu cơ tim và oxy</b></p>
-<ul><li>Thở oxy theo y lệnh khi <b>SpO<sub>2</sub> &lt; 90%</b> hoặc khó thở, tím.</li>
-<li>Đặt đường truyền tĩnh mạch, lấy máu xét nghiệm (troponin, đông máu, công thức máu, đường, điện giải). <b>Hạn chế tiêm bắp</b> vì dễ tụ máu khi dùng thuốc tiêu sợi huyết, chống đông.</li>
-<li>Thực hiện thuốc theo y lệnh: aspirin (liều đầu <b>nhai</b>), clopidogrel hoặc ticagrelor, heparin, statin, chẹn beta, ức chế men chuyển.</li>
-<li>Chuẩn bị nhanh người bệnh, hồ sơ để <b>can thiệp động mạch vành qua da</b> hoặc dùng thuốc tiêu sợi huyết.</li>
-<li>Sau can thiệp: theo dõi chảy máu, tụ máu nơi chọc mạch; mạch, màu sắc, độ ấm của chi; nước tiểu.</li></ul>
-<p><b>c) Theo dõi, phòng biến chứng</b></p>
-<ul><li>Theo dõi <b>liên tục trên monitor</b> 24–48 giờ đầu: nhịp tim, huyết áp, nhịp thở, SpO<sub>2</sub>; nhiệt độ, ý thức, nước tiểu.</li>
-<li>Để sẵn máy sốc điện, thuốc và dụng cụ cấp cứu cạnh giường; ngừng tuần hoàn thì ép tim, sốc điện ngay.</li>
-<li>Báo bác sĩ ngay khi: đau ngực tái phát; mạch quá nhanh, quá chậm, không đều; <b>huyết áp tụt, da lạnh ẩm, tiểu ít</b> (sốc tim); <b>khó thở, ran ẩm, bọt hồng</b> (phù phổi cấp); chảy máu.</li></ul>
-<p><b>d) Giảm lo lắng</b></p>
-<ul><li>Ở bên người bệnh, giải thích ngắn gọn, thái độ bình tĩnh; phòng yên tĩnh, hạn chế thăm; an thần theo y lệnh.</li></ul>
-<p><b>e) Dinh dưỡng, vệ sinh, vận động</b></p>
-<ul><li>Lúc đang đau hoặc chờ can thiệp: tạm nhịn ăn theo y lệnh. Sau đó ăn lỏng, mềm, dễ tiêu, chia nhiều bữa nhỏ; <b>giảm muối, mỡ động vật</b>; không cà phê, rượu, thuốc lá.</li>
-<li><b>Phòng táo bón:</b> ăn rau, hoa quả, thuốc nhuận tràng theo y lệnh; dặn không rặn mạnh.</li>
-<li>Vệ sinh thân thể, răng miệng, đại tiểu tiện tại giường trong giai đoạn đầu.</li>
-<li>Khi hết đau, ổn định (thường sau 12–24 giờ) và có chỉ định: <b>vận động sớm, tăng dần</b> từ cử động chi tại giường, ngồi dậy, đứng, đến đi lại trong phòng; ngừng khi đau ngực, khó thở, chóng mặt, mạch nhanh.</li></ul>
-<p><b>f) Giáo dục sức khỏe</b></p>
-<ul><li><b>Uống thuốc đều, không tự ngừng</b> thuốc chống kết tập tiểu cầu, nhất là khi đã đặt stent; theo dõi chảy máu, phân đen.</li>
-<li>Bỏ thuốc lá, ăn nhạt, giảm mỡ; giữ cân nặng hợp lý; tập đi bộ tăng dần theo hướng dẫn; tránh gắng sức, xúc động mạnh, lạnh đột ngột.</li>
-<li>Kiểm soát tăng huyết áp, đái tháo đường, rối loạn lipid máu; khám định kỳ.</li>
-<li>Khi đau ngực: ngừng hoạt động, ngậm nitroglycerin nếu đã được kê đơn; <b>không đỡ sau 5 phút thì gọi cấp cứu 115</b>.</li></ul>
-<p class="tip"><b>Ở người cao tuổi:</b> nhồi máu cơ tim có thể không đau ngực điển hình mà chỉ khó thở, mệt lả, buồn nôn, ngất hoặc lú lẫn. Thấy bất thường phải ghi điện tâm đồ và báo bác sĩ.</p>`,
+<p><b>a) Xây dựng chế độ ăn phù hợp</b></p>
+<ul><li><b>Mục đích:</b> duy trì đường máu trong giới hạn bình thường, điều chỉnh rối loạn lipid máu, duy trì cân nặng lý tưởng hoặc giảm cân ở người thừa cân, béo phì.</li>
+<li><b>Nguyên tắc:</b>
+<ul><li>Đủ chất đạm, béo, bột đường, vitamin, muối khoáng và nước.</li>
+<li>Không làm tăng đường máu nhiều sau ăn, không gây hạ đường máu lúc xa bữa ăn.</li>
+<li>Phù hợp tập quán ăn uống, đơn giản, không quá đắt tiền.</li></ul></li></ul>
+<div class="tblw"><table class="tbl"><tr><th>Thành phần</th><th>Tỷ lệ năng lượng</th><th>Chú ý</th></tr>
+<tr><td><b>Bột đường</b></td><td>50–65%</td><td>Ưu tiên ngũ cốc toàn phần giàu chất xơ</td></tr>
+<tr><td><b>Chất béo</b></td><td>15–20%</td><td>Động vật/thực vật là 50/50</td></tr>
+<tr><td><b>Chất đạm</b></td><td>15–20%</td><td>0,8–1,2 g/kg cân nặng/ngày; suy thận giảm còn 0,6 g/kg/ngày</td></tr></table></div>
+<ul><li>Bổ sung các chất chống oxy hóa: vitamin C, E, beta-caroten, selenium.</li>
+<li>Hạn chế muối: dưới 2,4 g/ngày nếu có tăng huyết áp.</li>
+<li>Hạn chế rượu bia; nếu uống chỉ ở mức vừa phải 5–15 g/ngày.</li></ul>
+<p><b>b) Hạn chế các biến chứng</b></p>
+<ul><li><b>Tiêm insulin</b> theo y lệnh: đúng liều, đúng thời gian. Khi tiêm dưới da phải <b>thay đổi vị trí tiêm</b> để tránh thoái hóa mỡ; mỗi mũi cách nhau 5 cm, không tiêm một chỗ quá 3 lần, khi chuyển vùng tiêm thì chuyển cùng bên.</li>
+<li><b>Thuốc hạ đường máu dạng uống</b> (Diamicron 80 mg, Glucophage 500 mg…): đúng thời gian, đúng liều; theo dõi tác dụng phụ (dị ứng, sạm da, giảm bạch cầu, hạ đường huyết) và báo bác sĩ kịp thời.</li>
+<li><b>Theo dõi</b> thường xuyên đường máu, đường niệu, ý thức và các xét nghiệm cận lâm sàng để đánh giá biến chứng.</li>
+<li><b>Vệ sinh phòng nhiễm khuẩn:</b>
+<ul><li>Vệ sinh răng miệng, rửa mặt, rửa mắt.</li>
+<li>Tắm gội bằng nước sạch và xà phòng, tránh tắm nước ao hồ, sông ngòi.</li>
+<li>Thay quần áo và ga trải giường hằng ngày.</li>
+<li><b>Đặc biệt chú ý chăm sóc hai bàn chân</b> vì rất dễ loét và nhiễm trùng.</li></ul></li></ul>
+<p><b>c) Tăng sự hiểu biết về bệnh và chế độ điều trị</b></p>
+<ul><li>Giải thích tầm quan trọng của chế độ ăn và hướng dẫn người bệnh thực hiện đúng.</li>
+<li>Người thừa cân, béo phì: hạn chế calo, kết hợp tập thể dục cường độ vừa phải, đều đặn để hạ đường máu, cải thiện kháng insulin và giảm mỡ máu.</li>
+<li>Hướng dẫn giữ vệ sinh thân thể, chăm sóc bàn chân, theo dõi đường máu, đường niệu thường xuyên.</li>
+<li>Khám định kỳ để phát hiện, điều trị sớm các biến chứng.</li></ul>`,
 nen:[
-{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Giáo trình không có bài nhồi máu cơ tim</span>Giáo trình chỉ nhắc tên bệnh ở tr. 4 và tr. 23. Đáp án soạn theo kiến thức chuẩn (có đối chiếu bài Nhồi máu cơ tim cấp trên Cẩm nang MSD bản tiếng Việt và bài Lập kế hoạch chăm sóc nhồi máu cơ tim của Bệnh viện Tâm Anh). Nếu cô có phát tài liệu riêng, hãy ưu tiên tài liệu đó vì câu này 4 điểm.</p>`},
-{t:"Nhồi máu cơ tim ở người cao tuổi",src:"GT tr. 4",h:`<ul><li>Bệnh tim mạch đứng hàng đầu trong bệnh lý người cao tuổi, trong đó có cơn đau thắt ngực và nhồi máu cơ tim.</li><li>Triệu chứng bệnh tuổi già ít khi điển hình, dễ bị bỏ qua.</li></ul>`},
-{t:"Vì sao dễ thiếu máu cơ tim khi già?",src:"GT tr. 3",h:`<p>Tuần hoàn nuôi tim giảm hiệu lực, ảnh hưởng đến nuôi dưỡng cơ tim; các động mạch bị xơ hóa.</p>`},
-{t:"Hậu quả của tăng huyết áp",src:"GT tr. 23",h:`<p>Tổn thương do tăng huyết áp gồm đau ngực, nhồi máu cơ tim, suy tim, tai biến mạch máu não; tùy thiếu hụt mà có kế hoạch chăm sóc cụ thể.</p>`},
-{t:"Triệu chứng gợi ý (bổ sung)",src:"",h:`<ul><li>Đau thắt, đè nặng sau xương ức, lan lên cổ, hàm, vai, tay trái; kéo dài trên 20 phút, không đỡ khi nghỉ hay ngậm nitroglycerin.</li><li>Vã mồ hôi, khó thở, buồn nôn, hốt hoảng.</li><li>Điện tâm đồ thay đổi ST, sóng Q; troponin tăng.</li></ul>`},
-{t:"Chẩn đoán chăm sóc làm cơ sở lập kế hoạch (bổ sung)",src:"",h:`<ul><li>Đau ngực do thiếu máu, hoại tử cơ tim.</li><li>Giảm cung lượng tim do cơ tim bị tổn thương.</li><li>Nguy cơ loạn nhịp, sốc tim, suy tim.</li><li>Lo lắng, sợ chết do đau và bệnh nặng.</li><li>Thiếu kiến thức về bệnh và phòng tái phát.</li></ul>`},
-{t:"Đánh giá kết quả (bổ sung)",src:"",h:`<p>Tốt khi: hết đau ngực; mạch, huyết áp, SpO<sub>2</sub> ổn định; không có hoặc xử trí kịp thời biến chứng; người bệnh yên tâm, vận động lại được; hiểu và tuân thủ điều trị.</p>`}
+{t:"Lưu ý về nguồn",src:"",h:`<p class="flag"><span class="h">Chỗ giáo trình khác tài liệu hiện nay</span>Khoảng cách giữa các mũi tiêm insulin: giáo trình (tr. 45) ghi 5 cm; hướng dẫn hiện nay thường ghi cách mũi trước ít nhất khoảng 1 cm và luân phiên vùng tiêm. HbA1c: giáo trình (tr. 42) ghi không có giá trị chẩn đoán; hiện nay HbA1c từ 6,5% trở lên là một tiêu chuẩn chẩn đoán. Khi thi, trả lời theo giáo trình và đáp án của cô.</p>`},
+{t:"Lập và thực hiện kế hoạch chăm sóc",src:"GT tr. 44–46",h:`<p>Mục 6.3 và 6.4 của Bài 10. Ý “hạ đường huyết” trong tác dụng phụ của thuốc lấy theo đáp án của cô.</p>`},
+{t:"Chẩn đoán chăm sóc làm cơ sở lập kế hoạch",src:"GT tr. 44",h:`<ul><li>Rối loạn quá trình dinh dưỡng do rối loạn chuyển hóa glucose.</li><li>Nguy cơ bị các biến chứng do tăng đường máu.</li><li>Thiếu hiểu biết về bệnh và chế độ điều trị.</li></ul>`},
+{t:"Định nghĩa và phân loại",src:"GT tr. 41",h:`<ul><li>Bệnh rối loạn chuyển hóa, đặc trưng là tăng đường máu mạn tính kèm rối loạn chuyển hóa carbohydrat, lipid, protein do thiếu insulin tuyệt đối hoặc tương đối, có thể kèm kháng insulin.</li><li><b>Type 1</b> (khoảng 10%): tự miễn, phá hủy tế bào beta tụy, phải dùng insulin.</li><li><b>Type 2</b> (khoảng 90%): thường ở người lớn, béo phì, kháng insulin.</li></ul>`},
+{t:"Biến chứng",src:"GT tr. 42–43",h:`<ul><li><b>Vi mạch:</b> mắt (võng mạc, đục thủy tinh thể), thận.</li><li><b>Mạch máu lớn:</b> bệnh mạch vành, tăng huyết áp, mạch ngoại biên.</li><li><b>Thần kinh:</b> tê bì, mất cảm giác; hạ huyết áp tư thế, liệt dạ dày.</li><li><b>Nhiễm khuẩn:</b> da, phổi, tiết niệu.</li></ul>`},
+{t:"Vì sao phải chăm sóc bàn chân?",src:"GT tr. 43",h:`<p>Bàn chân bị mất cảm giác và thiếu máu nên dễ chấn thương, hình thành cục chai, ổ loét, nhiễm khuẩn, hoại thư. Tổn thương thần kinh làm giảm tiết mồ hôi, da khô, dễ nứt nẻ.</p>`},
+{t:"Mục tiêu đường máu ở người lớn tuổi",src:"GT tr. 43",h:`<ul><li>Lúc đói 7–8 mmol/l, sau ăn 2 giờ 9–11 mmol/l.</li><li>Người già dễ hạ đường máu, có thiếu máu cơ tim hoặc tai biến mạch não: 8–14 mmol/l.</li></ul>`},
+{t:"Đánh giá",src:"GT tr. 46",h:`<p>Tốt khi: đỡ đói, đỡ khát, đỡ đái nhiều; đường máu dần về bình thường; người gầy tăng cân, người béo giảm được cân thừa; không bị hoặc hạn chế biến chứng; tuân thủ điều trị và theo dõi lâu dài.</p>`},
+{t:"Nhận biết và xử trí hạ đường huyết (bổ sung)",src:"",h:`<p>Vã mồ hôi, run tay, đói cồn cào, hồi hộp, lú lẫn. Người bệnh còn tỉnh, nuốt được: cho uống nước đường khoảng 15 g, thử lại đường máu sau 15 phút, báo bác sĩ. Hôn mê: không cho uống, gọi cấp cứu ngay.</p>`}
 ]}
 ];
 (function(){
